@@ -17,7 +17,7 @@ from html import escape
 from urllib.parse import urlparse
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from config import SITE_URL, FORM_ENDPOINT, LEGAL, BRAND  # noqa: E402
+from config import SITE_URL, FORM_ENDPOINT, LEGAL, BRAND, SOCIAL  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = (urlparse(SITE_URL).path.rstrip("/") + "/") or "/"
@@ -29,6 +29,7 @@ DEFAULT_LANG = "it"
 LOCALE = {"it": "it_IT", "de": "de_DE", "en": "en_GB"}
 LANG_NAME = {"it": "Italiano", "de": "Deutsch", "en": "English"}
 COUNTRY = {"it": "Italia", "de": "Italien", "en": "Italy"}
+FOLLOW = {"it": "Seguiteci", "de": "Folgen Sie uns", "en": "Follow us"}
 
 # Seitenschlüssel -> URL-Pfad je Sprache (sprechende, sprachspezifische Slugs)
 SLUGS = {
@@ -86,6 +87,7 @@ def json_ld(lang, key, page):
         "logo": SITE_URL + "/assets/img/icon-512.png",
         "description": CONTENT[lang].PAGES["home"]["description"],
         "foundingLocation": {"@type": "Place", "name": "Monte Pisano, Toscana, Italia"},
+        "sameAs": [u for _, u in SOCIAL],
         "founder": [{"@type": "Person", "name": "Ralph Striewski"},
                     {"@type": "Person", "name": "Christina Striewski"}],
     }
@@ -179,6 +181,7 @@ def footer(lang):
     nav = "".join(f'<li><a href="{url(k, lang)}">{ui["nav"][k]}</a></li>' for k in NAV)
     legal = "".join(f'<li><a href="{url(k, lang)}">{ui["nav"][k]}</a></li>' for k in ("legal", "privacy", "sitemap"))
     langs = " · ".join(f'<a href="{url("home", l)}" hreflang="{l}" lang="{l}">{LANG_NAME[l]}</a>' for l in LANGS)
+    social = " · ".join(f'<a href="{u}" rel="me noopener">{n}</a>' for n, u in SOCIAL)
     return f"""<footer class="site-footer">
   <div class="wrap footer-grid">
     <div>
@@ -186,6 +189,8 @@ def footer(lang):
       <p>{ui['footer_claim']}</p>
       <address>{LEGAL['company']}<br>{LEGAL['street']}<br>{LEGAL['zip_city']} – {COUNTRY[lang]}<br>
       {ui['vat']}: {LEGAL['vat']}</address>
+      <p class="footer-h">{FOLLOW[lang]}</p>
+      <p>{social}</p>
     </div>
     <nav aria-label="{ui['footer_nav']}"><p class="footer-h">{ui['footer_nav']}</p><ul>{nav}</ul></nav>
     <nav aria-label="{ui['footer_legal']}"><p class="footer-h">{ui['footer_legal']}</p><ul>{legal}</ul>

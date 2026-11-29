@@ -4,3 +4,6 @@ exclude:
   - README.md
   - LICENSE
   - _src
+# .well-known (Nostr-Bestätigung NIP-05) muss mit veröffentlicht werden
+include:
+  - .well-known
