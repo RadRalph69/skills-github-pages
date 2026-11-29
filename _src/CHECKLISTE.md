@@ -138,4 +138,8 @@ Auf der Seite „Die Ölbauern“ gibt es sechs Kalenderabschnitte. Zu jedem kom
 Wöchentlich, jeden Sonntag: Erinnerung an den Social-Media-Beitrag und Textvorschläge.
 Monatlich bzw. zu jeder Jahreszeit: Erinnerung an den Bildwechsel auf der Website.
 
-**Versandweg:** noch festzulegen. Siehe die Erklärung in der Antwort von Claude: Ein direkter E-Mail-Versand an ralph@ und christina@belvedere-oliveoil.com ist von hier aus nicht ohne Weiteres möglich.
+**Versandweg:** Jeden Sonntag um 18:07 Uhr (italienische Zeit) legt eine geplante Aufgabe im Repository ein GitHub-Issue „Wochenplan KW …“ an. GitHub schickt dazu eine E-Mail **an Ralph** (ralph@belvedere-oliveoil.com). Christina bekommt die Vorschläge vorerst von Ralph weitergeleitet. Ein eigenes GitHub-Konto für sie ist nicht nötig.
+
+- [ ] (R) In GitHub unter *Settings → Emails* die Adresse ralph@belvedere-oliveoil.com hinzufügen und bestätigen
+- [ ] (R) Unter *Settings → Notifications → Default notifications email* diese Adresse wählen
+- [ ] (R) Im Repository oben rechts *Watch → All Activity* einstellen
