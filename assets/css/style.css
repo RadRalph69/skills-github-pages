@@ -252,3 +252,4 @@ figcaption{font-family:var(--serif);font-style:italic;font-size:1.1rem;color:var
 .credit a{color:inherit}
 .section--dark .credit{color:var(--silver)}
 .pending{color:var(--ink-soft);font-style:italic}
+.band-img{object-position:50% 30%}

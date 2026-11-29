@@ -76,7 +76,7 @@ HOME = (
         ])
         + '<p class="fineprint">Fictional characters. Digitally created illustrations for evocative purposes.</p>',
         "section--dark", label="voci")
-    + band("monte-pisano-panorama", "View from Monte Pisano over the plain of Pisa and the sea at sunset",
+    + band("oliveto-sera-pianura", "The Villa Belvedere olive grove in the evening light, looking out over the plain of Pisa to the sea",
            "From up here you see the plain that was once marshland, the tower of Pisa – and, in the evening, the sea turning to gold.",
            "Villa Belvedere, Monte Pisano")
     + section(
@@ -96,7 +96,7 @@ CONTE = (
           "floor, built where the view opens onto the valley – hence its name, “beautiful view”. The farm was "
           "part of the estates of the Counts Agostini Fantini Venerosi della Seta, a noble family of Pisa. At that time "
           "the hill was still covered in forest.</p>",
-        fig("monte-pisano-panorama", "Panorama from Monte Pisano over the plain of Pisa to the sea", "The plain of Pisa seen from Monte Pisano")),
+        fig("oliveto-sera-pianura", "Old olive trees on the Belvedere terraces, with the plain of Pisa in the evening light behind", "Our olive grove in the evening light, looking out over the plain towards Pisa")),
         label="origini")
     + section(
         h2("Five centuries at a glance", "cronologia", "Timeline")
@@ -121,7 +121,7 @@ CONTE = (
           "came – long poles beating the branches above cloths spread on the ground. The women looked after the garden, "
           "the animals and the house; the children gathered fallen olives, one by one. Half the harvest belonged to the "
           "Count.</p>",
-        fig("mezzadri-tramonto", "Silhouette of a farming family with a donkey on the ridge at sunset", "A sharecropping family heading home")),
+        fig("olivo-lunetta", "An old olive tree on its lunetta, the crescent-shaped stone wall, in the afternoon light", "An olive tree in its lunetta, the crescent-shaped wall built by the mezzadri")),
         "section--dark", label="lunette")
     + section(split(
         h2("From the Count’s mill to our own mill", "frantoio")
@@ -146,7 +146,7 @@ CONTE = (
           "them – were pressed for centuries. It can still be visited today.</p>",
         photo("corliano-facciata", "Façade of Villa di Corliano at the foot of Monte Pisano", "Villa di Corliano")),
         "section--cream", label="corliano")
-    + band("ramo-olivo", "Olive branch with green and dark olives against the light",
+    + band("oliveto-sera-cielo", "Belvedere olive trees under a cloudy evening sky, with the valley towards Pisa behind",
            "An olive tree does not belong to the one who plants it, but to those who come after.", "Tuscan farmers’ saying")
 )
 
@@ -384,7 +384,7 @@ PAGES = {
         "hero_alt": "Evening view from the terrace of Villa Belvedere over the plain below Monte Pisano, with roses and olive trees in the foreground and the lights of the valley on the horizon",
         "hero_cta": '<p class="hero-cta">' + btn("conte", "The story of the Villa") + btn("energia", "Our oil", "btn btn--ghost") + "</p>",
         "images": ["vista-belvedere-sera", "villa-belvedere", "ritratto-conte", "ritratto-mezzadra",
-                   "ritratto-frantoiano", "ritratto-raccoglitrice", "monte-pisano-panorama"],
+                   "ritratto-frantoiano", "ritratto-raccoglitrice", "oliveto-sera-pianura"],
         "body": HOME,
     },
     "conte": {
@@ -395,7 +395,7 @@ PAGES = {
         "lead": "From sharecroppers’ farmhouse to organic olive grove with its own mill: the story of Villa Belvedere.",
         "hero": "mezzadri-tramonto", "hero_alt": "Sharecropping family with a donkey on the ridge of Monte Pisano at sunset",
         "schema": "Article",
-        "images": ["mezzadri-tramonto", "monte-pisano-panorama", "corliano-frantoio-1901", "corliano-facciata", "ramo-olivo"],
+        "images": ["mezzadri-tramonto", "oliveto-sera-pianura", "olivo-lunetta", "corliano-frantoio-1901", "corliano-facciata", "oliveto-sera-cielo"],
         "body": CONTE,
     },
     "energia": {

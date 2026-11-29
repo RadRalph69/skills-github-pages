@@ -75,7 +75,7 @@ HOME = (
         ])
         + '<p class="fineprint">Fiktive Figuren. Digital erstellte Illustrationen zur Veranschaulichung.</p>',
         "section--dark", label="voci")
-    + band("monte-pisano-panorama", "Blick vom Monte Pisano auf die Ebene von Pisa und das Meer bei Sonnenuntergang",
+    + band("oliveto-sera-pianura", "Der Olivenhain der Villa Belvedere im Abendlicht, mit Blick über die Ebene von Pisa bis zum Meer",
            "Von hier oben sieht man die Ebene, die einst Sumpf war, den Turm von Pisa – und am Abend das Meer, das golden wird.",
            "Villa Belvedere, Monte Pisano")
     + section(
@@ -95,7 +95,7 @@ CONTE = (
           "errichtet dort, wo sich der Blick ins Tal öffnet – daher sein Name, „schöne Aussicht“. Der Hof gehörte zu "
           "den Besitzungen der Grafen Agostini Fantini Venerosi della Seta, einer Pisaner Adelsfamilie. Damals war "
           "der Hügel noch von Wald bedeckt.</p>",
-        fig("monte-pisano-panorama", "Panorama vom Monte Pisano über die Ebene von Pisa bis zum Meer", "Die Ebene von Pisa vom Monte Pisano aus")),
+        fig("oliveto-sera-pianura", "Alte Olivenbäume auf den Terrassen von Belvedere, im Hintergrund die Ebene von Pisa im Abendlicht", "Unser Olivenhain im Abendlicht, mit Blick über die Ebene nach Pisa")),
         label="origini")
     + section(
         h2("Fünf Jahrhunderte im Überblick", "cronologia", "Zeitleiste")
@@ -121,7 +121,7 @@ CONTE = (
           "langen Stangen schlug man die Zweige über ausgebreiteten Tüchern. Die Frauen versorgten Garten, Tiere und "
           "Haus; die Kinder sammelten die heruntergefallenen Oliven auf, eine nach der anderen. Die Hälfte der Ernte "
           "gehörte dem Grafen.</p>",
-        fig("mezzadri-tramonto", "Silhouette einer Bauernfamilie mit Esel auf dem Hügelkamm im Sonnenuntergang", "Eine Halbpächterfamilie auf dem Heimweg")),
+        fig("olivo-lunetta", "Ein alter Olivenbaum auf seiner Lunetta, dem halbmondförmigen Steinmäuerchen, im Nachmittagslicht", "Ein Olivenbaum in seiner Lunetta, dem halbmondförmigen Mäuerchen der Mezzadri")),
         "section--dark", label="lunette")
     + section(split(
         h2("Von der Ölmühle des Grafen zur eigenen Ölmühle", "frantoio")
@@ -146,7 +146,7 @@ CONTE = (
           "wurden – auch die aus Belvedere. Sie kann noch heute besichtigt werden.</p>",
         photo("corliano-facciata", "Fassade der Villa di Corliano am Fuß des Monte Pisano", "Die Villa di Corliano")),
         "section--cream", label="corliano")
-    + band("ramo-olivo", "Olivenzweig mit grünen und dunklen Oliven im Gegenlicht",
+    + band("oliveto-sera-cielo", "Olivenbäume von Belvedere unter einem wolkigen Abendhimmel, im Hintergrund das Tal Richtung Pisa",
            "Ein Olivenbaum gehört nicht dem, der ihn pflanzt, sondern denen, die nach ihm kommen.", "Toskanisches Bauernsprichwort")
 )
 
@@ -398,7 +398,7 @@ PAGES = {
         "hero_alt": "Abendlicher Blick von der Terrasse der Villa Belvedere über die Ebene unterhalb des Monte Pisano, mit Rosen und Olivenbäumen im Vordergrund und den Lichtern des Tals am Horizont",
         "hero_cta": '<p class="hero-cta">' + btn("conte", "Die Geschichte der Villa") + btn("energia", "Unser Öl", "btn btn--ghost") + "</p>",
         "images": ["vista-belvedere-sera", "villa-belvedere", "ritratto-conte", "ritratto-mezzadra",
-                   "ritratto-frantoiano", "ritratto-raccoglitrice", "monte-pisano-panorama"],
+                   "ritratto-frantoiano", "ritratto-raccoglitrice", "oliveto-sera-pianura"],
         "body": HOME,
     },
     "conte": {
@@ -409,7 +409,7 @@ PAGES = {
         "lead": "Vom Bauernhaus der Halbpächter zum Bio-Olivenhain mit eigener Ölmühle: die Geschichte der Villa Belvedere.",
         "hero": "mezzadri-tramonto", "hero_alt": "Halbpächterfamilie mit Esel auf dem Kamm des Monte Pisano im Sonnenuntergang",
         "schema": "Article",
-        "images": ["mezzadri-tramonto", "monte-pisano-panorama", "corliano-frantoio-1901", "corliano-facciata", "ramo-olivo"],
+        "images": ["mezzadri-tramonto", "oliveto-sera-pianura", "olivo-lunetta", "corliano-frantoio-1901", "corliano-facciata", "oliveto-sera-cielo"],
         "body": CONTE,
     },
     "energia": {
