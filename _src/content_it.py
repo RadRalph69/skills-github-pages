@@ -76,7 +76,7 @@ HOME = (
         ])
         + '<p class="fineprint">Personaggi immaginari. Illustrazioni create digitalmente a scopo evocativo.</p>',
         "section--dark", label="voci")
-    + band("monte-pisano-panorama", "Vista dal Monte Pisano sulla pianura di Pisa e sul mare al tramonto",
+    + band("oliveto-sera-pianura", "L’oliveto di Villa Belvedere nella luce della sera, con vista sulla pianura di Pisa fino al mare",
            "Da quassù si vede la pianura che un tempo era palude, la torre di Pisa e, la sera, il mare che diventa d’oro.",
            "Villa Belvedere, Monte Pisano")
     + section(
@@ -96,7 +96,7 @@ CONTE = (
           "<p>Così nacque Villa Belvedere: una casa colonica in pietra, con stalla e aia, costruita "
           "dove lo sguardo si apre sulla valle – da qui il suo nome. Il podere faceva parte dei possedimenti dei conti "
           "Agostini Fantini Venerosi della Seta, nobile famiglia pisana. Allora la collina era ancora coperta di bosco.</p>",
-        fig("monte-pisano-panorama", "Panorama dal Monte Pisano verso la pianura pisana e il mare", "La pianura di Pisa vista dal Monte Pisano")),
+        fig("oliveto-sera-pianura", "Olivi secolari sulle terrazze di Belvedere, sullo sfondo la pianura di Pisa nella luce della sera", "Il nostro oliveto al tramonto, con vista sulla pianura di Pisa")),
         label="origini")
     + section(
         h2("Cinque secoli in breve", "cronologia", "Cronologia")
@@ -120,7 +120,7 @@ CONTE = (
           "<p>La giornata seguiva il sole. Si potava in primavera, si zappava d’estate, si raccoglieva in autunno "
           "battendo i rami con lunghe pertiche sopra teli stesi a terra. Le donne accudivano l’orto, gli animali e "
           "la casa; i bambini raccoglievano le olive cadute, una per una. Metà del raccolto spettava al conte.</p>",
-        fig("mezzadri-tramonto", "Silhouette di una famiglia di contadini con un asino sul crinale al tramonto", "Una famiglia di mezzadri al rientro dai campi")),
+        fig("olivo-lunetta", "Un vecchio olivo sulla sua lunetta, il muretto in pietra a mezzaluna, nella luce del pomeriggio", "Un olivo nella sua lunetta, il muretto a mezzaluna costruito dai mezzadri")),
         "section--dark", label="lunette")
     + section(split(
         h2("Dal frantoio del conte al nostro frantoio", "frantoio")
@@ -144,7 +144,7 @@ CONTE = (
           "della collina – comprese quelle di Belvedere. Ancora oggi lo si può visitare.</p>",
         photo("corliano-facciata", "Facciata della Villa di Corliano ai piedi del Monte Pisano", "La Villa di Corliano")),
         "section--cream", label="corliano")
-    + band("ramo-olivo", "Ramo di olivo con olive verdi e scure controluce",
+    + band("oliveto-sera-cielo", "Olivi di Belvedere sotto un cielo serale con nuvole, la valle verso Pisa sullo sfondo",
            "Un olivo non appartiene a chi lo pianta, ma a chi verrà dopo.", "Detto contadino toscano")
 )
 
@@ -391,7 +391,7 @@ PAGES = {
         "hero_alt": "Vista serale dalla terrazza di Villa Belvedere sulla pianura sotto il Monte Pisano, con rose e ulivi in primo piano e le luci della valle all’orizzonte",
         "hero_cta": '<p class="hero-cta">' + btn("conte", "La storia della Villa") + btn("energia", "Il nostro olio", "btn btn--ghost") + "</p>",
         "images": ["vista-belvedere-sera", "villa-belvedere", "ritratto-conte", "ritratto-mezzadra",
-                   "ritratto-frantoiano", "ritratto-raccoglitrice", "monte-pisano-panorama"],
+                   "ritratto-frantoiano", "ritratto-raccoglitrice", "oliveto-sera-pianura"],
         "body": HOME,
     },
     "conte": {
@@ -402,7 +402,7 @@ PAGES = {
         "lead": "Da casa colonica dei mezzadri a oliveto biologico con frantoio proprio: la storia di Villa Belvedere.",
         "hero": "mezzadri-tramonto", "hero_alt": "Famiglia di mezzadri con un asino sul crinale del Monte Pisano al tramonto",
         "schema": "Article",
-        "images": ["mezzadri-tramonto", "monte-pisano-panorama", "corliano-frantoio-1901", "corliano-facciata", "ramo-olivo"],
+        "images": ["mezzadri-tramonto", "oliveto-sera-pianura", "olivo-lunetta", "corliano-frantoio-1901", "corliano-facciata", "oliveto-sera-cielo"],
         "body": CONTE,
     },
     "energia": {
