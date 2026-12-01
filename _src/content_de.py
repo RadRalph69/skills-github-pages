@@ -38,8 +38,8 @@ HOME = (
           "<p>Heute pflegen wir den Olivenhain biologisch und pressen die Oliven in unserer eigenen Ölmühle: Von der Ernte bis in "
           "die Flasche geschieht alles hier – mit demselben Respekt vor dem Hügel.</p>"
           f"<p>{link('conte', 'Die Geschichte der Villa lesen →')}</p>",
-        fig("villa-belvedere", "Das Bauernhaus der Villa Belvedere zwischen Zypressen und Olivenbäumen im Abendlicht",
-            "Das Bauernhaus der Villa Belvedere")),
+        fig("tramonto-giardino-belvedere", "Sonnenuntergang im Garten der Villa Belvedere: Pinien, Zypressen, eine Hängematte und die Sonne über der Ebene von Pisa und dem Meer",
+            "Sonnenuntergang in unserem Garten, mit Blick über die Ebene von Pisa bis zum Meer")),
         "section--cream", label="intro")
     + '<section class="facts-band" aria-label="Villa Belvedere in Zahlen"><div class="wrap">'
     + facts([("1536", "Gründungsjahr des Hofes"), ("2.320 Olivenbäume", "auf Trockenmauer-Terrassen"),
@@ -50,7 +50,7 @@ HOME = (
         + cards([
             ("conte", "frantoio-antico", "Der alte Mühlstein in der Ölmühle des Grafen", "Öl des Grafen",
              "Fast 500 Jahre Geschichte: die Grafen della Seta, die Mezzadri, die Lunette und die Wiedergeburt der Villa."),
-            ("energia", "olio-goccia", "Ein grüngoldener Öltropfen über Oliven und Blättern", "Öl, Energie des Lebens",
+            ("energia", "olio-versato-2026", "Grüngoldenes Olivenöl fließt aus einer Flasche der Villa Belvedere auf einen weißen Teller", "Öl, Energie des Lebens",
              "Was ein biologisches Olivenöl extra vergine mit vielen Polyphenolen besonders macht – einfach erklärt."),
             ("olivicoltori", "olivicoltori-ralph-christina", "Zwei Menschen zwischen Olivenbäumen im Sonnenuntergang", "Die Ölbauern",
              "Ralph und Christina Striewski: seit 2024 in Belvedere, mit den Händen in der Erde und dem Blick auf die Bäume."),
@@ -159,7 +159,7 @@ ENERGIA = (
           "<p>Um „extra vergine“ heißen zu dürfen, muss ein Öl genaue chemische Grenzwerte einhalten und die Prüfung "
           "durch ein Verkostungspanel bestehen: Es braucht eine wahrnehmbare Fruchtigkeit und <strong>keinerlei "
           "Fehler</strong>.</p>",
-        fig("olio-goccia", "Grüngoldener Tropfen Olivenöl extra vergine über Oliven und Blättern", "Die grüngoldene Farbe frisch gepressten Öls")),
+        fig("olio-versato-2026", "Grüngoldenes Olivenöl fließt aus einer Flasche auf einen weißen Teller", "Die grüngoldene Farbe unseres neuen Öls 2026")),
         label="evo")
     + section(
         h2("Die gesetzlichen Kennwerte", "parametri")
@@ -397,7 +397,7 @@ PAGES = {
         "hero": "vista-belvedere-sera",
         "hero_alt": "Abendlicher Blick von der Terrasse der Villa Belvedere über die Ebene unterhalb des Monte Pisano, mit Rosen und Olivenbäumen im Vordergrund und den Lichtern des Tals am Horizont",
         "hero_cta": '<p class="hero-cta">' + btn("conte", "Die Geschichte der Villa") + btn("energia", "Unser Öl", "btn btn--ghost") + "</p>",
-        "images": ["vista-belvedere-sera", "villa-belvedere", "ritratto-conte", "ritratto-mezzadra",
+        "images": ["vista-belvedere-sera", "tramonto-giardino-belvedere", "ritratto-conte", "ritratto-mezzadra",
                    "ritratto-frantoiano", "ritratto-raccoglitrice", "oliveto-sera-pianura"],
         "body": HOME,
     },
@@ -418,9 +418,9 @@ PAGES = {
                        "Oleocanthal, Hydroxytyrosol, frühe Ernte, Verkostung und Lagerung.",
         "h1": "Öl, Energie des Lebens", "nav": "Öl, Energie des Lebens", "kicker": "Bio extra vergine",
         "lead": "Bitter, scharf, duftend: alles Wissenswerte über ein biologisches Olivenöl extra vergine mit vielen Polyphenolen.",
-        "hero": "olio-goccia", "hero_alt": "Grüngoldener Tropfen Olivenöl über Oliven und Olivenblättern",
+        "hero": "olio-versato-2026", "hero_alt": "Olivenöl der Villa Belvedere fließt auf einen weißen Teller",
         "schema": "Article",
-        "images": ["olio-goccia", "ramo-olivo", "raccolta-olive"],
+        "images": ["olio-versato-2026", "ramo-olivo", "raccolta-olive"],
         "body": ENERGIA,
     },
     "olivicoltori": {
@@ -440,7 +440,7 @@ PAGES = {
                        "zur Geschichte der Villa oder zum Olivenhain.",
         "h1": "Kontakt", "nav": "Kontakt", "kicker": "Schreiben Sie uns",
         "lead": "Wir freuen uns auf Ihre Fragen.",
-        "hero": "villa-belvedere", "hero_alt": "Das Bauernhaus der Villa Belvedere im Sonnenuntergang",
+        "hero": "tramonto-giardino-belvedere", "hero_alt": "Sonnenuntergang im Garten der Villa Belvedere über der Ebene von Pisa",
         "schema": "ContactPage",
         "body": CONTATTI,
     },
