@@ -1,6 +1,6 @@
 """Deutsche Texte. Alle Texte sind Entwürfe und können frei angepasst werden."""
 from config import LEGAL as L, LEGAL_DATE, FORM_PROVIDER as FP
-from lib import (photo, credits_list, fig, ph, link, section, split, h2, cards, portraits, facts, timeline, band,
+from lib import (maps, photo, credits_list, fig, ph, link, section, split, h2, cards, portraits, facts, timeline, band,
                  table, note, calendar, btn, contact_form)
 
 UI = {
@@ -144,7 +144,8 @@ CONTE = (
           "den sardischen Bauunternehmer ging.</p>"
           "<p>Zur Villa gehört auch die alte Ölmühle des Grafen, in der jahrhundertelang die Oliven des Hügels gepresst "
           "wurden – auch die aus Belvedere. Sie kann noch heute besichtigt werden.</p>",
-        photo("corliano-facciata", "Fassade der Villa di Corliano am Fuß des Monte Pisano", "Die Villa di Corliano")),
+        photo("corliano-facciata", "Fassade der Villa di Corliano am Fuß des Monte Pisano", "Die Villa di Corliano"))
+        + maps([("corliano-mappa-tenuta", "Historische kolorierte Karte des Guts Corliano mit Höfen und Grenzen", "Das Gut Corliano auf einer historischen Karte"), ("corliano-mappa-parco", "Historischer Plan des Parks der Villa Agostini Venerosi della Seta in Corliano", "Der Park der Villa Agostini Venerosi della Seta in Corliano")], "Karte groß öffnen"),
         "section--cream", label="corliano")
     + band("oliveto-sera-cielo", "Olivenbäume von Belvedere unter einem wolkigen Abendhimmel, im Hintergrund das Tal Richtung Pisa",
            "Ein Olivenbaum gehört nicht dem, der ihn pflanzt, sondern denen, die nach ihm kommen.", "Toskanisches Bauernsprichwort")

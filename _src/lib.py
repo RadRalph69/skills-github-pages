@@ -164,6 +164,10 @@ CREDITS = {
                                "https://commons.wikimedia.org/wiki/File:BorgoCorlianoFrantoio.jpg"),
     "corliano-facciata": ("Michela Simoncini", "CC BY 2.0", "https://creativecommons.org/licenses/by/2.0/",
                           "https://commons.wikimedia.org/wiki/File:Villa_di_Corliano_-_Facciata.jpg"),
+    "corliano-mappa-tenuta": ("Agoseta (it.wikipedia)", "CC BY-SA 3.0", "https://creativecommons.org/licenses/by-sa/3.0/",
+                              "https://commons.wikimedia.org/wiki/File:Tenuta.Corliano.jpg"),
+    "corliano-mappa-parco": ("Anonymous", "Public domain", None,
+                             "https://commons.wikimedia.org/wiki/File:Parco.Corliano.jpg"),
 }
 
 
@@ -176,12 +180,26 @@ def credit(name):
 
 def credits_list(lang="it"):
     titles = {
-        "it": {"corliano-frantoio-1901": "Frantoio di Corliano, 1901", "corliano-facciata": "Villa di Corliano, facciata"},
-        "de": {"corliano-frantoio-1901": "Ölmühle von Corliano, 1901", "corliano-facciata": "Villa di Corliano, Fassade"},
-        "en": {"corliano-frantoio-1901": "Corliano olive mill, 1901", "corliano-facciata": "Villa di Corliano, façade"},
+        "it": {"corliano-frantoio-1901": "Frantoio di Corliano, 1901", "corliano-facciata": "Villa di Corliano, facciata",
+               "corliano-mappa-tenuta": "Mappa storica della tenuta di Corliano", "corliano-mappa-parco": "Pianta storica del parco di Corliano"},
+        "de": {"corliano-frantoio-1901": "Ölmühle von Corliano, 1901", "corliano-facciata": "Villa di Corliano, Fassade",
+               "corliano-mappa-tenuta": "Historische Karte des Guts Corliano", "corliano-mappa-parco": "Historischer Plan des Parks von Corliano"},
+        "en": {"corliano-frantoio-1901": "Corliano olive mill, 1901", "corliano-facciata": "Villa di Corliano, façade",
+               "corliano-mappa-tenuta": "Historic map of the Corliano estate", "corliano-mappa-parco": "Historic plan of the Corliano park"},
     }[lang]
     return "<ul>" + "".join(f"<li>{titles.get(n, n)}: {credit(n)}</li>" for n in CREDITS) + "</ul>"
 
 
 def photo(name, alt, caption):
     return fig(name, alt, f"{caption}<br>{credit(name)}")
+
+
+def maps(items, open_label):
+    """Kleine Bildreihe historischer Karten; Klick öffnet die große Version. items: [(name, alt, caption)]"""
+    out = []
+    for name, alt, caption in items:
+        big = variants(name)[-1][2]
+        out.append(f'<figure><a href="{{{{BASE}}}}assets/img/{big}" title="{open_label}">'
+                   f'{img(name, alt, "(min-width: 760px) 33vw, 100vw")}</a>'
+                   f'<figcaption>{caption}<br>{credit(name)}</figcaption></figure>')
+    return f'<div class="maps">{"".join(out)}</div>'

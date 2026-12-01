@@ -1,6 +1,6 @@
 """Testi in italiano (lingua principale). Tutti i testi sono bozze da rivedere."""
 from config import LEGAL as L, LEGAL_DATE, FORM_ENDPOINT, FORM_PROVIDER as FP
-from lib import (photo, credits_list, fig, ph, link, section, split, h2, cards, portraits, facts, timeline, band,
+from lib import (maps, photo, credits_list, fig, ph, link, section, split, h2, cards, portraits, facts, timeline, band,
                  table, note, calendar, btn, contact_form)
 
 UI = {
@@ -142,7 +142,8 @@ CONTE = (
           "all’imprenditore edile sardo.</p>"
           "<p>Della villa fa parte anche l’antico frantoio del conte, dove per secoli sono state frante le olive "
           "della collina – comprese quelle di Belvedere. Ancora oggi lo si può visitare.</p>",
-        photo("corliano-facciata", "Facciata della Villa di Corliano ai piedi del Monte Pisano", "La Villa di Corliano")),
+        photo("corliano-facciata", "Facciata della Villa di Corliano ai piedi del Monte Pisano", "La Villa di Corliano"))
+        + maps([("corliano-mappa-tenuta", "Mappa storica acquerellata della tenuta di Corliano con poderi e confini", "La tenuta di Corliano in una mappa storica"), ("corliano-mappa-parco", "Pianta storica del parco della Villa Agostini Venerosi della Seta a Corliano", "Il parco della Villa Agostini Venerosi della Seta a Corliano")], "Apri la mappa in grande"),
         "section--cream", label="corliano")
     + band("oliveto-sera-cielo", "Olivi di Belvedere sotto un cielo serale con nuvole, la valle verso Pisa sullo sfondo",
            "Un olivo non appartiene a chi lo pianta, ma a chi verrà dopo.", "Detto contadino toscano")
