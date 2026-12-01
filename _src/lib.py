@@ -169,8 +169,14 @@ CREDITS = {
     "ulivo-olive-mature-2026": ("Gunnar Striewski", None, None, None),
     "raccolta-2026-reti": ("Gunnar Striewski", None, None, None),
     "raccolta-2026-albero": ("Gunnar Striewski", None, None, None),
-    "raccolta-2026-trasporto": ("Gunnar Striewski", None, None, None),
     "tramonto-olive-silhouette": ("Gunnar Striewski", None, None, None),
+    "sera-cipressi-pianura": ("Gunnar Striewski", None, None, None),
+    "notte-pisa-oliveto": ("Gunnar Striewski", None, None, None),
+    "crepuscolo-cipressi": ("Gunnar Striewski", None, None, None),
+    "lanterna-belvedere": ("Gunnar Striewski", None, None, None),
+    "pisa-durante-raccolta": ("Gunnar Striewski", None, None, None),
+    "olive-controluce-sera": ("Gunnar Striewski", None, None, None),
+    "olive-mature-rami": ("Gunnar Striewski", None, None, None),
     "corliano-mappa-parco": ("Anonymous", "Public domain", None,
                              "https://commons.wikimedia.org/wiki/File:Parco.Corliano.jpg"),
 }
@@ -214,3 +220,13 @@ def maps(items, open_label):
                    f'{img(name, alt, "(min-width: 760px) 33vw, 100vw")}</a>'
                    f'<figcaption>{caption}<br>{credit(name)}</figcaption></figure>')
     return f'<div class="maps">{"".join(out)}</div>'
+
+
+def gallery(items, open_label, credit_text):
+    """Quadratische Bildergalerie (Stimmungsbilder); Klick öffnet die große Version. items: [(name, alt, caption)]"""
+    out = []
+    for name, alt, caption in items:
+        big = variants(name)[-1][2]
+        out.append(f'<figure><a href="{{{{BASE}}}}assets/img/{big}" title="{open_label}">'
+                   f'{img(name, alt, "(min-width: 960px) 33vw, 50vw")}</a><figcaption>{caption}</figcaption></figure>')
+    return f'<div class="gallery">{"".join(out)}</div><p class="fineprint">{credit_text}</p>'

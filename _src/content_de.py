@@ -1,6 +1,6 @@
 """Deutsche Texte. Alle Texte sind Entwürfe und können frei angepasst werden."""
 from config import LEGAL as L, LEGAL_DATE, FORM_PROVIDER as FP
-from lib import (maps, photo, credits_list, fig, ph, link, section, split, h2, cards, portraits, facts, timeline, band,
+from lib import (gallery, maps, photo, credits_list, fig, ph, link, section, split, h2, cards, portraits, facts, timeline, band,
                  table, note, calendar, btn, contact_form)
 
 UI = {
@@ -78,6 +78,11 @@ HOME = (
     + band("oliveto-sera-pianura", "Der Olivenhain der Villa Belvedere im Abendlicht, mit Blick über die Ebene von Pisa bis zum Meer",
            "Von hier oben sieht man die Ebene, die einst Sumpf war, den Turm von Pisa – und am Abend das Meer, das golden wird.",
            "Villa Belvedere, Monte Pisano")
+    + section(
+        h2("Stimmungen aus Belvedere – Herbst 2026", "atmosfere", "Galerie")
+        + '<p class="section-intro">Abende der Ernte, Lichter über der Ebene, Olivenzweige im Gegenlicht: ein paar Augenblicke aus dem Herbst auf unserem Hügel.</p>'
+        + gallery([('notte-pisa-oliveto', 'Nachts vom Olivenhain der Villa Belvedere: die Lichter der Ebene von Pisa und beleuchtete Olivenbäume', 'Nacht über der Ebene von Pisa'), ('crepuscolo-cipressi', 'Zypressen im Gegenlicht vor dem Dämmerungshimmel', 'Zypressen in der Dämmerung'), ('lanterna-belvedere', 'Eine brennende Laterne zwischen Zypressen am blauen Abend in Belvedere', 'Die Laterne am Abend'), ('pisa-durante-raccolta', 'Blick vom Olivenhain über die Ebene von Pisa während der Ernte', 'Die Ebene während der Ernte'), ('olive-controluce-sera', 'Olivenzweige mit Oliven im Gegenlicht vor dem roten Abendhimmel', 'Oliven im Abendlicht'), ('olive-mature-rami', 'Reife, dunkle Oliven zwischen silbrigen Blättern', 'Reife Oliven')], "Bild groß öffnen", "Fotos: © Gunnar Striewski"),
+        "section--cream", label="atmosfere")
     + section(
         '<div class="cta-box">' + h2("Lernen Sie uns kennen", "visita")
         + "<p>Sie haben Fragen zu unserem Öl, zur Geschichte der Villa oder zur Arbeit im Olivenhain? Schreiben Sie "
@@ -399,7 +404,8 @@ PAGES = {
         "hero_alt": "Abendlicher Blick von der Terrasse der Villa Belvedere über die Ebene unterhalb des Monte Pisano, mit Rosen und Olivenbäumen im Vordergrund und den Lichtern des Tals am Horizont",
         "hero_cta": '<p class="hero-cta">' + btn("conte", "Die Geschichte der Villa") + btn("energia", "Unser Öl", "btn btn--ghost") + "</p>",
         "images": ["vista-belvedere-sera", "tramonto-giardino-belvedere", "ritratto-conte", "ritratto-mezzadra",
-                   "ritratto-frantoiano", "ritratto-raccoglitrice", "oliveto-sera-pianura"],
+                   "ritratto-frantoiano", "ritratto-raccoglitrice", "oliveto-sera-pianura",
+                   "notte-pisa-oliveto", "crepuscolo-cipressi", "lanterna-belvedere", "pisa-durante-raccolta", "olive-controluce-sera", "olive-mature-rami"],
         "body": HOME,
     },
     "conte": {
@@ -430,9 +436,9 @@ PAGES = {
                        "Olivenhain ökologisch. Unsere Geschichte.",
         "h1": "Die Ölbauern", "nav": "Die Ölbauern", "kicker": "Seit 2024 in Belvedere",
         "lead": "Ralph und Christina Striewski: ein neues Kapitel in einer Geschichte, die fast fünf Jahrhunderte zurückreicht.",
-        "hero": "raccolta-2026-trasporto", "hero_alt": "Ernte 2026: der rote Raupentransporter mit Olivenkisten im Olivenhain",
+        "hero": "sera-cipressi-pianura", "hero_alt": "Abend in der Villa Belvedere: Zypressen und Olivenbäume als Silhouette vor dem Sonnenuntergang über der Ebene von Pisa",
         "schema": "AboutPage",
-        "images": ["raccolta-2026-trasporto", "olivicoltori-ralph-christina", "raccolta-2026-albero"],
+        "images": ["sera-cipressi-pianura", "olivicoltori-ralph-christina", "raccolta-2026-albero"],
         "body": OLIVICOLTORI,
     },
     "contatti": {

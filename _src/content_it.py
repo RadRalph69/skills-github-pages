@@ -1,6 +1,6 @@
 """Testi in italiano (lingua principale). Tutti i testi sono bozze da rivedere."""
 from config import LEGAL as L, LEGAL_DATE, FORM_ENDPOINT, FORM_PROVIDER as FP
-from lib import (maps, photo, credits_list, fig, ph, link, section, split, h2, cards, portraits, facts, timeline, band,
+from lib import (gallery, maps, photo, credits_list, fig, ph, link, section, split, h2, cards, portraits, facts, timeline, band,
                  table, note, calendar, btn, contact_form)
 
 UI = {
@@ -79,6 +79,11 @@ HOME = (
     + band("oliveto-sera-pianura", "L’oliveto di Villa Belvedere nella luce della sera, con vista sulla pianura di Pisa fino al mare",
            "Da quassù si vede la pianura che un tempo era palude, la torre di Pisa e, la sera, il mare che diventa d’oro.",
            "Villa Belvedere, Monte Pisano")
+    + section(
+        h2("Atmosfere di Belvedere – autunno 2026", "atmosfere", "Galleria")
+        + '<p class="section-intro">Sere di raccolta, luci sulla pianura, olivi controluce: qualche istante dell’autunno sulla nostra collina.</p>'
+        + gallery([('notte-pisa-oliveto', 'Di notte dall’oliveto di Belvedere: le luci della pianura di Pisa e gli olivi illuminati', 'Notte sulla pianura di Pisa'), ('crepuscolo-cipressi', 'Cipressi in controluce nel cielo del crepuscolo', 'Cipressi al crepuscolo'), ('lanterna-belvedere', 'Una lanterna accesa tra i cipressi nella sera blu di Belvedere', 'La lanterna della sera'), ('pisa-durante-raccolta', 'Vista dall’oliveto sulla pianura di Pisa durante la raccolta', 'La pianura durante la raccolta'), ('olive-controluce-sera', 'Rami di olivo con olive in controluce nel rosso della sera', 'Olive nella luce della sera'), ('olive-mature-rami', 'Olive mature e scure tra le foglie argentate', 'Olive mature')], "Apri l’immagine in grande", "Fotografie: © Gunnar Striewski"),
+        "section--cream", label="atmosfere")
     + section(
         '<div class="cta-box">' + h2("Venite a conoscerci", "visita")
         + "<p>Avete domande sul nostro olio, sulla storia della Villa o sul lavoro nell’oliveto? Scriveteci: "
@@ -392,7 +397,8 @@ PAGES = {
         "hero_alt": "Vista serale dalla terrazza di Villa Belvedere sulla pianura sotto il Monte Pisano, con rose e ulivi in primo piano e le luci della valle all’orizzonte",
         "hero_cta": '<p class="hero-cta">' + btn("conte", "La storia della Villa") + btn("energia", "Il nostro olio", "btn btn--ghost") + "</p>",
         "images": ["vista-belvedere-sera", "tramonto-giardino-belvedere", "ritratto-conte", "ritratto-mezzadra",
-                   "ritratto-frantoiano", "ritratto-raccoglitrice", "oliveto-sera-pianura"],
+                   "ritratto-frantoiano", "ritratto-raccoglitrice", "oliveto-sera-pianura",
+                   "notte-pisa-oliveto", "crepuscolo-cipressi", "lanterna-belvedere", "pisa-durante-raccolta", "olive-controluce-sera", "olive-mature-rami"],
         "body": HOME,
     },
     "conte": {
@@ -423,9 +429,9 @@ PAGES = {
                        "principi dell’agricoltura biologica. La nostra storia.",
         "h1": "Gli Olivicoltori", "nav": "Gli Olivicoltori", "kicker": "Dal 2024 a Belvedere",
         "lead": "Ralph e Christina Striewski: una nuova pagina in una storia lunga quasi cinque secoli.",
-        "hero": "raccolta-2026-trasporto", "hero_alt": "Raccolta 2026: il trasportatore cingolato rosso carico di cassette di olive nell’oliveto",
+        "hero": "sera-cipressi-pianura", "hero_alt": "Sera a Villa Belvedere: cipressi e olivi in controluce contro il cielo del tramonto sopra la pianura di Pisa",
         "schema": "AboutPage",
-        "images": ["raccolta-2026-trasporto", "olivicoltori-ralph-christina", "raccolta-2026-albero"],
+        "images": ["sera-cipressi-pianura", "olivicoltori-ralph-christina", "raccolta-2026-albero"],
         "body": OLIVICOLTORI,
     },
     "contatti": {
