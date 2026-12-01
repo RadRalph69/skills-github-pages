@@ -182,7 +182,7 @@ ENERGIA = (
           "si ossida più lentamente e conserva più a lungo i suoi profumi.</p>"
           "<p>La quantità dipende dalla varietà, dal grado di maturazione, dal clima e soprattutto dalla "
           "lavorazione. Per questo raccogliamo presto e frangiamo le olive nel nostro frantoio, a pochi passi dall’oliveto, nel giro di poche ore.</p>",
-        fig("ramo-olivo", "Ramo di olivo con olive verdi e invaiate", "Olive raccolte all’invaiatura: il momento dei polifenoli"),
+        photo("ulivo-olive-mature-2026", "Olive mature e scure sui rami di un olivo di Belvedere", "Olive mature sull’albero, raccolta 2026"),
         rev=True), label="polifenoli")
     + section(
         h2("Cosa dice la scienza – e cosa dice la legge", "claim")
@@ -212,7 +212,7 @@ ENERGIA = (
           "<li><strong>Conservazione</strong> in contenitori di acciaio inox sotto gas inerte, al riparo da luce e calore.</li>"
           "</ul>"
           "<p>Varietà del nostro oliveto: soprattutto <strong>Frantoio</strong> e <strong>Leccino</strong>, con alcune piante di <strong>Moraiolo</strong> – le varietà classiche della Toscana.</p>",
-        fig("raccolta-olive", "Raccolta delle olive su reti sotto un grande olivo", "La raccolta: reti, pertiche e cassette")),
+        photo("raccolta-2026-reti", "Due persone con pettini raccoglitori sulle reti sotto gli olivi di Belvedere", "La raccolta 2026: reti, pettini e tante mani")),
         label="bio")
     + section(
         h2("Come riconoscere un grande olio", "assaggio", "L’assaggio")
@@ -279,7 +279,7 @@ OLIVICOLTORI = (
           "perché tutti gli alberi tornino a dare raccolto. Con l’Azienda Agricola Villa Belvedere di Corliano abbiamo rilevato anche la certificazione biologica e il frantoio aziendale: così l’intero processo, dalla raccolta "
           "alla bottiglia, si svolge qui da noi.</p>"
           f"<p>{link('energia', 'Scopri le caratteristiche del nostro olio →')}</p>",
-        fig("raccolta-olive", "Persone che raccolgono olive su reti sotto un olivo", "La raccolta con amici e vicini"),
+        photo("raccolta-2026-albero", "Una persona raccoglie le olive con un pettine sulle reti stese sotto un olivo", "Raccolta 2026 sotto un vecchio olivo"),
         rev=True), label="olivi")
 )
 
@@ -401,9 +401,9 @@ PAGES = {
                        "Villa Belvedere, dei conti della Seta e del suo olio.",
         "h1": "L’Olio del Conte", "nav": "L’Olio del Conte", "kicker": "Quasi cinque secoli di storia",
         "lead": "Da casa colonica dei mezzadri a oliveto biologico con frantoio proprio: la storia di Villa Belvedere.",
-        "hero": "mezzadri-tramonto", "hero_alt": "Famiglia di mezzadri con un asino sul crinale del Monte Pisano al tramonto",
+        "hero": "tramonto-olive-silhouette", "hero_alt": "Rami di olivo con olive in controluce contro il cielo rosso del tramonto a Belvedere",
         "schema": "Article",
-        "images": ["mezzadri-tramonto", "oliveto-sera-pianura", "olivo-lunetta", "corliano-frantoio-1901", "corliano-facciata", "oliveto-sera-cielo"],
+        "images": ["tramonto-olive-silhouette", "oliveto-sera-pianura", "olivo-lunetta", "corliano-frantoio-1901", "corliano-facciata", "oliveto-sera-cielo"],
         "body": CONTE,
     },
     "energia": {
@@ -414,7 +414,7 @@ PAGES = {
         "lead": "Amaro, piccante, profumato: tutto quello che c’è da sapere su un extravergine biologico ricco di polifenoli.",
         "hero": "olio-versato-2026", "hero_alt": "Olio extravergine di Villa Belvedere versato su un piatto bianco",
         "schema": "Article",
-        "images": ["olio-versato-2026", "ramo-olivo", "raccolta-olive"],
+        "images": ["olio-versato-2026", "ulivo-olive-mature-2026", "raccolta-2026-reti"],
         "body": ENERGIA,
     },
     "olivicoltori": {
@@ -423,9 +423,9 @@ PAGES = {
                        "principi dell’agricoltura biologica. La nostra storia.",
         "h1": "Gli Olivicoltori", "nav": "Gli Olivicoltori", "kicker": "Dal 2024 a Belvedere",
         "lead": "Ralph e Christina Striewski: una nuova pagina in una storia lunga quasi cinque secoli.",
-        "hero": "olivicoltori-ralph-christina", "hero_alt": "Due persone e un cane tra gli olivi al tramonto",
+        "hero": "raccolta-2026-trasporto", "hero_alt": "Raccolta 2026: il trasportatore cingolato rosso carico di cassette di olive nell’oliveto",
         "schema": "AboutPage",
-        "images": ["olivicoltori-ralph-christina", "raccolta-olive"],
+        "images": ["raccolta-2026-trasporto", "olivicoltori-ralph-christina", "raccolta-2026-albero"],
         "body": OLIVICOLTORI,
     },
     "contatti": {

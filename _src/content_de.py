@@ -186,7 +186,7 @@ ENERGIA = (
           "stabiler: Es oxidiert langsamer und bewahrt seine Aromen länger.</p>"
           "<p>Wie viele Polyphenole ein Öl enthält, hängt von Sorte, Reifegrad, Klima und vor allem von der "
           "Verarbeitung ab. Deshalb ernten wir früh und verarbeiten die Oliven innerhalb weniger Stunden in unserer eigenen Ölmühle, nur wenige Schritte vom Hain entfernt.</p>",
-        fig("ramo-olivo", "Olivenzweig mit grünen und sich färbenden Oliven", "Oliven bei der Farbumstellung: der Moment der Polyphenole"),
+        photo("ulivo-olive-mature-2026", "Reife, dunkle Oliven an den Zweigen eines Olivenbaums in Belvedere", "Reife Oliven am Baum, Ernte 2026"),
         rev=True), label="polifenoli")
     + section(
         h2("Was die Wissenschaft sagt – und was das Gesetz erlaubt", "claim")
@@ -217,7 +217,7 @@ ENERGIA = (
           "<li><strong>Lagerung</strong> in Edelstahltanks unter Schutzgas, geschützt vor Licht und Wärme.</li>"
           "</ul>"
           "<p>Sorten in unserem Hain: vor allem <strong>Frantoio</strong> und <strong>Leccino</strong>, dazu einige <strong>Moraiolo</strong> – die klassischen Sorten der Toskana.</p>",
-        fig("raccolta-olive", "Olivenernte auf Netzen unter einem großen Olivenbaum", "Die Ernte: Netze, Stangen und Kisten")),
+        photo("raccolta-2026-reti", "Zwei Menschen mit Erntekämmen auf Netzen unter den Olivenbäumen von Belvedere", "Die Ernte 2026: Netze, Erntekämme und viele Hände")),
         label="bio")
     + section(
         h2("Woran man ein großes Öl erkennt", "assaggio", "Die Verkostung")
@@ -283,7 +283,7 @@ OLIVICOLTORI = (
           "Bio-Zertifizierung und die eigene Ölmühle übernommen. Deshalb findet der gesamte Prozess – vom Ernten bis in "
           "die Flasche – bei uns auf dem Grundstück statt.</p>"
           f"<p>{link('energia', 'Die Eigenschaften unseres Öls entdecken →')}</p>",
-        fig("raccolta-olive", "Menschen ernten Oliven auf Netzen unter einem Olivenbaum", "Die Ernte mit Freunden und Nachbarn"),
+        photo("raccolta-2026-albero", "Ein Mensch erntet mit einem Erntekamm Oliven auf ausgelegte Netze unter einem Olivenbaum", "Ernte 2026 unter einem alten Olivenbaum"),
         rev=True), label="olivi")
 )
 
@@ -408,9 +408,9 @@ PAGES = {
                        "Geschichte der Villa Belvedere, der Grafen della Seta und ihres Öls.",
         "h1": "Öl des Grafen", "nav": "Öl des Grafen", "kicker": "Fast fünf Jahrhunderte Geschichte",
         "lead": "Vom Bauernhaus der Halbpächter zum Bio-Olivenhain mit eigener Ölmühle: die Geschichte der Villa Belvedere.",
-        "hero": "mezzadri-tramonto", "hero_alt": "Halbpächterfamilie mit Esel auf dem Kamm des Monte Pisano im Sonnenuntergang",
+        "hero": "tramonto-olive-silhouette", "hero_alt": "Olivenzweige mit Oliven als Silhouette vor dem Abendrot über Belvedere",
         "schema": "Article",
-        "images": ["mezzadri-tramonto", "oliveto-sera-pianura", "olivo-lunetta", "corliano-frantoio-1901", "corliano-facciata", "oliveto-sera-cielo"],
+        "images": ["tramonto-olive-silhouette", "oliveto-sera-pianura", "olivo-lunetta", "corliano-frantoio-1901", "corliano-facciata", "oliveto-sera-cielo"],
         "body": CONTE,
     },
     "energia": {
@@ -421,7 +421,7 @@ PAGES = {
         "lead": "Bitter, scharf, duftend: alles Wissenswerte über ein biologisches Olivenöl extra vergine mit vielen Polyphenolen.",
         "hero": "olio-versato-2026", "hero_alt": "Olivenöl der Villa Belvedere fließt auf einen weißen Teller",
         "schema": "Article",
-        "images": ["olio-versato-2026", "ramo-olivo", "raccolta-olive"],
+        "images": ["olio-versato-2026", "ulivo-olive-mature-2026", "raccolta-2026-reti"],
         "body": ENERGIA,
     },
     "olivicoltori": {
@@ -430,9 +430,9 @@ PAGES = {
                        "Olivenhain ökologisch. Unsere Geschichte.",
         "h1": "Die Ölbauern", "nav": "Die Ölbauern", "kicker": "Seit 2024 in Belvedere",
         "lead": "Ralph und Christina Striewski: ein neues Kapitel in einer Geschichte, die fast fünf Jahrhunderte zurückreicht.",
-        "hero": "olivicoltori-ralph-christina", "hero_alt": "Zwei Menschen und ein Hund zwischen Olivenbäumen im Sonnenuntergang",
+        "hero": "raccolta-2026-trasporto", "hero_alt": "Ernte 2026: der rote Raupentransporter mit Olivenkisten im Olivenhain",
         "schema": "AboutPage",
-        "images": ["olivicoltori-ralph-christina", "raccolta-olive"],
+        "images": ["raccolta-2026-trasporto", "olivicoltori-ralph-christina", "raccolta-2026-albero"],
         "body": OLIVICOLTORI,
     },
     "contatti": {

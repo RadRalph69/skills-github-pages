@@ -184,7 +184,7 @@ ENERGIA = (
           "more slowly and keeps its aromas for longer.</p>"
           "<p>The amount depends on the variety, ripeness, climate and above all on processing. That is why we harvest "
           "early and process the olives within a few hours in our own mill, just steps from the grove.</p>",
-        fig("ramo-olivo", "Olive branch with green and turning olives", "Olives as they turn colour: the moment of polyphenols"),
+        photo("ulivo-olive-mature-2026", "Ripe dark olives on the branches of an olive tree at Belvedere", "Ripe olives on the tree, 2026 harvest"),
         rev=True), label="polifenoli")
     + section(
         h2("What science says – and what the law allows", "claim")
@@ -213,7 +213,7 @@ ENERGIA = (
           "<li><strong>Storage</strong> in stainless steel tanks under inert gas, protected from light and heat.</li>"
           "</ul>"
           "<p>Varieties in our grove: mainly <strong>Frantoio</strong> and <strong>Leccino</strong>, with some <strong>Moraiolo</strong> – the classic varieties of Tuscany.</p>",
-        fig("raccolta-olive", "Olive harvest onto nets beneath a large olive tree", "The harvest: nets, poles and crates")),
+        photo("raccolta-2026-reti", "Two people with harvesting rakes on nets beneath the olive trees of Belvedere", "The 2026 harvest: nets, rakes and many hands")),
         label="bio")
     + section(
         h2("How to recognise a great oil", "assaggio", "Tasting")
@@ -277,7 +277,7 @@ OLIVICOLTORI = (
           "every tree can be harvested again. With the Azienda Agricola Villa Belvedere di Corliano we also took over the organic certification and the estate’s own olive mill, so the whole process, from harvest to bottle, "
           "takes place here on our land.</p>"
           f"<p>{link('energia', 'Discover the qualities of our oil →')}</p>",
-        fig("raccolta-olive", "People harvesting olives onto nets under an olive tree", "Harvesting with friends and neighbours"),
+        photo("raccolta-2026-albero", "A person harvesting olives with a rake onto nets spread beneath an olive tree", "2026 harvest beneath an old olive tree"),
         rev=True), label="olivi")
 )
 
@@ -394,9 +394,9 @@ PAGES = {
                        "story of Villa Belvedere, the Counts della Seta and its oil.",
         "h1": "The Count’s Oil", "nav": "The Count’s Oil", "kicker": "Almost five centuries of history",
         "lead": "From sharecroppers’ farmhouse to organic olive grove with its own mill: the story of Villa Belvedere.",
-        "hero": "mezzadri-tramonto", "hero_alt": "Sharecropping family with a donkey on the ridge of Monte Pisano at sunset",
+        "hero": "tramonto-olive-silhouette", "hero_alt": "Olive branches with olives silhouetted against the red sunset sky over Belvedere",
         "schema": "Article",
-        "images": ["mezzadri-tramonto", "oliveto-sera-pianura", "olivo-lunetta", "corliano-frantoio-1901", "corliano-facciata", "oliveto-sera-cielo"],
+        "images": ["tramonto-olive-silhouette", "oliveto-sera-pianura", "olivo-lunetta", "corliano-frantoio-1901", "corliano-facciata", "oliveto-sera-cielo"],
         "body": CONTE,
     },
     "energia": {
@@ -407,7 +407,7 @@ PAGES = {
         "lead": "Bitter, pungent, fragrant: everything worth knowing about an organic, polyphenol-rich extra virgin olive oil.",
         "hero": "olio-versato-2026", "hero_alt": "Villa Belvedere olive oil pouring onto a white plate",
         "schema": "Article",
-        "images": ["olio-versato-2026", "ramo-olivo", "raccolta-olive"],
+        "images": ["olio-versato-2026", "ulivo-olive-mature-2026", "raccolta-2026-reti"],
         "body": ENERGIA,
     },
     "olivicoltori": {
@@ -416,9 +416,9 @@ PAGES = {
                        "according to the principles of organic farming. Our story.",
         "h1": "The Olive Growers", "nav": "The Olive Growers", "kicker": "At Belvedere since 2024",
         "lead": "Ralph and Christina Striewski: a new chapter in a story almost five centuries long.",
-        "hero": "olivicoltori-ralph-christina", "hero_alt": "Two people and a dog among olive trees at sunset",
+        "hero": "raccolta-2026-trasporto", "hero_alt": "2026 harvest: the red tracked carrier loaded with olive crates in the grove",
         "schema": "AboutPage",
-        "images": ["olivicoltori-ralph-christina", "raccolta-olive"],
+        "images": ["raccolta-2026-trasporto", "olivicoltori-ralph-christina", "raccolta-2026-albero"],
         "body": OLIVICOLTORI,
     },
     "contatti": {
