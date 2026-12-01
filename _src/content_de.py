@@ -105,7 +105,7 @@ CONTE = (
             ("18.–20. Jh.", "Die Zeit der Halbpacht", "Die Ernte wird zur Hälfte zwischen Grundherr und Bauernfamilie geteilt. Im Haus leben bis zu drei Generationen, die jeden Baum beim Namen kennen."),
             ("1964", "Das Ende einer Epoche", "Die Ländereien des Grafen Agostini Fantini Venerosi della Seta fallen an einen sardischen Bauunternehmer – ausgenommen die Villa di Corliano am Fuß des Monte Pisano, direkt unterhalb von Belvedere. Die Mezzadri verlassen Belvedere."),
             ("1964 – 1987", "Unklare Jahre", "Es folgen Jahre mit ungeklärten Besitzverhältnissen, in denen der Olivenhain nicht mehr wie früher gepflegt wird."),
-            ("1987", "Die Wiedergeburt", "Der Münchner Unternehmer Rolf Freitag kauft die Villa Belvedere und renoviert sie über mehrere Jahre komplett. Auch den Olivenhain macht er wieder produktiv."),
+            ("1987", "Die Wiedergeburt", "Der Münchner Unternehmer und Visionär Rolf Freitag erwirbt die Villa Belvedere und renoviert sie. Er bringt den Olivenhain auf Vordermann und setzt von Anfang an auf Bio: Nach drei Jahren Umstellung erhält er schon 2003 das Bio-Gütesiegel. 2013 schafft er eine moderne Mori-Ölmühle an, um Öl auf höchstem Niveau zu produzieren."),
             ("2024", "Ein neues Kapitel", "Ralph und Christina Striewski kaufen die Villa Belvedere und ihren Olivenhain – zusammen mit der Azienda Agricola Villa Belvedere di Corliano, der Bio-Zertifizierung und der eigenen Ölmühle."),
         ]),
         "section--cream", label="cronologia")

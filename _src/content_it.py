@@ -106,7 +106,7 @@ CONTE = (
             ("XVIII–XX sec.", "Il tempo della mezzadria", "Il raccolto si divide a metà tra il padrone e la famiglia colonica. In casa vivono fino a tre generazioni, che conoscono ogni albero per nome."),
             ("1964", "La fine di un’epoca", "I terreni del conte Agostini Fantini Venerosi della Seta passano a un imprenditore edile sardo – a eccezione della Villa di Corliano, ai piedi del Monte Pisano, proprio sotto Belvedere. I mezzadri lasciano Belvedere."),
             ("1964 – 1987", "Anni incerti", "Seguono anni di proprietà poco chiare, in cui l’oliveto non viene più curato come un tempo."),
-            ("1987", "La rinascita", "L’imprenditore monacense Rolf Freitag acquista Villa Belvedere e la ristruttura completamente nel corso di diversi anni. Anche l’oliveto torna a essere produttivo."),
+            ("1987", "La rinascita", "L’imprenditore e visionario monacense Rolf Freitag acquista Villa Belvedere e la ristruttura. Rimette in sesto l’oliveto e punta fin dall’inizio sul biologico: dopo tre anni di conversione ottiene già nel 2003 la certificazione biologica. Nel 2013 acquista un moderno frantoio Mori per produrre olio di altissima qualità."),
             ("2024", "Una nuova stagione", "Ralph e Christina Striewski acquistano Villa Belvedere e il suo oliveto, insieme all’Azienda Agricola Villa Belvedere di Corliano, alla certificazione biologica e al frantoio aziendale."),
         ]),
         "section--cream", label="cronologia")
