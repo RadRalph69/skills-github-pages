@@ -106,7 +106,7 @@ CONTE = (
             ("18th–20th c.", "The age of sharecropping", "The harvest is split in half between landowner and farming family. Up to three generations live in the house, knowing every tree by name."),
             ("1964", "The end of an era", "The lands of Count Agostini Fantini Venerosi della Seta pass to a Sardinian building contractor – except for Villa di Corliano at the foot of Monte Pisano, directly below Belvedere. The mezzadri leave Belvedere."),
             ("1964 – 1987", "Uncertain years", "Years of unclear ownership follow, during which the olive grove is no longer tended as it once was."),
-            ("1987", "Rebirth", "Munich entrepreneur Rolf Freitag buys Villa Belvedere and renovates it completely over several years. He also brings the olive grove back into production."),
+            ("1987", "Rebirth", "Munich entrepreneur and visionary Rolf Freitag acquires Villa Belvedere and renovates it. He restores the olive grove and commits to organic farming from the start: after a three-year conversion he is awarded organic certification as early as 2003. In 2013 he installs a modern Mori olive mill to produce oil of the very highest quality."),
             ("2024", "A new chapter", "Ralph and Christina Striewski buy Villa Belvedere and its olive grove, together with the Azienda Agricola Villa Belvedere di Corliano, its organic certification and its own olive mill."),
         ]),
         "section--cream", label="cronologia")
