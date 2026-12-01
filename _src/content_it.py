@@ -39,8 +39,8 @@ HOME = (
           "pietra a mezzaluna, la «lunetta». Alcuni di quegli alberi hanno oggi circa trecento anni.</p>"
           "<p>Oggi curiamo l’oliveto con metodi biologici e frangiamo le olive nel nostro frantoio: dalla raccolta alla bottiglia, tutto avviene qui, con lo stesso rispetto per la collina.</p>"
           f"<p>{link('conte', 'Leggi la storia della Villa →')}</p>",
-        fig("villa-belvedere", "La casa colonica di Villa Belvedere tra cipressi e olivi, nella luce del tramonto",
-            "La casa colonica di Villa Belvedere")),
+        fig("tramonto-giardino-belvedere", "Tramonto dal giardino di Villa Belvedere: pini, cipressi, un’amaca e il sole sopra la pianura di Pisa e il mare",
+            "Il tramonto dal nostro giardino, sulla pianura di Pisa fino al mare")),
         "section--cream", label="intro")
     + '<section class="facts-band" aria-label="Villa Belvedere in cifre"><div class="wrap">'
     + facts([("1536", "anno di fondazione del podere"), ("2.320 olivi", "su terrazze in pietra a secco"),
@@ -51,7 +51,7 @@ HOME = (
         + cards([
             ("conte", "frantoio-antico", "L’antica macina in pietra del frantoio del conte", "L’Olio del Conte",
              "Quasi cinquecento anni di storia: i conti della Seta, i mezzadri, le lunette e la rinascita della Villa."),
-            ("energia", "olio-goccia", "Una goccia di olio verde-oro sopra olive e foglie", "Olio, Energia della Vita",
+            ("energia", "olio-versato-2026", "Olio extravergine verde-oro versato da una bottiglia di Villa Belvedere su un piatto bianco", "Olio, Energia della Vita",
              "Che cosa rende speciale un extravergine biologico ricco di polifenoli – spiegato con semplicità."),
             ("olivicoltori", "olivicoltori-ralph-christina", "Due persone tra gli olivi al tramonto", "Gli Olivicoltori",
              "Ralph e Christina Striewski: dal 2024 a Belvedere, con le mani nella terra e lo sguardo sugli olivi."),
@@ -156,7 +156,7 @@ ENERGIA = (
           "categoria più alta prevista dalla normativa europea.</p>"
           "<p>Per potersi chiamare «extravergine», un olio deve rispettare parametri chimici precisi e superare "
           "l’esame di un panel di assaggiatori: deve avere un fruttato percepibile e <strong>nessun difetto</strong>.</p>",
-        fig("olio-goccia", "Goccia di olio extravergine verde-oro sopra olive e foglie", "Il colore verde-oro dell’olio appena franto")),
+        fig("olio-versato-2026", "Olio extravergine verde-oro versato da una bottiglia su un piatto bianco", "Il colore verde-oro del nostro olio nuovo 2026")),
         label="evo")
     + section(
         h2("I parametri di legge", "parametri")
@@ -390,7 +390,7 @@ PAGES = {
         "hero": "vista-belvedere-sera",
         "hero_alt": "Vista serale dalla terrazza di Villa Belvedere sulla pianura sotto il Monte Pisano, con rose e ulivi in primo piano e le luci della valle all’orizzonte",
         "hero_cta": '<p class="hero-cta">' + btn("conte", "La storia della Villa") + btn("energia", "Il nostro olio", "btn btn--ghost") + "</p>",
-        "images": ["vista-belvedere-sera", "villa-belvedere", "ritratto-conte", "ritratto-mezzadra",
+        "images": ["vista-belvedere-sera", "tramonto-giardino-belvedere", "ritratto-conte", "ritratto-mezzadra",
                    "ritratto-frantoiano", "ritratto-raccoglitrice", "oliveto-sera-pianura"],
         "body": HOME,
     },
@@ -411,9 +411,9 @@ PAGES = {
                        "idrossitirosolo, raccolta precoce, assaggio e conservazione.",
         "h1": "Olio, Energia della Vita", "nav": "Olio, Energia della Vita", "kicker": "Extravergine biologico",
         "lead": "Amaro, piccante, profumato: tutto quello che c’è da sapere su un extravergine biologico ricco di polifenoli.",
-        "hero": "olio-goccia", "hero_alt": "Goccia di olio extravergine verde-oro sopra olive e foglie di olivo",
+        "hero": "olio-versato-2026", "hero_alt": "Olio extravergine di Villa Belvedere versato su un piatto bianco",
         "schema": "Article",
-        "images": ["olio-goccia", "ramo-olivo", "raccolta-olive"],
+        "images": ["olio-versato-2026", "ramo-olivo", "raccolta-olive"],
         "body": ENERGIA,
     },
     "olivicoltori": {
@@ -433,7 +433,7 @@ PAGES = {
                        "storia della Villa o sull’oliveto.",
         "h1": "Contatti", "nav": "Contatti", "kicker": "Scriveteci",
         "lead": "Siamo felici di rispondere alle vostre domande.",
-        "hero": "villa-belvedere", "hero_alt": "La casa colonica di Villa Belvedere al tramonto",
+        "hero": "tramonto-giardino-belvedere", "hero_alt": "Tramonto dal giardino di Villa Belvedere sulla pianura di Pisa",
         "schema": "ContactPage",
         "body": CONTATTI,
     },

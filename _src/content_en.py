@@ -39,8 +39,8 @@ HOME = (
           "<p>Today we farm the grove organically and press our olives in our own mill: from harvest to bottle, everything "
           "happens here, with the same respect for the hill.</p>"
           f"<p>{link('conte', 'Read the story of the Villa →')}</p>",
-        fig("villa-belvedere", "The Villa Belvedere farmhouse between cypresses and olive trees in the evening light",
-            "The Villa Belvedere farmhouse")),
+        fig("tramonto-giardino-belvedere", "Sunset in the garden of Villa Belvedere: pines, cypresses, a hammock and the sun over the plain of Pisa and the sea",
+            "Sunset in our garden, looking out over the plain of Pisa to the sea")),
         "section--cream", label="intro")
     + '<section class="facts-band" aria-label="Villa Belvedere in numbers"><div class="wrap">'
     + facts([("1536", "year the farm was founded"), ("2,320 olive trees", "on dry-stone terraces"),
@@ -51,7 +51,7 @@ HOME = (
         + cards([
             ("conte", "frantoio-antico", "The old millstone in the Count’s olive mill", "The Count’s Oil",
              "Almost five hundred years of history: the Counts della Seta, the mezzadri, the lunette and the Villa’s rebirth."),
-            ("energia", "olio-goccia", "A green-gold drop of oil above olives and leaves", "Oil, Energy of Life",
+            ("energia", "olio-versato-2026", "Green-gold olive oil pouring from a Villa Belvedere bottle onto a white plate", "Oil, Energy of Life",
              "What makes an organic, polyphenol-rich extra virgin olive oil special – explained simply."),
             ("olivicoltori", "olivicoltori-ralph-christina", "Two people among olive trees at sunset", "The Olive Growers",
              "Ralph and Christina Striewski: at Belvedere since 2024, with their hands in the soil and their eyes on the trees."),
@@ -158,7 +158,7 @@ ENERGIA = (
           "highest grade defined by EU law.</p>"
           "<p>To be called “extra virgin”, an oil must meet precise chemical limits and pass the judgement of a "
           "tasting panel: it needs a perceptible fruitiness and <strong>no defects at all</strong>.</p>",
-        fig("olio-goccia", "Green-gold drop of extra virgin olive oil above olives and leaves", "The green-gold colour of freshly pressed oil")),
+        fig("olio-versato-2026", "Green-gold olive oil pouring from a bottle onto a white plate", "The green-gold colour of our new 2026 oil")),
         label="evo")
     + section(
         h2("The legal parameters", "parametri")
@@ -383,7 +383,7 @@ PAGES = {
         "hero": "vista-belvedere-sera",
         "hero_alt": "Evening view from the terrace of Villa Belvedere over the plain below Monte Pisano, with roses and olive trees in the foreground and the lights of the valley on the horizon",
         "hero_cta": '<p class="hero-cta">' + btn("conte", "The story of the Villa") + btn("energia", "Our oil", "btn btn--ghost") + "</p>",
-        "images": ["vista-belvedere-sera", "villa-belvedere", "ritratto-conte", "ritratto-mezzadra",
+        "images": ["vista-belvedere-sera", "tramonto-giardino-belvedere", "ritratto-conte", "ritratto-mezzadra",
                    "ritratto-frantoiano", "ritratto-raccoglitrice", "oliveto-sera-pianura"],
         "body": HOME,
     },
@@ -404,9 +404,9 @@ PAGES = {
                        "hydroxytyrosol, early harvest, tasting and storage.",
         "h1": "Oil, Energy of Life", "nav": "Oil, Energy of Life", "kicker": "Organic extra virgin",
         "lead": "Bitter, pungent, fragrant: everything worth knowing about an organic, polyphenol-rich extra virgin olive oil.",
-        "hero": "olio-goccia", "hero_alt": "Green-gold drop of olive oil above olives and olive leaves",
+        "hero": "olio-versato-2026", "hero_alt": "Villa Belvedere olive oil pouring onto a white plate",
         "schema": "Article",
-        "images": ["olio-goccia", "ramo-olivo", "raccolta-olive"],
+        "images": ["olio-versato-2026", "ramo-olivo", "raccolta-olive"],
         "body": ENERGIA,
     },
     "olivicoltori": {
@@ -426,7 +426,7 @@ PAGES = {
                        "history of the Villa or the olive grove.",
         "h1": "Contact", "nav": "Contact", "kicker": "Write to us",
         "lead": "We look forward to your questions.",
-        "hero": "villa-belvedere", "hero_alt": "The Villa Belvedere farmhouse at sunset",
+        "hero": "tramonto-giardino-belvedere", "hero_alt": "Sunset in the garden of Villa Belvedere over the plain of Pisa",
         "schema": "ContactPage",
         "body": CONTATTI,
     },
