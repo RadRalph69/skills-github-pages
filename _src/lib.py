@@ -166,6 +166,11 @@ CREDITS = {
                           "https://commons.wikimedia.org/wiki/File:Villa_di_Corliano_-_Facciata.jpg"),
     "corliano-mappa-tenuta": ("Agoseta (it.wikipedia)", "CC BY-SA 3.0", "https://creativecommons.org/licenses/by-sa/3.0/",
                               "https://commons.wikimedia.org/wiki/File:Tenuta.Corliano.jpg"),
+    "ulivo-olive-mature-2026": ("Gunnar Striewski", None, None, None),
+    "raccolta-2026-reti": ("Gunnar Striewski", None, None, None),
+    "raccolta-2026-albero": ("Gunnar Striewski", None, None, None),
+    "raccolta-2026-trasporto": ("Gunnar Striewski", None, None, None),
+    "tramonto-olive-silhouette": ("Gunnar Striewski", None, None, None),
     "corliano-mappa-parco": ("Anonymous", "Public domain", None,
                              "https://commons.wikimedia.org/wiki/File:Parco.Corliano.jpg"),
 }
@@ -173,6 +178,8 @@ CREDITS = {
 
 def credit(name):
     who, lic, lic_url, src = CREDITS[name]
+    if src is None:  # eigene Fotos / Fotos mit Erlaubnis des Fotografen
+        return f'<small class="credit">© {who}</small>'
     l = f'<a href="{lic_url}" rel="noopener license">{lic}</a>' if lic_url else lic
     return (f'<small class="credit">{who} · {l} · '
             f'<a href="{src}" rel="noopener">Wikimedia Commons</a></small>')
@@ -187,7 +194,11 @@ def credits_list(lang="it"):
         "en": {"corliano-frantoio-1901": "Corliano olive mill, 1901", "corliano-facciata": "Villa di Corliano, façade",
                "corliano-mappa-tenuta": "Historic map of the Corliano estate", "corliano-mappa-parco": "Historic plan of the Corliano park"},
     }[lang]
-    return "<ul>" + "".join(f"<li>{titles.get(n, n)}: {credit(n)}</li>" for n in CREDITS) + "</ul>"
+    gunnar = {"it": "Fotografie della raccolta 2026 e immagini d’atmosfera", "de": "Fotos der Ernte 2026 und Stimmungsbilder",
+              "en": "Photos of the 2026 harvest and atmospheric images"}[lang]
+    rows = [f"<li>{titles.get(n, n)}: {credit(n)}</li>" for n, c in CREDITS.items() if c[3] is not None]
+    rows.append(f'<li>{gunnar}: <small class="credit">© Gunnar Striewski</small></li>')
+    return "<ul>" + "".join(rows) + "</ul>"
 
 
 def photo(name, alt, caption):
