@@ -1,6 +1,6 @@
 """English texts. All texts are drafts and can be edited freely."""
 from config import LEGAL as L, LEGAL_DATE, FORM_PROVIDER as FP
-from lib import (maps, photo, credits_list, fig, ph, link, section, split, h2, cards, portraits, facts, timeline, band,
+from lib import (gallery, maps, photo, credits_list, fig, ph, link, section, split, h2, cards, portraits, facts, timeline, band,
                  table, note, calendar, btn, contact_form)
 
 UI = {
@@ -79,6 +79,11 @@ HOME = (
     + band("oliveto-sera-pianura", "The Villa Belvedere olive grove in the evening light, looking out over the plain of Pisa to the sea",
            "From up here you see the plain that was once marshland, the tower of Pisa – and, in the evening, the sea turning to gold.",
            "Villa Belvedere, Monte Pisano")
+    + section(
+        h2("Moods of Belvedere – autumn 2026", "atmosfere", "Gallery")
+        + '<p class="section-intro">Harvest evenings, lights over the plain, olive branches against the light: a few moments of autumn on our hill.</p>'
+        + gallery([('notte-pisa-oliveto', 'At night from the Villa Belvedere olive grove: the lights of the plain of Pisa and illuminated olive trees', 'Night over the plain of Pisa'), ('crepuscolo-cipressi', 'Cypresses silhouetted against the twilight sky', 'Cypresses at dusk'), ('lanterna-belvedere', 'A lit lantern among cypresses in the blue evening at Belvedere', 'The evening lantern'), ('pisa-durante-raccolta', 'View from the olive grove over the plain of Pisa during the harvest', 'The plain during the harvest'), ('olive-controluce-sera', 'Olive branches with olives against the red evening sky', 'Olives in the evening light'), ('olive-mature-rami', 'Ripe dark olives among silvery leaves', 'Ripe olives')], "Open the image in full size", "Photos: © Gunnar Striewski"),
+        "section--cream", label="atmosfere")
     + section(
         '<div class="cta-box">' + h2("Get to know us", "visita")
         + "<p>Do you have questions about our oil, the history of the Villa or life in the olive grove? Write to us – "
@@ -385,7 +390,8 @@ PAGES = {
         "hero_alt": "Evening view from the terrace of Villa Belvedere over the plain below Monte Pisano, with roses and olive trees in the foreground and the lights of the valley on the horizon",
         "hero_cta": '<p class="hero-cta">' + btn("conte", "The story of the Villa") + btn("energia", "Our oil", "btn btn--ghost") + "</p>",
         "images": ["vista-belvedere-sera", "tramonto-giardino-belvedere", "ritratto-conte", "ritratto-mezzadra",
-                   "ritratto-frantoiano", "ritratto-raccoglitrice", "oliveto-sera-pianura"],
+                   "ritratto-frantoiano", "ritratto-raccoglitrice", "oliveto-sera-pianura",
+                   "notte-pisa-oliveto", "crepuscolo-cipressi", "lanterna-belvedere", "pisa-durante-raccolta", "olive-controluce-sera", "olive-mature-rami"],
         "body": HOME,
     },
     "conte": {
@@ -416,9 +422,9 @@ PAGES = {
                        "according to the principles of organic farming. Our story.",
         "h1": "The Olive Growers", "nav": "The Olive Growers", "kicker": "At Belvedere since 2024",
         "lead": "Ralph and Christina Striewski: a new chapter in a story almost five centuries long.",
-        "hero": "raccolta-2026-trasporto", "hero_alt": "2026 harvest: the red tracked carrier loaded with olive crates in the grove",
+        "hero": "sera-cipressi-pianura", "hero_alt": "Evening at Villa Belvedere: cypresses and olive trees silhouetted against the sunset over the plain of Pisa",
         "schema": "AboutPage",
-        "images": ["raccolta-2026-trasporto", "olivicoltori-ralph-christina", "raccolta-2026-albero"],
+        "images": ["sera-cipressi-pianura", "olivicoltori-ralph-christina", "raccolta-2026-albero"],
         "body": OLIVICOLTORI,
     },
     "contatti": {
