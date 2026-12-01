@@ -1,6 +1,6 @@
 """English texts. All texts are drafts and can be edited freely."""
 from config import LEGAL as L, LEGAL_DATE, FORM_PROVIDER as FP
-from lib import (photo, credits_list, fig, ph, link, section, split, h2, cards, portraits, facts, timeline, band,
+from lib import (maps, photo, credits_list, fig, ph, link, section, split, h2, cards, portraits, facts, timeline, band,
                  table, note, calendar, btn, contact_form)
 
 UI = {
@@ -144,7 +144,8 @@ CONTE = (
           "the Sardinian building contractor.</p>"
           "<p>The villa also includes the Count’s old olive mill, where the olives of the hill – Belvedere’s among "
           "them – were pressed for centuries. It can still be visited today.</p>",
-        photo("corliano-facciata", "Façade of Villa di Corliano at the foot of Monte Pisano", "Villa di Corliano")),
+        photo("corliano-facciata", "Façade of Villa di Corliano at the foot of Monte Pisano", "Villa di Corliano"))
+        + maps([("corliano-mappa-tenuta", "Historic hand-coloured map of the Corliano estate with farms and boundaries", "The Corliano estate on a historic map"), ("corliano-mappa-parco", "Historic plan of the park of Villa Agostini Venerosi della Seta at Corliano", "The park of Villa Agostini Venerosi della Seta at Corliano")], "Open the map in full size"),
         "section--cream", label="corliano")
     + band("oliveto-sera-cielo", "Belvedere olive trees under a cloudy evening sky, with the valley towards Pisa behind",
            "An olive tree does not belong to the one who plants it, but to those who come after.", "Tuscan farmers’ saying")
