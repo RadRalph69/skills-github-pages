@@ -242,23 +242,21 @@ def gallery(items, open_label, credit_text):
 
 
 def testimonials(items):
-    """Bewertungen als Karten.
-    items: [(zitat_html, name, rolle_html, hinweis_oder_None, foto_oder_None)]
-    Ohne Foto erscheint ein Avatar mit den Initialen."""
+    """Bewertungen als Karten: farbiger Streifen oben, Zitat, darunter die Unterschrift
+    „Name, Funktion“ (optional mit kleinem rundem Foto).
+    items: [(zitat_html, name, rolle_html, hinweis_oder_None, foto_oder_None)]"""
     out = []
     for i, it in enumerate(items):
         quote, name, role, hint = it[:4]
         photo = it[4] if len(it) > 4 else None
+        av = ""
         if photo:
             w, h, f = variants(photo)[0]
             av = (f'<img class="t-avatar" src="{{{{BASE}}}}assets/img/{f}" width="{w}" height="{h}" '
                   f'alt="{escape(name)}" loading="lazy" decoding="async">')
-        else:
-            ini = "".join(x[0] for x in name.split()[:2]).upper()
-            av = f'<span class="t-avatar t-initials" aria-hidden="true">{ini}</span>'
-        note = f'<p class="t-note">{hint}</p>' if hint else ""
-        out.append(f'<figure class="testimonial t-{i % 4}"><figcaption class="t-head">{av}'
-                   f'<span class="t-who"><strong>{name}</strong><span class="t-role">{role}</span></span></figcaption>'
-                   f'<blockquote>{quote}</blockquote>{note}</figure>')
+        note = f'<span class="t-note">{hint}</span>' if hint else ""
+        out.append(f'<figure class="testimonial t-{i % 4}"><blockquote>{quote}</blockquote>'
+                   f' <figcaption class="t-foot">{av}<span class="t-sign">— <strong>{name}</strong>, '
+                   f'<span class="t-role">{role}</span>{note}</span></figcaption></figure>')
     cls = "testimonials testimonials--single" if len(items) == 1 else "testimonials"
     return f'<div class="{cls}">{"".join(out)}</div>'
