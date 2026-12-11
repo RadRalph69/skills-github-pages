@@ -22,6 +22,13 @@ from config import SITE_URL, FORM_ENDPOINT, LEGAL, BRAND, SOCIAL  # noqa: E402
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = (urlparse(SITE_URL).path.rstrip("/") + "/") or "/"
 TODAY = datetime.date.today().isoformat()
+
+
+def _ver(rel):
+    """Kurzer Inhalts-Hash als Versionsnummer, damit Browser geänderte CSS/JS sofort neu laden."""
+    import hashlib
+    with open(os.path.join(ROOT, rel), "rb") as f:
+        return hashlib.sha1(f.read()).hexdigest()[:8]
 YEAR = datetime.date.today().year
 
 LANGS = ["it", "de", "en"]
@@ -231,8 +238,8 @@ def render(lang, key):
 <meta name="theme-color" content="#2b1f2e">
 <meta name="color-scheme" content="light">
 <link rel="preload" href="{BASE}assets/fonts/cormorant-garamond-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="{BASE}assets/css/style.css">
-<noscript><link rel="stylesheet" href="{BASE}assets/css/nojs.css"></noscript>
+<link rel="stylesheet" href="{BASE}assets/css/style.css?v={_ver('assets/css/style.css')}">
+<noscript><link rel="stylesheet" href="{BASE}assets/css/nojs.css?v={_ver('assets/css/nojs.css')}"></noscript>
 <link rel="icon" href="{BASE}favicon.svg" type="image/svg+xml">
 <link rel="icon" href="{BASE}assets/img/icon-192.png" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="{BASE}assets/img/apple-touch-icon.png">
@@ -250,7 +257,7 @@ def render(lang, key):
 {og_alt}
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{json_ld(lang, key, page)}</script>
-<script src="{BASE}assets/js/main.js" defer></script>
+<script src="{BASE}assets/js/main.js?v={_ver('assets/js/main.js')}" defer></script>
 </head>
 <body class="{body_cls}">
 {header(lang, key)}
@@ -292,7 +299,7 @@ def page_404():
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>404 | {BRAND}</title>
 <meta name="robots" content="noindex">
-<link rel="stylesheet" href="{BASE}assets/css/style.css">
+<link rel="stylesheet" href="{BASE}assets/css/style.css?v={_ver('assets/css/style.css')}">
 <link rel="icon" href="{BASE}favicon.svg" type="image/svg+xml">
 </head>
 <body class="page-404">
