@@ -10,6 +10,7 @@ Neue Fotos bitte in den passenden Unterordner hochladen (auf GitHub: Ordner öff
 | `stimmung/` | Landschaft, Abendlicht, Nacht, Oliven, Lunette |
 | `geschichte/` | historische Fotos und Karten, Villa di Corliano |
 | `lack/` | Lackmode (Arcanum Fashion) im Olivenhain |
+| `bewertungen/` | Porträtfotos für „Stimmen zu unserem Öl“ (quadratisch, mind. 400 × 400 px) |
 | `_archiv/` | nicht für die Website: PDFs, Entwürfe, Fotos mit ungeklärten Bildrechten |
 
 **Dateinamen** möglichst nach dem Schema `JJJJ-MM-TT-motiv.jpg`, z. B. `2026-12-08-fettunta.jpg`.
