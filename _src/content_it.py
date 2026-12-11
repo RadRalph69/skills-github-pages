@@ -1,6 +1,6 @@
 """Testi in italiano (lingua principale). Tutti i testi sono bozze da rivedere."""
 from config import LEGAL as L, LEGAL_DATE, FORM_ENDPOINT, FORM_PROVIDER as FP
-from lib import (gallery, maps, photo, credits_list, fig, ph, link, section, split, h2, cards, portraits, facts, timeline, band,
+from lib import (testimonials, gallery, maps, photo, credits_list, fig, ph, link, section, split, h2, cards, portraits, facts, timeline, band,
                  table, note, calendar, btn, contact_form)
 
 UI = {
@@ -57,24 +57,9 @@ HOME = (
              "Ralph e Christina Striewski: dal 2024 a Belvedere, con le mani nella terra e lo sguardo sugli olivi."),
         ], MORE), label="storie")
     + section(
-        h2("Le voci della collina", "voci", "Chi ha abitato questo colle")
-        + '<p class="section-intro">Per quasi cinque secoli il Monte Pisano è stato la casa di conti e contadini, di frantoiani e '
-          "raccoglitrici. Abbiamo immaginato i loro volti e le loro voci.</p>"
-        + portraits([
-            ("ritratto-conte", "Ritratto illustrato di un nobile rinascimentale con berretto nero e mantello rosso",
-             "Il Conte", "1536 – il proprietario",
-             "«Ho voluto che questa casa guardasse la valle: per questo si chiama Belvedere.»"),
-            ("ritratto-mezzadra", "Ritratto illustrato di una contadina con fazzoletto rosso e cesto di olive",
-             "La mezzadra", "1735 – la famiglia del podere",
-             "«Abbiamo strappato il bosco alla collina, pietra su pietra, lunetta dopo lunetta.»"),
-            ("ritratto-frantoiano", "Ritratto illustrato di un anziano frantoiano con berretto e grembiule",
-             "Il frantoiano", "1900 – il mastro del frantoio",
-             "«L’olio buono si sente in gola: se pizzica, è vivo.»"),
-            ("ritratto-raccoglitrice", "Ritratto illustrato di una giovane raccoglitrice con cappello di paglia",
-             "La raccoglitrice", "oggi – la raccolta",
-             "«A ottobre la collina si riempie di voci, di reti e di risate.»"),
-        ])
-        + '<p class="fineprint">Personaggi immaginari. Illustrazioni create digitalmente a scopo evocativo.</p>',
+        h2("Voci sul nostro olio", "voci", "Recensioni")
+        + '<p class="section-intro">Cosa dicono del nostro olio chi lo ha assaggiato: esperti, amici e ospiti.</p>'
+        + testimonials([('<p>Per me l’olio Belvedere di Ralph e Christina Striewski è una vera sorpresa. Sapendo con quanta ambizione si sono messi all’opera, le mie aspettative anche per il primo raccolto, quello del 2026, erano già alte. Eppure sono state superate.</p><p>Dal punto di vista stilistico l’olio è decisamente fruttato, con note aromatiche tipiche che ricordano gli agrumi e l’erba appena tagliata. In bocca è sorprendentemente denso, con una piacevole persistenza e una delicata piccantezza nel finale. Al primo colpo i due hanno realizzato un olio d’oliva di altissimo livello. Complimenti!</p>', 'Toni Wallner', 'Sommelier diplomato e commerciante di vini', 'Tradotto dal tedesco')]),
         "section--dark", label="voci")
     + band("oliveto-sera-pianura", "L’oliveto di Villa Belvedere nella luce della sera, con vista sulla pianura di Pisa fino al mare",
            "Da quassù si vede la pianura che un tempo era palude, la torre di Pisa e, la sera, il mare che diventa d’oro.",
@@ -271,8 +256,8 @@ OLIVICOLTORI = (
             ("Aprile – Maggio", "Fioritura", "Gli olivi si coprono di piccoli fiori bianchi: è il momento più delicato."),
             ("Giugno – Agosto", "Allegagione", "I frutti si formano e crescono; ci prendiamo cura del suolo e dei muri."),
             ("Settembre", "Attesa", "Controlliamo la maturazione e prepariamo reti, cassette e attrezzi."),
-            ("Ottobre – Novembre", "Raccolta e molitura", "Raccogliamo all’invaiatura e frangiamo le olive in giornata nel nostro frantoio."),
-            ("Dicembre", "Riposo", "Gli alberi si riposano. Noi assaggiamo il nuovo olio e ringraziamo la collina."),
+            ("Ottobre – Novembre", "Raccolta e molitura", "Raccogliamo all’invaiatura e frangiamo le olive in giornata nel nostro frantoio.", "raccolta-2026-pendio", "Raccolta 2026 sul pendio ripido: una persona con il pettine raccoglitore sulle reti stese sotto gli olivi"),
+            ("Dicembre", "Riposo", "Gli alberi si riposano. Noi assaggiamo il nuovo olio e ringraziamo la collina.", "olio-versato-2026", "Il nuovo olio 2026 versato su un piatto bianco"),
         ]),
         "section--dark", label="anno")
     + section(split(
@@ -396,8 +381,7 @@ PAGES = {
         "hero": "vista-belvedere-sera",
         "hero_alt": "Vista serale dalla terrazza di Villa Belvedere sulla pianura sotto il Monte Pisano, con rose e ulivi in primo piano e le luci della valle all’orizzonte",
         "hero_cta": '<p class="hero-cta">' + btn("conte", "La storia della Villa") + btn("energia", "Il nostro olio", "btn btn--ghost") + "</p>",
-        "images": ["vista-belvedere-sera", "tramonto-giardino-belvedere", "ritratto-conte", "ritratto-mezzadra",
-                   "ritratto-frantoiano", "ritratto-raccoglitrice", "oliveto-sera-pianura",
+        "images": ["vista-belvedere-sera", "tramonto-giardino-belvedere", "oliveto-sera-pianura",
                    "notte-pisa-oliveto", "crepuscolo-cipressi", "lanterna-belvedere", "pisa-durante-raccolta", "olive-controluce-sera", "olive-mature-rami"],
         "body": HOME,
     },

@@ -125,8 +125,16 @@ def note(text, cls="note"):
 
 
 def calendar(items):
-    return '<ol class="calendar">' + "".join(
-        f'<li><p class="cal-m">{m}</p><h3>{t}</h3><p>{x}</p></li>' for m, t, x in items) + "</ol>"
+    """items: [(monat, titel, text)] oder [(monat, titel, text, bild, alt)] – mit Bild erscheint oben ein Foto."""
+    out = []
+    for it in items:
+        m, t, x = it[:3]
+        pic = ""
+        if len(it) == 5 and it[3]:
+            pic = f'<div class="cal-img">{img(it[3], it[4], "(min-width: 1000px) 33vw, (min-width: 700px) 50vw, 100vw")}</div>'
+        cls = ' class="has-img"' if pic else ""
+        out.append(f'<li{cls}>{pic}<p class="cal-m">{m}</p><h3>{t}</h3><p>{x}</p></li>')
+    return '<ol class="calendar">' + "".join(out) + "</ol>"
 
 
 def btn(key, text, cls="btn"):
@@ -170,6 +178,7 @@ CREDITS = {
     "raccolta-2026-reti": ("Gunnar Striewski", None, None, None),
     "raccolta-2026-albero": ("Gunnar Striewski", None, None, None),
     "tramonto-olive-silhouette": ("Gunnar Striewski", None, None, None),
+    "raccolta-2026-pendio": ("Gunnar Striewski", None, None, None),
     "sera-cipressi-pianura": ("Gunnar Striewski", None, None, None),
     "notte-pisa-oliveto": ("Gunnar Striewski", None, None, None),
     "crepuscolo-cipressi": ("Gunnar Striewski", None, None, None),
@@ -230,3 +239,14 @@ def gallery(items, open_label, credit_text):
         out.append(f'<figure><a href="{{{{BASE}}}}assets/img/{big}" title="{open_label}">'
                    f'{img(name, alt, "(min-width: 960px) 33vw, 50vw")}</a><figcaption>{caption}</figcaption></figure>')
     return f'<div class="gallery">{"".join(out)}</div><p class="fineprint">{credit_text}</p>'
+
+
+def testimonials(items):
+    """Bewertungen. items: [(zitat_html, name, rolle, hinweis_oder_None)]"""
+    out = []
+    for quote, name, role, hint in items:
+        h = f'<span class="t-note">{hint}</span>' if hint else ""
+        out.append(f'<figure class="testimonial"><blockquote>{quote}</blockquote>'
+                   f'<figcaption><strong>{name}</strong><span>{role}</span>{h}</figcaption></figure>')
+    cls = "testimonials testimonials--single" if len(items) == 1 else "testimonials"
+    return f'<div class="{cls}">{"".join(out)}</div>'

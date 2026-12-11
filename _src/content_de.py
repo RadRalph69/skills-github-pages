@@ -1,6 +1,6 @@
 """Deutsche Texte. Alle Texte sind Entwürfe und können frei angepasst werden."""
 from config import LEGAL as L, LEGAL_DATE, FORM_PROVIDER as FP
-from lib import (gallery, maps, photo, credits_list, fig, ph, link, section, split, h2, cards, portraits, facts, timeline, band,
+from lib import (testimonials, gallery, maps, photo, credits_list, fig, ph, link, section, split, h2, cards, portraits, facts, timeline, band,
                  table, note, calendar, btn, contact_form)
 
 UI = {
@@ -56,24 +56,9 @@ HOME = (
              "Ralph und Christina Striewski: seit 2024 in Belvedere, mit den Händen in der Erde und dem Blick auf die Bäume."),
         ], MORE), label="storie")
     + section(
-        h2("Die Stimmen des Hügels", "voci", "Wer auf diesem Hügel lebte")
-        + '<p class="section-intro">Fast fünf Jahrhunderte lang war der Monte Pisano die Heimat von Grafen und Bauern, von '
-          "Ölmüllern und Erntehelferinnen. Wir haben uns ihre Gesichter und Stimmen vorgestellt.</p>"
-        + portraits([
-            ("ritratto-conte", "Illustriertes Porträt eines Renaissance-Adligen mit schwarzem Barett und rotem Mantel",
-             "Der Graf", "1536 – der Grundherr",
-             "„Ich wollte, dass dieses Haus ins Tal blickt – darum heißt es Belvedere.“"),
-            ("ritratto-mezzadra", "Illustriertes Porträt einer Bäuerin mit rotem Kopftuch und Olivenkorb",
-             "Die Halbpächterin", "1735 – die Familie auf dem Hof",
-             "„Wir haben dem Hügel den Wald abgerungen, Stein auf Stein, Lunetta um Lunetta.“"),
-            ("ritratto-frantoiano", "Illustriertes Porträt eines älteren Ölmüllers mit Mütze und Schürze",
-             "Der Ölmüller", "1900 – der Meister der Mühle",
-             "„Gutes Öl spürt man im Hals: Wenn es kratzt, lebt es.“"),
-            ("ritratto-raccoglitrice", "Illustriertes Porträt einer jungen Erntehelferin mit Strohhut",
-             "Die Erntehelferin", "heute – die Ernte",
-             "„Im Oktober füllt sich der Hügel mit Stimmen, Netzen und Lachen.“"),
-        ])
-        + '<p class="fineprint">Fiktive Figuren. Digital erstellte Illustrationen zur Veranschaulichung.</p>',
+        h2("Stimmen zu unserem Öl", "voci", "Bewertungen")
+        + '<p class="section-intro">Was Kenner, Freunde und Gäste über unser Öl sagen.</p>'
+        + testimonials([('<p>Eine echte Überraschung ist für mich das Belvedere-Olivenöl von Ralph und Christina Striewski. Da ich mitbekommen habe, mit wieviel Ehrgeiz man hier zur Tat geschritten ist, war meine Erwartung auch an die erste 2026er Ernte schon hoch. Doch sie wurden übertroffen.</p><p>Das Öl ist in Bezug zur Stilistik grundsätzlich fruchtbetont und weist typische Aromanoten auf, die an Zitrus und frisch geschnittenes Gras erinnern. Im Geschmack ist es erstaunlich dicht, mit angenehmer Länge und einer delikaten Schärfe im Nachhall. Auf Anhieb ist den beiden hier ein Top-Olivenöl gelungen. Kompliment!</p>', 'Toni Wallner', 'Dipl.-Sommelier und Weinhändler', None)]),
         "section--dark", label="voci")
     + band("oliveto-sera-pianura", "Der Olivenhain der Villa Belvedere im Abendlicht, mit Blick über die Ebene von Pisa bis zum Meer",
            "Von hier oben sieht man die Ebene, die einst Sumpf war, den Turm von Pisa – und am Abend das Meer, das golden wird.",
@@ -274,8 +259,8 @@ OLIVICOLTORI = (
             ("April – Mai", "Blüte", "Die Bäume bedecken sich mit kleinen weißen Blüten – die empfindlichste Zeit."),
             ("Juni – August", "Fruchtansatz", "Die Früchte bilden sich und wachsen; wir kümmern uns um Boden und Mauern."),
             ("September", "Warten", "Wir beobachten die Reife und bereiten Netze, Kisten und Werkzeug vor."),
-            ("Oktober – November", "Ernte und Pressung", "Wir ernten bei der Farbumstellung und pressen die Oliven noch am selben Tag in unserer eigenen Ölmühle."),
-            ("Dezember", "Ruhe", "Die Bäume ruhen. Wir probieren das neue Öl und danken dem Hügel."),
+            ("Oktober – November", "Ernte und Pressung", "Wir ernten bei der Farbumstellung und pressen die Oliven noch am selben Tag in unserer eigenen Ölmühle.", "raccolta-2026-pendio", "Ernte 2026 am steilen Hang: ein Mensch mit Erntekamm auf den ausgelegten Netzen unter den Olivenbäumen"),
+            ("Dezember", "Ruhe", "Die Bäume ruhen. Wir probieren das neue Öl und danken dem Hügel.", "olio-versato-2026", "Das neue Öl 2026 fließt auf einen weißen Teller"),
         ]),
         "section--dark", label="anno")
     + section(split(
@@ -403,8 +388,7 @@ PAGES = {
         "hero": "vista-belvedere-sera",
         "hero_alt": "Abendlicher Blick von der Terrasse der Villa Belvedere über die Ebene unterhalb des Monte Pisano, mit Rosen und Olivenbäumen im Vordergrund und den Lichtern des Tals am Horizont",
         "hero_cta": '<p class="hero-cta">' + btn("conte", "Die Geschichte der Villa") + btn("energia", "Unser Öl", "btn btn--ghost") + "</p>",
-        "images": ["vista-belvedere-sera", "tramonto-giardino-belvedere", "ritratto-conte", "ritratto-mezzadra",
-                   "ritratto-frantoiano", "ritratto-raccoglitrice", "oliveto-sera-pianura",
+        "images": ["vista-belvedere-sera", "tramonto-giardino-belvedere", "oliveto-sera-pianura",
                    "notte-pisa-oliveto", "crepuscolo-cipressi", "lanterna-belvedere", "pisa-durante-raccolta", "olive-controluce-sera", "olive-mature-rami"],
         "body": HOME,
     },
