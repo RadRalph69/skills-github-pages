@@ -254,6 +254,7 @@ figcaption{font-family:var(--serif);font-style:italic;font-size:1.1rem;color:var
 .pending{color:var(--ink-soft);font-style:italic}
 .band-img{object-position:50% 30%}
 .page-contatti .hero-img{object-position:50% 72%}
+.page-home .hero-img{object-position:68% 50%}
 .maps{display:grid;gap:1.6rem;margin-top:2.6rem}
 @media (min-width:760px){.maps{grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));align-items:start}}
 .maps img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%;background:#fff}
