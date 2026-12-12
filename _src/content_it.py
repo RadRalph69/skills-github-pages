@@ -251,8 +251,9 @@ OLIVICOLTORI = (
             ("Giugno – Agosto", "Allegagione", "I frutti si formano e crescono; ci prendiamo cura del suolo e dei muri."),
             ("Settembre", "Attesa", "Controlliamo la maturazione e prepariamo reti, cassette e attrezzi."),
             ("Ottobre – Novembre", "Raccolta e molitura", "Raccogliamo all’invaiatura e frangiamo le olive in giornata nel nostro frantoio.", "raccolta-2026-pendio", "Raccolta 2026 sul pendio ripido: una persona con il pettine raccoglitore sulle reti stese sotto gli olivi"),
-            ("Dicembre", "Pulizia e olio nuovo", "Liberiamo le terrazze inselvatichite da arbusti e cespugli e rendiamo di nuovo visibili le lunette. La sera assaggiamo l’olio nuovo.", "olio-versato-2026", "Il nuovo olio 2026 versato su un piatto bianco"),
-        ]),
+            ("Dicembre", "Pulizia e olio nuovo", "Liberiamo le terrazze inselvatichite da arbusti e cespugli e rendiamo di nuovo visibili le lunette. La sera assaggiamo l’olio nuovo.", "dicembre-2026-pulizia", "Dicembre 2026: una persona con berretto giallo libera l’oliveto da sterpaglie e arbusti"),
+        ])
+        + gallery([('dicembre-2026-oliveto', 'Tra due vecchi tronchi d’olivo: più in alto sul pendio una persona taglia le sterpaglie', 'Il pendio inselvatichito'), ('dicembre-2026-sega', 'Una persona con la sega sgombera rami e arbusti tra gli olivi', 'Sega e pazienza'), ('dicembre-2026-macchia', 'Una persona in abbigliamento ad alta visibilità quasi scompare nella fitta boscaglia', 'Nel cuore della macchia'), ('dicembre-2026-motosega', 'Una persona in abbigliamento ad alta visibilità inginocchiata con la motosega nel sottobosco', 'Con la motosega'), ('dicembre-2026-insieme', 'Due persone tirano insieme un cespuglio fuori dal pendio sotto gli olivi', 'Insieme'), ('dicembre-2026-ramaglie', 'Una persona in abbigliamento ad alta visibilità inginocchiata tra giovani fusti raccoglie i rami tagliati', 'Raccogliere le ramaglie')], 'Apri l’immagine grande', 'Pulizia dell’oliveto, dicembre 2026'),
         "section--dark", label="anno")
     + section(split(
         h2("Gli olivi di Belvedere", "olivi")
