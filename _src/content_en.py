@@ -236,16 +236,10 @@ OLIVICOLTORI = (
         fig("olivicoltori-ralph-christina", "Placeholder: two people and a dog among olive trees at sunset",
             "Placeholder for a photo of Ralph and Christina in the olive grove")),
         label="noi")
-    + section(
-        h2("What matters to us", "valori")
-        + '<div class="trio">'
-          "<div><h3>Respect for the hill</h3><p>We look after the dry-stone walls, let grass grow between the rows and "
-          "protect the bees, insects and birds that live in the grove.</p></div>"
-          "<div><h3>Uncompromising quality</h3><p>Early harvest, immediate milling in our own mill, laboratory analysis: we want to "
-          "know exactly what is in our oil.</p></div>"
-          "<div><h3>A shared story</h3><p>We tell the story of Belvedere and the people who lived here – because a "
-          "landscape is memory.</p></div>"
-          "</div>",
+    + section(split(
+        h2('What matters to us', "valori")
+        + '<div class="values"><div class="value"><h3>We love our trees</h3><p>It seems the trees were looking for us. They need our care to bear fruit, and we give it to them. Watching the trees and the nature on the hill, and becoming part of it, makes us happy and content. The trees give back the energy we give them – a symbiosis that is deeply fulfilling.</p></div><div class="value"><h3>Our oil is our passion</h3><p>Only those who burn for their olive oil will take on the work it demands. Tuscans call olive growing on the hills “heroic olive farming”. Now we know why, and we know how much work and devotion goes into every drop of our oil. We want to improve every detail and work with the best specialists to learn what we do not yet know. You will taste the love and devotion.</p></div><div class="value"><h3>We are part of a long story</h3><p>We accompany the trees for a while. They were on the hill before us and will still give oil after us, for those who devote their precious time to them. We admire the heroic work of the mezzadri, the farmers who built the little walls around the newly planted trees, stone by stone. We stand in their tradition and honour their effort every day.</p></div></div>',
+        photo('olive-mature-rami', 'Ripe olives among the silvery leaves of an olive tree at Belvedere', 'Ripe olives, 2026 harvest'), rev=True),
         "section--cream", label="valori")
     + section(
         h2("A year in the olive grove", "anno", "The calendar")

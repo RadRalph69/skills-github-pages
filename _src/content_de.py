@@ -242,15 +242,10 @@ OLIVICOLTORI = (
         fig("olivicoltori-ralph-christina", "Platzhalter: zwei Menschen und ein Hund zwischen Olivenbäumen im Sonnenuntergang",
             "Platzhalter für ein Foto von Ralph und Christina im Olivenhain")),
         label="noi")
-    + section(
-        h2("Was uns am Herzen liegt", "valori")
-        + '<div class="trio">'
-          "<div><h3>Respekt vor dem Hügel</h3><p>Wir pflegen die Trockenmauern, lassen Gras zwischen den Reihen wachsen "
-          "und schützen Bienen, Insekten und Vögel, die im Olivenhain leben.</p></div>"
-          "<div><h3>Qualität ohne Kompromisse</h3><p>Frühe Ernte, sofortige Verarbeitung in der eigenen Mühle, Laboranalysen: Wir wollen "
-          "genau wissen, was in unserem Öl steckt.</p></div>"
-          "<div><h3>Eine gemeinsame Geschichte</h3><p>Wir erzählen die Geschichte von Belvedere und von den Menschen, die hier gelebt haben – denn Landschaft ist Erinnerung.</p></div>"
-          "</div>",
+    + section(split(
+        h2('Was uns am Herzen liegt', "valori")
+        + '<div class="values"><div class="value"><h3>Wir lieben unsere Bäume</h3><p>Die Bäume haben uns anscheinend gesucht. Sie brauchen unsere Zuwendung, um zu produzieren, und wir geben sie ihnen. Es macht uns glücklich und zufrieden, die Bäume und die Natur auf dem Hügel zu beobachten und ein Teil davon zu werden. Die Bäume geben uns die Energie zurück, die wir ihnen geben – eine Symbiose, die zutiefst befriedigt.</p></div><div class="value"><h3>Wir brennen für unser Öl</h3><p>Nur wer für sein Olivenöl brennt, nimmt die Arbeit dafür in Kauf. Die Toskaner bezeichnen den Olivenanbau auf den Hügeln als „heroischen Olivenanbau“. Jetzt wissen wir, warum, und wissen, wie viel Arbeit und Hingabe in jedem Tropfen unseres Öls steckt. Wir wollen alle Details verbessern und arbeiten mit den besten Spezialisten, um zu lernen, was wir noch nicht wissen. Du wirst die Liebe und Hingabe schmecken.</p></div><div class="value"><h3>Wir sind Teil einer langen Geschichte</h3><p>Wir begleiten die Bäume für eine gewisse Zeit. Sie waren vor uns auf dem Hügel und werden auch nach uns noch Öl produzieren – für diejenigen, die ihnen ihre kostbare Zeit widmen. Wir bewundern die heroische Arbeit der Mezzadri, der Bauern, die Stein für Stein die Mäuerchen um die gepflanzten Bäume gebaut haben. Wir stehen in ihrer Tradition und würdigen ihre Anstrengung jeden Tag.</p></div></div>',
+        photo('olive-mature-rami', 'Reife Oliven zwischen silbrigen Blättern an einem Olivenbaum in Belvedere', 'Reife Oliven, Ernte 2026'), rev=True),
         "section--cream", label="valori")
     + section(
         h2("Ein Jahr im Olivenhain", "anno", "Der Kalender")

@@ -238,16 +238,10 @@ OLIVICOLTORI = (
         fig("olivicoltori-ralph-christina", "Segnaposto: due persone e un cane tra gli olivi al tramonto",
             "Segnaposto per una foto di Ralph e Christina nell’oliveto")),
         label="noi")
-    + section(
-        h2("Cosa ci sta a cuore", "valori")
-        + '<div class="trio">'
-          "<div><h3>Rispetto per la collina</h3><p>Curiamo i muri a secco, lasciamo crescere l’erba tra i filari e "
-          "proteggiamo api, insetti e uccelli che vivono nell’oliveto.</p></div>"
-          "<div><h3>Qualità senza compromessi</h3><p>Raccolta precoce, molitura immediata nel nostro frantoio, analisi di laboratorio: "
-          "vogliamo sapere esattamente cosa c’è nel nostro olio.</p></div>"
-          "<div><h3>Una storia condivisa</h3><p>Raccontiamo la storia di Belvedere e delle persone che l’hanno "
-          "vissuta, perché il paesaggio è memoria.</p></div>"
-          "</div>",
+    + section(split(
+        h2('Ciò che ci sta a cuore', "valori")
+        + '<div class="values"><div class="value"><h3>Amiamo i nostri alberi</h3><p>Sembra che siano stati gli alberi a cercarci. Hanno bisogno delle nostre cure per dare frutto, e noi gliele diamo. Ci rende felici e sereni osservare gli alberi e la natura sulla collina e diventarne parte. Gli alberi ci restituiscono l’energia che diamo loro: una simbiosi che appaga profondamente.</p></div><div class="value"><h3>La passione per il nostro olio</h3><p>Solo chi arde di passione per il proprio olio accetta tutto il lavoro che richiede. I toscani chiamano la coltivazione dell’olivo sulle colline «olivicoltura eroica». Ora sappiamo perché, e sappiamo quanto lavoro e quanta dedizione ci sono in ogni goccia del nostro olio. Vogliamo migliorare ogni dettaglio e lavoriamo con i migliori specialisti per imparare ciò che ancora non sappiamo. Sentirai l’amore e la dedizione nel gusto.</p></div><div class="value"><h3>Siamo parte di una lunga storia</h3><p>Accompagniamo gli alberi per un certo tempo. Erano sulla collina prima di noi e daranno olio anche dopo di noi, a chi dedicherà loro il proprio tempo prezioso. Ammiriamo il lavoro eroico dei mezzadri, i contadini che, pietra su pietra, costruirono i muretti attorno agli olivi appena piantati. Siamo parte della loro tradizione e ne onoriamo la fatica ogni giorno.</p></div></div>',
+        photo('olive-mature-rami', 'Olive mature tra le foglie argentate di un olivo di Belvedere', 'Olive mature, raccolta 2026'), rev=True),
         "section--cream", label="valori")
     + section(
         h2("Un anno nell’oliveto", "anno", "Il calendario")
