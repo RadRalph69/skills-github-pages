@@ -255,8 +255,9 @@ OLIVICOLTORI = (
             ("Juni – August", "Fruchtansatz", "Die Früchte bilden sich und wachsen; wir kümmern uns um Boden und Mauern."),
             ("September", "Warten", "Wir beobachten die Reife und bereiten Netze, Kisten und Werkzeug vor."),
             ("Oktober – November", "Ernte und Pressung", "Wir ernten bei der Farbumstellung und pressen die Oliven noch am selben Tag in unserer eigenen Ölmühle.", "raccolta-2026-pendio", "Ernte 2026 am steilen Hang: ein Mensch mit Erntekamm auf den ausgelegten Netzen unter den Olivenbäumen"),
-            ("Dezember", "Freischneiden und neues Öl", "Wir befreien verwilderte Terrassen von Sträuchern und Büschen und machen die Lunette wieder sichtbar. Abends probieren wir das neue Öl.", "olio-versato-2026", "Das neue Öl 2026 fließt auf einen weißen Teller"),
-        ]),
+            ("Dezember", "Freischneiden und neues Öl", "Wir befreien verwilderte Terrassen von Sträuchern und Büschen und machen die Lunette wieder sichtbar. Abends probieren wir das neue Öl.", "dicembre-2026-pulizia", "Dezember 2026: Ein Mensch mit gelber Mütze schneidet im Olivenhain Gestrüpp und Sträucher frei"),
+        ])
+        + gallery([('dicembre-2026-oliveto', 'Zwischen zwei alten Olivenstämmen hindurch: ein Mensch schneidet weiter oben am Hang Gestrüpp frei', 'Der verwilderte Hang'), ('dicembre-2026-sega', 'Ein Mensch mit Säge räumt Äste und Sträucher zwischen den Olivenbäumen', 'Säge und Geduld'), ('dicembre-2026-macchia', 'Ein Mensch in Warnkleidung verschwindet fast im dichten Buschwerk am Hang', 'Mitten in der Macchia'), ('dicembre-2026-motosega', 'Ein Mensch in Warnkleidung kniet mit der Motorsäge im Unterholz', 'Mit der Motorsäge'), ('dicembre-2026-insieme', 'Zwei Menschen ziehen gemeinsam einen Busch aus dem Hang unter den Olivenbäumen', 'Gemeinsam anpacken'), ('dicembre-2026-ramaglie', 'Ein Mensch in Warnkleidung kniet zwischen jungen Stämmen und räumt abgeschnittene Äste zusammen', 'Äste aufräumen')], 'Bild groß öffnen', 'Freischneiden im Olivenhain, Dezember 2026'),
         "section--dark", label="anno")
     + section(split(
         h2("Die Olivenbäume von Belvedere", "olivi")

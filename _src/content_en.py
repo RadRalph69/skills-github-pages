@@ -249,8 +249,9 @@ OLIVICOLTORI = (
             ("June – August", "Fruit set", "The fruit forms and grows; we tend the soil and the walls."),
             ("September", "Waiting", "We watch the olives ripen and prepare nets, crates and tools."),
             ("October – November", "Harvest and milling", "We pick as the olives turn colour and press them the same day in our own mill.", "raccolta-2026-pendio", "2026 harvest on the steep slope: a person with a harvesting rake on nets spread beneath the olive trees"),
-            ("December", "Clearing and new oil", "We free overgrown terraces from shrubs and bushes and bring the lunette back into view. In the evenings we taste the new oil.", "olio-versato-2026", "The new 2026 oil pouring onto a white plate"),
-        ]),
+            ("December", "Clearing and new oil", "We free overgrown terraces from shrubs and bushes and bring the lunette back into view. In the evenings we taste the new oil.", "dicembre-2026-pulizia", "December 2026: a person in a yellow beanie clearing scrub and shrubs in the olive grove"),
+        ])
+        + gallery([('dicembre-2026-oliveto', 'Between two old olive trunks: further up the slope a person is clearing scrub', 'The overgrown slope'), ('dicembre-2026-sega', 'A person with a saw clearing branches and shrubs between the olive trees', 'Saw and patience'), ('dicembre-2026-macchia', 'A person in high-visibility clothing almost disappears into the dense scrub on the slope', 'Deep in the macchia'), ('dicembre-2026-motosega', 'A person in high-visibility clothing kneeling with a chainsaw in the undergrowth', 'With the chainsaw'), ('dicembre-2026-insieme', 'Two people pulling a bush out of the slope together beneath the olive trees', 'Working together'), ('dicembre-2026-ramaglie', 'A person in high-visibility clothing kneeling between young stems, gathering cut branches', 'Gathering the cuttings')], 'Open large image', 'Clearing the olive grove, December 2026'),
         "section--dark", label="anno")
     + section(split(
         h2("The olive trees of Belvedere", "olivi")
