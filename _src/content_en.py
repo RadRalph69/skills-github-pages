@@ -53,7 +53,7 @@ HOME = (
              "Almost five hundred years of history: the Counts della Seta, the mezzadri, the lunette and the Villa’s rebirth."),
             ("energia", "olio-versato-2026", "Green-gold olive oil pouring from a Villa Belvedere bottle onto a white plate", "Oil, Energy of Life",
              "What makes an organic, polyphenol-rich extra virgin olive oil special – explained simply."),
-            ("olivicoltori", "olivicoltori-ralph-christina", "Two people among olive trees at sunset", "The Olive Growers",
+            ("olivicoltori", "ralph-christina-muro", "Ralph and Christina Striewski sitting on a stone wall in their olive grove", "The Olive Growers",
              "Ralph and Christina Striewski: at Belvedere since 2024, with their hands in the soil and their eyes on the trees."),
         ], MORE), label="storie")
     + section(
@@ -233,13 +233,12 @@ OLIVICOLTORI = (
           "<p>We were not born farmers: we have learned – and learn every day – from our neighbours, from those who "
           "tended the grove before us and from the trees themselves. With them, we carry on work that began almost three "
           "hundred years ago, when the mezzadri planted the first olive trees.</p>",
-        fig("olivicoltori-ralph-christina", "Placeholder: two people and a dog among olive trees at sunset",
-            "Placeholder for a photo of Ralph and Christina in the olive grove")),
+        fig("ralph-christina-lunetta", "Ralph and Christina Striewski, smiling, sitting on a stone lunetta beneath an old olive tree", "Ralph and Christina in their olive grove")),
         label="noi")
     + section(split(
         h2('What matters to us', "valori")
         + '<div class="values"><div class="value"><h3>We love our trees</h3><p>It seems the trees were looking for us. They need our care to bear fruit, and we give it to them. Watching the trees and the nature on the hill, and becoming part of it, makes us happy and content. The trees give back the energy we give them – a symbiosis that is deeply fulfilling.</p></div><div class="value"><h3>Our oil is our passion</h3><p>Only those who burn for their olive oil will take on the work it demands. Tuscans call olive growing on the hills “heroic olive farming”. Now we know why, and we know how much work and devotion goes into every drop of our oil. We want to improve every detail and work with the best specialists to learn what we do not yet know. You will taste the love and devotion.</p></div><div class="value"><h3>We are part of a long story</h3><p>We accompany the trees for a while. They were on the hill before us and will still give oil after us, for those who devote their precious time to them. We admire the heroic work of the mezzadri, the farmers who built the little walls around the newly planted trees, stone by stone. We stand in their tradition and honour their effort every day.</p></div></div>',
-        photo('olive-mature-rami', 'Ripe olives among the silvery leaves of an olive tree at Belvedere', 'Ripe olives, 2026 harvest'), rev=True),
+        fig("ralph-christina-olivo", "Ralph and Christina Striewski standing beneath an old olive tree in the afternoon light", "Beneath one of our centuries-old olive trees"), rev=True),
         "section--cream", label="valori")
     + section(
         h2("A year in the olive grove", "anno", "The calendar")
@@ -402,7 +401,7 @@ PAGES = {
         "lead": "Ralph and Christina Striewski: a new chapter in a story almost five centuries long.",
         "hero": "sera-cipressi-pianura", "hero_alt": "Evening at Villa Belvedere: cypresses and olive trees silhouetted against the sunset over the plain of Pisa",
         "schema": "AboutPage",
-        "images": ["sera-cipressi-pianura", "olivicoltori-ralph-christina", "raccolta-2026-albero"],
+        "images": ["sera-cipressi-pianura", "ralph-christina-lunetta", "ralph-christina-olivo", "raccolta-2026-albero"],
         "body": OLIVICOLTORI,
     },
     "contatti": {

@@ -52,7 +52,7 @@ HOME = (
              "Fast 500 Jahre Geschichte: die Grafen della Seta, die Mezzadri, die Lunette und die Wiedergeburt der Villa."),
             ("energia", "olio-versato-2026", "Grüngoldenes Olivenöl fließt aus einer Flasche der Villa Belvedere auf einen weißen Teller", "Öl, Energie des Lebens",
              "Was ein biologisches Olivenöl extra vergine mit vielen Polyphenolen besonders macht – einfach erklärt."),
-            ("olivicoltori", "olivicoltori-ralph-christina", "Zwei Menschen zwischen Olivenbäumen im Sonnenuntergang", "Die Ölbauern",
+            ("olivicoltori", "ralph-christina-muro", "Ralph und Christina Striewski sitzen auf einer Steinmauer in ihrem Olivenhain", "Die Ölbauern",
              "Ralph und Christina Striewski: seit 2024 in Belvedere, mit den Händen in der Erde und dem Blick auf die Bäume."),
         ], MORE), label="storie")
     + section(
@@ -239,13 +239,12 @@ OLIVICOLTORI = (
           "<p>Wir sind keine geborenen Landwirte: Wir haben gelernt – und lernen jeden Tag – von den Nachbarn, von denen, "
           "die den Hain vor uns gepflegt haben, und von den Bäumen selbst. Mit ihnen führen wir eine Arbeit fort, die vor "
           "fast 300 Jahren begann, als die Mezzadri die ersten Olivenbäume pflanzten.</p>",
-        fig("olivicoltori-ralph-christina", "Platzhalter: zwei Menschen und ein Hund zwischen Olivenbäumen im Sonnenuntergang",
-            "Platzhalter für ein Foto von Ralph und Christina im Olivenhain")),
+        fig("ralph-christina-lunetta", "Ralph und Christina Striewski sitzen lachend auf einer Lunetta unter einem alten Olivenbaum", "Ralph und Christina in ihrem Olivenhain")),
         label="noi")
     + section(split(
         h2('Was uns am Herzen liegt', "valori")
         + '<div class="values"><div class="value"><h3>Wir lieben unsere Bäume</h3><p>Die Bäume haben uns anscheinend gesucht. Sie brauchen unsere Zuwendung, um zu produzieren, und wir geben sie ihnen. Es macht uns glücklich und zufrieden, die Bäume und die Natur auf dem Hügel zu beobachten und ein Teil davon zu werden. Die Bäume geben uns die Energie zurück, die wir ihnen geben – eine Symbiose, die zutiefst befriedigt.</p></div><div class="value"><h3>Wir brennen für unser Öl</h3><p>Nur wer für sein Olivenöl brennt, nimmt die Arbeit dafür in Kauf. Die Toskaner bezeichnen den Olivenanbau auf den Hügeln als „heroischen Olivenanbau“. Jetzt wissen wir, warum, und wissen, wie viel Arbeit und Hingabe in jedem Tropfen unseres Öls steckt. Wir wollen alle Details verbessern und arbeiten mit den besten Spezialisten, um zu lernen, was wir noch nicht wissen. Du wirst die Liebe und Hingabe schmecken.</p></div><div class="value"><h3>Wir sind Teil einer langen Geschichte</h3><p>Wir begleiten die Bäume für eine gewisse Zeit. Sie waren vor uns auf dem Hügel und werden auch nach uns noch Öl produzieren – für diejenigen, die ihnen ihre kostbare Zeit widmen. Wir bewundern die heroische Arbeit der Mezzadri, der Bauern, die Stein für Stein die Mäuerchen um die gepflanzten Bäume gebaut haben. Wir stehen in ihrer Tradition und würdigen ihre Anstrengung jeden Tag.</p></div></div>',
-        photo('olive-mature-rami', 'Reife Oliven zwischen silbrigen Blättern an einem Olivenbaum in Belvedere', 'Reife Oliven, Ernte 2026'), rev=True),
+        fig("ralph-christina-olivo", "Ralph und Christina Striewski stehen unter einem alten Olivenbaum im Nachmittagslicht", "Unter einem unserer jahrhundertealten Olivenbäume"), rev=True),
         "section--cream", label="valori")
     + section(
         h2("Ein Jahr im Olivenhain", "anno", "Der Kalender")
@@ -417,7 +416,7 @@ PAGES = {
         "lead": "Ralph und Christina Striewski: ein neues Kapitel in einer Geschichte, die fast fünf Jahrhunderte zurückreicht.",
         "hero": "sera-cipressi-pianura", "hero_alt": "Abend in der Villa Belvedere: Zypressen und Olivenbäume als Silhouette vor dem Sonnenuntergang über der Ebene von Pisa",
         "schema": "AboutPage",
-        "images": ["sera-cipressi-pianura", "olivicoltori-ralph-christina", "raccolta-2026-albero"],
+        "images": ["sera-cipressi-pianura", "ralph-christina-lunetta", "ralph-christina-olivo", "raccolta-2026-albero"],
         "body": OLIVICOLTORI,
     },
     "contatti": {
