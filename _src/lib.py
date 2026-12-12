@@ -237,14 +237,15 @@ def maps(items, open_label):
     return f'<div class="maps">{"".join(out)}</div>'
 
 
-def gallery(items, open_label, credit_text):
+def gallery(items, open_label, credit_text, cls=""):
     """Quadratische Bildergalerie (Stimmungsbilder); Klick öffnet die große Version. items: [(name, alt, caption)]"""
     out = []
     for name, alt, caption in items:
         big = variants(name)[-1][2]
         out.append(f'<figure><a href="{{{{BASE}}}}assets/img/{big}" title="{open_label}">'
                    f'{img(name, alt, "(min-width: 960px) 33vw, 50vw")}</a><figcaption>{caption}</figcaption></figure>')
-    return f'<div class="gallery">{"".join(out)}</div><p class="fineprint">{credit_text}</p>'
+    c = f" {cls}" if cls else ""
+    return f'<div class="gallery{c}">{"".join(out)}</div><p class="fineprint">{credit_text}</p>'
 
 
 def testimonials(items):

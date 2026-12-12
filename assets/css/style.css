@@ -263,6 +263,7 @@ figcaption{font-family:var(--serif);font-style:italic;font-size:1.1rem;color:var
 .gallery img{aspect-ratio:1/1;object-fit:cover;width:100%;border-radius:var(--radius);transition:transform .4s,filter .4s;filter:saturate(.92)}
 .gallery a{display:block;overflow:hidden;border-radius:var(--radius)}
 .gallery a:hover img{transform:scale(1.04);filter:saturate(1.05)}
+.gallery--wide img{aspect-ratio:4/3}
 .gallery figcaption{font-size:.98rem;margin-top:.45rem}
 .calendar li.has-img{padding-top:0;overflow:hidden}
 .cal-img{margin:0 -1.5rem 1.1rem}
