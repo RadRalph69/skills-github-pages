@@ -41,4 +41,82 @@
         .then(function () { button.disabled = false; });
     });
   }
+
+  // Bildvergrößerung (Lightbox) für Karten, Galerie und historische Bilder
+  var LB_LABELS = {
+    it: { close: 'Chiudi', prev: 'Immagine precedente', next: 'Immagine successiva', dialog: 'Immagine ingrandita' },
+    de: { close: 'Schließen', prev: 'Vorheriges Bild', next: 'Nächstes Bild', dialog: 'Vergrößertes Bild' },
+    en: { close: 'Close', prev: 'Previous image', next: 'Next image', dialog: 'Enlarged image' }
+  };
+  var lang = (document.documentElement.lang || 'it').slice(0, 2);
+  var L = LB_LABELS[lang] || LB_LABELS.it;
+  var links = Array.prototype.slice.call(document.querySelectorAll('.maps a, .gallery a'));
+  if (links.length) {
+    var box = document.createElement('div');
+    box.className = 'lightbox';
+    box.setAttribute('role', 'dialog');
+    box.setAttribute('aria-modal', 'true');
+    box.setAttribute('aria-label', L.dialog);
+    box.hidden = true;
+    box.innerHTML = '<button type="button" class="lb-btn lb-close" aria-label="' + L.close + '">&times;</button>' +
+      '<button type="button" class="lb-btn lb-prev" aria-label="' + L.prev + '">&#8249;</button>' +
+      '<figure class="lb-fig"><img class="lb-img" alt=""><figcaption class="lb-cap"></figcaption></figure>' +
+      '<button type="button" class="lb-btn lb-next" aria-label="' + L.next + '">&#8250;</button>';
+    document.body.appendChild(box);
+    var imgEl = box.querySelector('.lb-img'), capEl = box.querySelector('.lb-cap');
+    var group = [], idx = 0, lastFocus = null, startX = null;
+    var show = function (i) {
+      idx = (i + group.length) % group.length;
+      var a = group[idx], thumb = a.querySelector('img'), fig = a.closest('figure');
+      var cap = fig && fig.querySelector('figcaption');
+      imgEl.src = a.getAttribute('href');
+      imgEl.alt = thumb ? thumb.alt : '';
+      capEl.innerHTML = cap ? cap.innerHTML : '';
+      box.classList.toggle('lb-single', group.length < 2);
+    };
+    var open = function (a) {
+      var container = a.closest('.maps, .gallery');
+      group = Array.prototype.slice.call(container.querySelectorAll('a'));
+      lastFocus = a;
+      show(group.indexOf(a));
+      box.hidden = false;
+      document.documentElement.classList.add('lb-open');
+      box.querySelector('.lb-close').focus();
+    };
+    var close = function () {
+      box.hidden = true;
+      imgEl.removeAttribute('src');
+      document.documentElement.classList.remove('lb-open');
+      if (lastFocus) lastFocus.focus();
+    };
+    links.forEach(function (a) {
+      a.addEventListener('click', function (e) {
+        if (e.metaKey || e.ctrlKey || e.shiftKey || e.button === 1) return; // neuer Tab bleibt möglich
+        e.preventDefault();
+        open(a);
+      });
+    });
+    box.querySelector('.lb-close').addEventListener('click', close);
+    box.querySelector('.lb-prev').addEventListener('click', function () { show(idx - 1); });
+    box.querySelector('.lb-next').addEventListener('click', function () { show(idx + 1); });
+    box.addEventListener('click', function (e) { if (e.target === box || e.target.classList.contains('lb-fig')) close(); });
+    document.addEventListener('keydown', function (e) {
+      if (box.hidden) return;
+      if (e.key === 'Escape') { e.preventDefault(); close(); }
+      else if (e.key === 'ArrowLeft') show(idx - 1);
+      else if (e.key === 'ArrowRight') show(idx + 1);
+      else if (e.key === 'Tab') { // Fokus im Dialog halten
+        var f = Array.prototype.slice.call(box.querySelectorAll('button')).filter(function (b) { return b.offsetParent !== null; });
+        var first = f[0], last = f[f.length - 1];
+        if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+        else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+      }
+    });
+    box.addEventListener('touchstart', function (e) { startX = e.touches[0].clientX; }, { passive: true });
+    box.addEventListener('touchend', function (e) {
+      if (startX === null) return;
+      var dx = e.changedTouches[0].clientX - startX; startX = null;
+      if (Math.abs(dx) > 50 && group.length > 1) show(idx + (dx < 0 ? 1 : -1));
+    });
+  }
 })();

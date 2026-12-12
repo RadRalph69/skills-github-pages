@@ -49,11 +49,11 @@ HOME = (
     + section(
         h2("Tre storie, un solo olio", "storie")
         + cards([
-            ("conte", "frantoio-antico", "L’antica macina in pietra del frantoio del conte", "L’Olio del Conte",
-             "Quasi cinquecento anni di storia: i conti della Seta, i mezzadri, le lunette e la rinascita della Villa."),
+            ("conte", "ki-mezzadri-frantoio", "Ricostruzione in stile fotografia d’epoca seppiata: mezzadri al lavoro nell’antico frantoio della Villa di Corliano, macine in pietra e torchio", "L’Olio del Conte",
+             "Quasi cinquecento anni di storia: i conti della Seta, i mezzadri, le lunette e la rinascita della Villa.", "Immagine generata con IA"),
             ("energia", "olio-versato-2026", "Olio extravergine verde-oro versato da una bottiglia di Villa Belvedere su un piatto bianco", "Olio, Energia della Vita",
              "Che cosa rende speciale un extravergine biologico ricco di polifenoli – spiegato con semplicità."),
-            ("olivicoltori", "ralph-christina-muro", "Ralph e Christina Striewski seduti su un muretto in pietra nel loro oliveto", "Gli Olivicoltori",
+            ("olivicoltori", "ralph-christina-collina", "Ralph e Christina Striewski seduti su un muretto, sullo sfondo la collina con gli olivi", "Gli Olivicoltori",
              "Ralph e Christina Striewski: dal 2024 a Belvedere, con le mani nella terra e lo sguardo sugli olivi."),
         ], MORE), label="storie")
     + section(
@@ -111,7 +111,7 @@ CONTE = (
           "battendo i rami con lunghe pertiche sopra teli stesi a terra. Le donne accudivano l’orto, gli animali e "
           "la casa; i bambini raccoglievano le olive cadute, una per una. Metà del raccolto spettava al conte.</p>",
         fig("olivo-lunetta", "Un vecchio olivo sulla sua lunetta, il muretto in pietra a mezzaluna, nella luce del pomeriggio", "Un olivo nella sua lunetta, il muretto a mezzaluna costruito dai mezzadri"))
-        + ki_row('Così poteva apparire allora', 'Non esistono fotografie dei mezzadri di Belvedere. Queste immagini ricostruiscono, nello stile delle fotografie d’epoca, come poteva svolgersi il lavoro sulla collina.', [('ki-mezzadri-ernte', 'Ricostruzione in stile fotografia d’epoca seppiata: una famiglia di mezzadri raccoglie le olive su teli, uomini sulle scale con lunghe pertiche, un asino con le ceste', 'La raccolta delle olive'), ('ki-mezzadri-lunetta', 'Ricostruzione in stile fotografia d’epoca seppiata: due contadini costruiscono un muretto a secco a mezzaluna attorno a un giovane olivo', 'La costruzione di una lunetta'), ('ki-mezzadri-famiglia', 'Ricostruzione in stile fotografia d’epoca seppiata: ritratto di una famiglia di mezzadri di tre generazioni davanti a una casa colonica in pietra', 'Una famiglia di mezzadri')], 'Immagine generata con IA, non una fotografia storica', 'Apri l’immagine in grande'),
+        + ki_row('Così poteva apparire allora', 'Non esistono fotografie dei mezzadri di Belvedere. Queste immagini ricostruiscono, nello stile delle fotografie d’epoca, come poteva svolgersi il lavoro sulla collina.', [('ki-mezzadri-ernte', 'Ricostruzione in stile fotografia d’epoca seppiata: una famiglia di mezzadri raccoglie le olive su teli, uomini sulle scale con lunghe pertiche, un asino con le ceste', 'La raccolta delle olive'), ('ki-mezzadri-lunetta', 'Ricostruzione in stile fotografia d’epoca seppiata: due contadini costruiscono un muretto a secco a mezzaluna attorno a un giovane olivo', 'La costruzione di una lunetta'), ('ki-mezzadri-famiglia', 'Ricostruzione in stile fotografia d’epoca seppiata: ritratto di una famiglia di mezzadri di tre generazioni davanti a una casa colonica in pietra', 'Una famiglia di mezzadri'), ('ki-mezzadri-frantoio', 'Ricostruzione in stile fotografia d’epoca seppiata: mezzadri versano olive nella vasca delle macine e impilano i fiscoli sul torchio nell’antico frantoio di Corliano', 'Nel frantoio di Corliano')], 'Immagine generata con IA, non una fotografia storica', 'Apri l’immagine in grande'),
         "section--dark", label="lunette")
     + section(split(
         h2("Dal frantoio del conte al nostro frantoio", "frantoio")
@@ -246,12 +246,12 @@ OLIVICOLTORI = (
     + section(
         h2("Un anno nell’oliveto", "anno", "Il calendario")
         + calendar([
-            ("Gennaio – Marzo", "Potatura", "Alleggeriamo le chiome perché luce e aria entrino nella pianta."),
+            ("Gennaio – Marzo", "Potatura", "Alleggeriamo le chiome perché luce e aria entrino nella pianta. Sugli alberi vecchi e trascurati facciamo la potatura di riforma, perché rinnovino la chioma e tornino a produrre."),
             ("Aprile – Maggio", "Fioritura", "Gli olivi si coprono di piccoli fiori bianchi: è il momento più delicato."),
             ("Giugno – Agosto", "Allegagione", "I frutti si formano e crescono; ci prendiamo cura del suolo e dei muri."),
             ("Settembre", "Attesa", "Controlliamo la maturazione e prepariamo reti, cassette e attrezzi."),
             ("Ottobre – Novembre", "Raccolta e molitura", "Raccogliamo all’invaiatura e frangiamo le olive in giornata nel nostro frantoio.", "raccolta-2026-pendio", "Raccolta 2026 sul pendio ripido: una persona con il pettine raccoglitore sulle reti stese sotto gli olivi"),
-            ("Dicembre", "Riposo", "Gli alberi si riposano. Noi assaggiamo il nuovo olio e ringraziamo la collina.", "olio-versato-2026", "Il nuovo olio 2026 versato su un piatto bianco"),
+            ("Dicembre", "Pulizia e olio nuovo", "Liberiamo le terrazze inselvatichite da arbusti e cespugli e rendiamo di nuovo visibili le lunette. La sera assaggiamo l’olio nuovo.", "olio-versato-2026", "Il nuovo olio 2026 versato su un piatto bianco"),
         ]),
         "section--dark", label="anno")
     + section(split(
@@ -387,7 +387,7 @@ PAGES = {
         "lead": "Da casa colonica dei mezzadri a oliveto biologico con frantoio proprio: la storia di Villa Belvedere.",
         "hero": "tramonto-olive-silhouette", "hero_alt": "Rami di olivo con olive in controluce contro il cielo rosso del tramonto a Belvedere",
         "schema": "Article",
-        "images": ["tramonto-olive-silhouette", "ki-mezzadri-ernte", "ki-mezzadri-lunetta", "ki-mezzadri-famiglia", "oliveto-sera-pianura", "olivo-lunetta", "corliano-frantoio-1901", "corliano-facciata", "oliveto-sera-cielo"],
+        "images": ["tramonto-olive-silhouette", "ki-mezzadri-ernte", "ki-mezzadri-lunetta", "ki-mezzadri-famiglia", "ki-mezzadri-frantoio", "oliveto-sera-pianura", "olivo-lunetta", "corliano-frantoio-1901", "corliano-facciata", "oliveto-sera-cielo"],
         "body": CONTE,
     },
     "energia": {

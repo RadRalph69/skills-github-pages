@@ -48,11 +48,11 @@ HOME = (
     + section(
         h2("Drei Geschichten, ein Öl", "storie")
         + cards([
-            ("conte", "frantoio-antico", "Der alte Mühlstein in der Ölmühle des Grafen", "Öl des Grafen",
-             "Fast 500 Jahre Geschichte: die Grafen della Seta, die Mezzadri, die Lunette und die Wiedergeburt der Villa."),
+            ("conte", "ki-mezzadri-frantoio", "Nachempfundene Darstellung im Stil einer alten Sepia-Fotografie: Mezzadri arbeiten in der alten Ölmühle der Villa di Corliano, Mühlsteine und Presse", "Öl des Grafen",
+             "Fast 500 Jahre Geschichte: die Grafen della Seta, die Mezzadri, die Lunette und die Wiedergeburt der Villa.", "KI-generierte Darstellung"),
             ("energia", "olio-versato-2026", "Grüngoldenes Olivenöl fließt aus einer Flasche der Villa Belvedere auf einen weißen Teller", "Öl, Energie des Lebens",
              "Was ein biologisches Olivenöl extra vergine mit vielen Polyphenolen besonders macht – einfach erklärt."),
-            ("olivicoltori", "ralph-christina-muro", "Ralph und Christina Striewski sitzen auf einer Steinmauer in ihrem Olivenhain", "Die Ölbauern",
+            ("olivicoltori", "ralph-christina-collina", "Ralph und Christina Striewski auf einer Steinmauer, im Hintergrund der Hügel mit den Olivenbäumen", "Die Ölbauern",
              "Ralph und Christina Striewski: seit 2024 in Belvedere, mit den Händen in der Erde und dem Blick auf die Bäume."),
         ], MORE), label="storie")
     + section(
@@ -112,7 +112,7 @@ CONTE = (
           "Haus; die Kinder sammelten die heruntergefallenen Oliven auf, eine nach der anderen. Die Hälfte der Ernte "
           "gehörte dem Grafen.</p>",
         fig("olivo-lunetta", "Ein alter Olivenbaum auf seiner Lunetta, dem halbmondförmigen Steinmäuerchen, im Nachmittagslicht", "Ein Olivenbaum in seiner Lunetta, dem halbmondförmigen Mäuerchen der Mezzadri"))
-        + ki_row('So könnte es damals ausgesehen haben', 'Von den Mezzadri in Belvedere gibt es keine Fotografien. Diese Bilder zeigen im Stil alter Fotografien, wie die Arbeit auf dem Hügel ausgesehen haben könnte.', [('ki-mezzadri-ernte', 'Nachempfundene Darstellung im Stil einer alten Sepia-Fotografie: eine Mezzadri-Familie erntet Oliven auf Tüchern, Männer auf Leitern mit langen Stangen, ein Esel mit Körben', 'Die Olivenernte'), ('ki-mezzadri-lunetta', 'Nachempfundene Darstellung im Stil einer alten Sepia-Fotografie: zwei Bauern bauen ein halbmondförmiges Trockenmäuerchen um einen jungen Olivenbaum', 'Der Bau einer Lunetta'), ('ki-mezzadri-famiglia', 'Nachempfundene Darstellung im Stil einer alten Sepia-Fotografie: Porträt einer Mezzadri-Familie aus drei Generationen vor einem steinernen Bauernhaus', 'Eine Mezzadri-Familie')], 'KI-generierte Darstellung, keine historische Aufnahme', 'Bild groß öffnen'),
+        + ki_row('So könnte es damals ausgesehen haben', 'Von den Mezzadri in Belvedere gibt es keine Fotografien. Diese Bilder zeigen im Stil alter Fotografien, wie die Arbeit auf dem Hügel ausgesehen haben könnte.', [('ki-mezzadri-ernte', 'Nachempfundene Darstellung im Stil einer alten Sepia-Fotografie: eine Mezzadri-Familie erntet Oliven auf Tüchern, Männer auf Leitern mit langen Stangen, ein Esel mit Körben', 'Die Olivenernte'), ('ki-mezzadri-lunetta', 'Nachempfundene Darstellung im Stil einer alten Sepia-Fotografie: zwei Bauern bauen ein halbmondförmiges Trockenmäuerchen um einen jungen Olivenbaum', 'Der Bau einer Lunetta'), ('ki-mezzadri-famiglia', 'Nachempfundene Darstellung im Stil einer alten Sepia-Fotografie: Porträt einer Mezzadri-Familie aus drei Generationen vor einem steinernen Bauernhaus', 'Eine Mezzadri-Familie'), ('ki-mezzadri-frantoio', 'Nachempfundene Darstellung im Stil einer alten Sepia-Fotografie: Mezzadri schütten Oliven in das Mühlsteinbecken und stapeln Fiscoli auf der Presse in der alten Ölmühle von Corliano', 'In der Ölmühle von Corliano')], 'KI-generierte Darstellung, keine historische Aufnahme', 'Bild groß öffnen'),
         "section--dark", label="lunette")
     + section(split(
         h2("Von der Ölmühle des Grafen zur eigenen Ölmühle", "frantoio")
@@ -250,12 +250,12 @@ OLIVICOLTORI = (
     + section(
         h2("Ein Jahr im Olivenhain", "anno", "Der Kalender")
         + calendar([
-            ("Januar – März", "Schnitt", "Wir lichten die Kronen aus, damit Licht und Luft in den Baum gelangen."),
+            ("Januar – März", "Schnitt", "Wir lichten die Kronen aus, damit Licht und Luft in den Baum gelangen. Alte, vernachlässigte Bäume bekommen die Potatura di riforma, einen Verjüngungsschnitt, damit sie neu austreiben und wieder tragen."),
             ("April – Mai", "Blüte", "Die Bäume bedecken sich mit kleinen weißen Blüten – die empfindlichste Zeit."),
             ("Juni – August", "Fruchtansatz", "Die Früchte bilden sich und wachsen; wir kümmern uns um Boden und Mauern."),
             ("September", "Warten", "Wir beobachten die Reife und bereiten Netze, Kisten und Werkzeug vor."),
             ("Oktober – November", "Ernte und Pressung", "Wir ernten bei der Farbumstellung und pressen die Oliven noch am selben Tag in unserer eigenen Ölmühle.", "raccolta-2026-pendio", "Ernte 2026 am steilen Hang: ein Mensch mit Erntekamm auf den ausgelegten Netzen unter den Olivenbäumen"),
-            ("Dezember", "Ruhe", "Die Bäume ruhen. Wir probieren das neue Öl und danken dem Hügel.", "olio-versato-2026", "Das neue Öl 2026 fließt auf einen weißen Teller"),
+            ("Dezember", "Freischneiden und neues Öl", "Wir befreien verwilderte Terrassen von Sträuchern und Büschen und machen die Lunette wieder sichtbar. Abends probieren wir das neue Öl.", "olio-versato-2026", "Das neue Öl 2026 fließt auf einen weißen Teller"),
         ]),
         "section--dark", label="anno")
     + section(split(
@@ -395,7 +395,7 @@ PAGES = {
         "lead": "Vom Bauernhaus der Halbpächter zum Bio-Olivenhain mit eigener Ölmühle: die Geschichte der Villa Belvedere.",
         "hero": "tramonto-olive-silhouette", "hero_alt": "Olivenzweige mit Oliven als Silhouette vor dem Abendrot über Belvedere",
         "schema": "Article",
-        "images": ["tramonto-olive-silhouette", "ki-mezzadri-ernte", "ki-mezzadri-lunetta", "ki-mezzadri-famiglia", "oliveto-sera-pianura", "olivo-lunetta", "corliano-frantoio-1901", "corliano-facciata", "oliveto-sera-cielo"],
+        "images": ["tramonto-olive-silhouette", "ki-mezzadri-ernte", "ki-mezzadri-lunetta", "ki-mezzadri-famiglia", "ki-mezzadri-frantoio", "oliveto-sera-pianura", "olivo-lunetta", "corliano-frantoio-1901", "corliano-facciata", "oliveto-sera-cielo"],
         "body": CONTE,
     },
     "energia": {
