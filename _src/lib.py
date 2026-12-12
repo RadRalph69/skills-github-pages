@@ -77,11 +77,13 @@ def h2(text, hid=None, kicker=None):
 
 
 def cards(items, more):
-    """items: [(page_key, image, alt, title, text)]"""
+    """items: [(page_key, image, alt, title, text[, hinweis_auf_dem_bild])]"""
     out = []
-    for key, im, alt, title, text in items:
+    for it in items:
+        key, im, alt, title, text = it[:5]
+        badge = f'<span class="card-badge">{it[5]}</span>' if len(it) > 5 and it[5] else ""
         out.append(
-            f'<article class="card">{img(im, alt, "(min-width: 960px) 33vw, 100vw")}'
+            f'<article class="card"><div class="card-img">{img(im, alt, "(min-width: 960px) 33vw, 100vw")}{badge}</div>'
             f'<div class="card-body"><h3><a class="card-link" href="{{{{link:{key}}}}}">{title}</a></h3>'
             f'<p>{text}</p><p class="more" aria-hidden="true">{more} →</p></div></article>')
     return f'<div class="cards">{"".join(out)}</div>'

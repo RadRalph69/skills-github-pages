@@ -49,8 +49,8 @@ HOME = (
     + section(
         h2("Three stories, one oil", "storie")
         + cards([
-            ("conte", "frantoio-antico", "The old millstone in the Count’s olive mill", "The Count’s Oil",
-             "Almost five hundred years of history: the Counts della Seta, the mezzadri, the lunette and the Villa’s rebirth."),
+            ("conte", "ki-mezzadri-frantoio", "Reconstruction in the style of an old sepia photograph: mezzadri at work in the old olive mill of Villa di Corliano, millstones and press", "The Count’s Oil",
+             "Almost five hundred years of history: the Counts della Seta, the mezzadri, the lunette and the Villa’s rebirth.", "AI-generated image"),
             ("energia", "olio-versato-2026", "Green-gold olive oil pouring from a Villa Belvedere bottle onto a white plate", "Oil, Energy of Life",
              "What makes an organic, polyphenol-rich extra virgin olive oil special – explained simply."),
             ("olivicoltori", "ralph-christina-collina", "Ralph and Christina Striewski on a stone wall, with the olive-covered hill behind them", "The Olive Growers",
@@ -112,7 +112,7 @@ CONTE = (
           "the animals and the house; the children gathered fallen olives, one by one. Half the harvest belonged to the "
           "Count.</p>",
         fig("olivo-lunetta", "An old olive tree on its lunetta, the crescent-shaped stone wall, in the afternoon light", "An olive tree in its lunetta, the crescent-shaped wall built by the mezzadri"))
-        + ki_row('What it may have looked like', 'No photographs of the mezzadri of Belvedere survive. These images recreate, in the style of old photographs, how work on the hill may have looked.', [('ki-mezzadri-ernte', 'Reconstruction in the style of an old sepia photograph: a sharecropping family harvesting olives onto cloths, men on ladders with long poles, a donkey with baskets', 'The olive harvest'), ('ki-mezzadri-lunetta', 'Reconstruction in the style of an old sepia photograph: two farmers building a crescent-shaped dry-stone wall around a young olive tree', 'Building a lunetta'), ('ki-mezzadri-famiglia', 'Reconstruction in the style of an old sepia photograph: portrait of a three-generation sharecropping family in front of a stone farmhouse', 'A sharecropping family')], 'AI-generated image, not a historical photograph', 'Open the image in full size'),
+        + ki_row('What it may have looked like', 'No photographs of the mezzadri of Belvedere survive. These images recreate, in the style of old photographs, how work on the hill may have looked.', [('ki-mezzadri-ernte', 'Reconstruction in the style of an old sepia photograph: a sharecropping family harvesting olives onto cloths, men on ladders with long poles, a donkey with baskets', 'The olive harvest'), ('ki-mezzadri-lunetta', 'Reconstruction in the style of an old sepia photograph: two farmers building a crescent-shaped dry-stone wall around a young olive tree', 'Building a lunetta'), ('ki-mezzadri-famiglia', 'Reconstruction in the style of an old sepia photograph: portrait of a three-generation sharecropping family in front of a stone farmhouse', 'A sharecropping family'), ('ki-mezzadri-frantoio', 'Reconstruction in the style of an old sepia photograph: mezzadri tipping olives into the millstone basin and stacking fiscoli on the press in the old Corliano mill', 'In the Corliano olive mill')], 'AI-generated image, not a historical photograph', 'Open the image in full size'),
         "section--dark", label="lunette")
     + section(split(
         h2("From the Count’s mill to our own mill", "frantoio")
@@ -244,12 +244,12 @@ OLIVICOLTORI = (
     + section(
         h2("A year in the olive grove", "anno", "The calendar")
         + calendar([
-            ("January – March", "Pruning", "We thin the crowns so that light and air can reach inside the tree."),
+            ("January – March", "Pruning", "We thin the crowns so that light and air can reach inside the tree. Old, neglected trees receive the potatura di riforma, a rejuvenation pruning, so that they put out new growth and bear fruit again."),
             ("April – May", "Flowering", "The trees are covered in tiny white flowers – the most delicate moment."),
             ("June – August", "Fruit set", "The fruit forms and grows; we tend the soil and the walls."),
             ("September", "Waiting", "We watch the olives ripen and prepare nets, crates and tools."),
             ("October – November", "Harvest and milling", "We pick as the olives turn colour and press them the same day in our own mill.", "raccolta-2026-pendio", "2026 harvest on the steep slope: a person with a harvesting rake on nets spread beneath the olive trees"),
-            ("December", "Rest", "The trees rest. We taste the new oil and give thanks to the hill.", "olio-versato-2026", "The new 2026 oil pouring onto a white plate"),
+            ("December", "Clearing and new oil", "We free overgrown terraces from shrubs and bushes and bring the lunette back into view. In the evenings we taste the new oil.", "olio-versato-2026", "The new 2026 oil pouring onto a white plate"),
         ]),
         "section--dark", label="anno")
     + section(split(
@@ -380,7 +380,7 @@ PAGES = {
         "lead": "From sharecroppers’ farmhouse to organic olive grove with its own mill: the story of Villa Belvedere.",
         "hero": "tramonto-olive-silhouette", "hero_alt": "Olive branches with olives silhouetted against the red sunset sky over Belvedere",
         "schema": "Article",
-        "images": ["tramonto-olive-silhouette", "ki-mezzadri-ernte", "ki-mezzadri-lunetta", "ki-mezzadri-famiglia", "oliveto-sera-pianura", "olivo-lunetta", "corliano-frantoio-1901", "corliano-facciata", "oliveto-sera-cielo"],
+        "images": ["tramonto-olive-silhouette", "ki-mezzadri-ernte", "ki-mezzadri-lunetta", "ki-mezzadri-famiglia", "ki-mezzadri-frantoio", "oliveto-sera-pianura", "olivo-lunetta", "corliano-frantoio-1901", "corliano-facciata", "oliveto-sera-cielo"],
         "body": CONTE,
     },
     "energia": {
