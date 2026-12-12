@@ -1,6 +1,6 @@
 """Testi in italiano (lingua principale). Tutti i testi sono bozze da rivedere."""
 from config import LEGAL as L, LEGAL_DATE, FORM_ENDPOINT, FORM_PROVIDER as FP
-from lib import (testimonials, gallery, maps, photo, credits_list, fig, ph, link, section, split, h2, cards, portraits, facts, timeline, band,
+from lib import (ki_row, testimonials, gallery, maps, photo, credits_list, fig, ph, link, section, split, h2, cards, portraits, facts, timeline, band,
                  table, note, calendar, btn, contact_form)
 
 UI = {
@@ -110,7 +110,8 @@ CONTE = (
           "<p>La giornata seguiva il sole. Si potava in primavera, si zappava d’estate, si raccoglieva in autunno "
           "battendo i rami con lunghe pertiche sopra teli stesi a terra. Le donne accudivano l’orto, gli animali e "
           "la casa; i bambini raccoglievano le olive cadute, una per una. Metà del raccolto spettava al conte.</p>",
-        fig("olivo-lunetta", "Un vecchio olivo sulla sua lunetta, il muretto in pietra a mezzaluna, nella luce del pomeriggio", "Un olivo nella sua lunetta, il muretto a mezzaluna costruito dai mezzadri")),
+        fig("olivo-lunetta", "Un vecchio olivo sulla sua lunetta, il muretto in pietra a mezzaluna, nella luce del pomeriggio", "Un olivo nella sua lunetta, il muretto a mezzaluna costruito dai mezzadri"))
+        + ki_row('Così poteva apparire allora', 'Non esistono fotografie dei mezzadri di Belvedere. Queste immagini ricostruiscono, nello stile delle fotografie d’epoca, come poteva svolgersi il lavoro sulla collina.', [('ki-mezzadri-ernte', 'Ricostruzione in stile fotografia d’epoca seppiata: una famiglia di mezzadri raccoglie le olive su teli, uomini sulle scale con lunghe pertiche, un asino con le ceste', 'La raccolta delle olive'), ('ki-mezzadri-lunetta', 'Ricostruzione in stile fotografia d’epoca seppiata: due contadini costruiscono un muretto a secco a mezzaluna attorno a un giovane olivo', 'La costruzione di una lunetta'), ('ki-mezzadri-famiglia', 'Ricostruzione in stile fotografia d’epoca seppiata: ritratto di una famiglia di mezzadri di tre generazioni davanti a una casa colonica in pietra', 'Una famiglia di mezzadri')], 'Immagine generata con IA, non una fotografia storica', 'Apri l’immagine in grande'),
         "section--dark", label="lunette")
     + section(split(
         h2("Dal frantoio del conte al nostro frantoio", "frantoio")
@@ -386,7 +387,7 @@ PAGES = {
         "lead": "Da casa colonica dei mezzadri a oliveto biologico con frantoio proprio: la storia di Villa Belvedere.",
         "hero": "tramonto-olive-silhouette", "hero_alt": "Rami di olivo con olive in controluce contro il cielo rosso del tramonto a Belvedere",
         "schema": "Article",
-        "images": ["tramonto-olive-silhouette", "oliveto-sera-pianura", "olivo-lunetta", "corliano-frantoio-1901", "corliano-facciata", "oliveto-sera-cielo"],
+        "images": ["tramonto-olive-silhouette", "ki-mezzadri-ernte", "ki-mezzadri-lunetta", "ki-mezzadri-famiglia", "oliveto-sera-pianura", "olivo-lunetta", "corliano-frantoio-1901", "corliano-facciata", "oliveto-sera-cielo"],
         "body": CONTE,
     },
     "energia": {

@@ -291,3 +291,7 @@ figcaption{font-family:var(--serif);font-style:italic;font-size:1.1rem;color:var
 .value:nth-child(3){border-left-color:var(--wine)}
 .value h3{margin:0 0 .35rem;font-size:1.55rem}
 .value p{margin:0}
+.ki-block{margin-top:3rem;padding-top:2.4rem;border-top:1px solid rgba(248,239,223,.15)}
+.ki-block h3{font-size:1.9rem;color:var(--honey)}
+.ki-row img{aspect-ratio:3/2;filter:none}
+.ki-label{font-style:italic;color:var(--gold)!important;opacity:.9}
