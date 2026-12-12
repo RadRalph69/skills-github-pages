@@ -53,7 +53,7 @@ HOME = (
              "Quasi cinquecento anni di storia: i conti della Seta, i mezzadri, le lunette e la rinascita della Villa."),
             ("energia", "olio-versato-2026", "Olio extravergine verde-oro versato da una bottiglia di Villa Belvedere su un piatto bianco", "Olio, Energia della Vita",
              "Che cosa rende speciale un extravergine biologico ricco di polifenoli – spiegato con semplicità."),
-            ("olivicoltori", "ralph-christina-muro", "Ralph e Christina Striewski seduti su un muretto in pietra nel loro oliveto", "Gli Olivicoltori",
+            ("olivicoltori", "ralph-christina-collina", "Ralph e Christina Striewski seduti su un muretto, sullo sfondo la collina con gli olivi", "Gli Olivicoltori",
              "Ralph e Christina Striewski: dal 2024 a Belvedere, con le mani nella terra e lo sguardo sugli olivi."),
         ], MORE), label="storie")
     + section(

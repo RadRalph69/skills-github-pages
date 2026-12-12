@@ -53,7 +53,7 @@ HOME = (
              "Almost five hundred years of history: the Counts della Seta, the mezzadri, the lunette and the Villa’s rebirth."),
             ("energia", "olio-versato-2026", "Green-gold olive oil pouring from a Villa Belvedere bottle onto a white plate", "Oil, Energy of Life",
              "What makes an organic, polyphenol-rich extra virgin olive oil special – explained simply."),
-            ("olivicoltori", "ralph-christina-muro", "Ralph and Christina Striewski sitting on a stone wall in their olive grove", "The Olive Growers",
+            ("olivicoltori", "ralph-christina-collina", "Ralph and Christina Striewski on a stone wall, with the olive-covered hill behind them", "The Olive Growers",
              "Ralph and Christina Striewski: at Belvedere since 2024, with their hands in the soil and their eyes on the trees."),
         ], MORE), label="storie")
     + section(

@@ -52,7 +52,7 @@ HOME = (
              "Fast 500 Jahre Geschichte: die Grafen della Seta, die Mezzadri, die Lunette und die Wiedergeburt der Villa."),
             ("energia", "olio-versato-2026", "Grüngoldenes Olivenöl fließt aus einer Flasche der Villa Belvedere auf einen weißen Teller", "Öl, Energie des Lebens",
              "Was ein biologisches Olivenöl extra vergine mit vielen Polyphenolen besonders macht – einfach erklärt."),
-            ("olivicoltori", "ralph-christina-muro", "Ralph und Christina Striewski sitzen auf einer Steinmauer in ihrem Olivenhain", "Die Ölbauern",
+            ("olivicoltori", "ralph-christina-collina", "Ralph und Christina Striewski auf einer Steinmauer, im Hintergrund der Hügel mit den Olivenbäumen", "Die Ölbauern",
              "Ralph und Christina Striewski: seit 2024 in Belvedere, mit den Händen in der Erde und dem Blick auf die Bäume."),
         ], MORE), label="storie")
     + section(
