@@ -53,7 +53,7 @@ HOME = (
              "Quasi cinquecento anni di storia: i conti della Seta, i mezzadri, le lunette e la rinascita della Villa."),
             ("energia", "olio-versato-2026", "Olio extravergine verde-oro versato da una bottiglia di Villa Belvedere su un piatto bianco", "Olio, Energia della Vita",
              "Che cosa rende speciale un extravergine biologico ricco di polifenoli – spiegato con semplicità."),
-            ("olivicoltori", "olivicoltori-ralph-christina", "Due persone tra gli olivi al tramonto", "Gli Olivicoltori",
+            ("olivicoltori", "ralph-christina-muro", "Ralph e Christina Striewski seduti su un muretto in pietra nel loro oliveto", "Gli Olivicoltori",
              "Ralph e Christina Striewski: dal 2024 a Belvedere, con le mani nella terra e lo sguardo sugli olivi."),
         ], MORE), label="storie")
     + section(
@@ -235,19 +235,12 @@ OLIVICOLTORI = (
           "<p>Non siamo nati contadini: abbiamo imparato – e impariamo ogni giorno – dai vicini, da chi ha curato "
           "l’oliveto prima di noi e dagli alberi stessi. Con loro portiamo avanti un lavoro iniziato quasi trecento anni fa, "
           "quando i mezzadri piantarono i primi olivi.</p>",
-        fig("olivicoltori-ralph-christina", "Segnaposto: due persone e un cane tra gli olivi al tramonto",
-            "Segnaposto per una foto di Ralph e Christina nell’oliveto")),
+        fig("ralph-christina-lunetta", "Ralph e Christina Striewski, sorridenti, seduti su una lunetta in pietra sotto un vecchio olivo", "Ralph e Christina nel loro oliveto")),
         label="noi")
-    + section(
-        h2("Cosa ci sta a cuore", "valori")
-        + '<div class="trio">'
-          "<div><h3>Rispetto per la collina</h3><p>Curiamo i muri a secco, lasciamo crescere l’erba tra i filari e "
-          "proteggiamo api, insetti e uccelli che vivono nell’oliveto.</p></div>"
-          "<div><h3>Qualità senza compromessi</h3><p>Raccolta precoce, molitura immediata nel nostro frantoio, analisi di laboratorio: "
-          "vogliamo sapere esattamente cosa c’è nel nostro olio.</p></div>"
-          "<div><h3>Una storia condivisa</h3><p>Raccontiamo la storia di Belvedere e delle persone che l’hanno "
-          "vissuta, perché il paesaggio è memoria.</p></div>"
-          "</div>",
+    + section(split(
+        h2('Ciò che ci sta a cuore', "valori")
+        + '<div class="values"><div class="value"><h3>Amiamo i nostri alberi</h3><p>Sembra che siano stati gli alberi a cercarci. Hanno bisogno delle nostre cure per dare frutto, e noi gliele diamo. Ci rende felici e sereni osservare gli alberi e la natura sulla collina e diventarne parte. Gli alberi ci restituiscono l’energia che diamo loro: una simbiosi che appaga profondamente.</p></div><div class="value"><h3>La passione per il nostro olio</h3><p>Solo chi arde di passione per il proprio olio accetta tutto il lavoro che richiede. I toscani chiamano la coltivazione dell’olivo sulle colline «olivicoltura eroica». Ora sappiamo perché, e sappiamo quanto lavoro e quanta dedizione ci sono in ogni goccia del nostro olio. Vogliamo migliorare ogni dettaglio e lavoriamo con i migliori specialisti per imparare ciò che ancora non sappiamo. Sentirai l’amore e la dedizione nel gusto.</p></div><div class="value"><h3>Siamo parte di una lunga storia</h3><p>Accompagniamo gli alberi per un certo tempo. Erano sulla collina prima di noi e daranno olio anche dopo di noi, a chi dedicherà loro il proprio tempo prezioso. Ammiriamo il lavoro eroico dei mezzadri, i contadini che, pietra su pietra, costruirono i muretti attorno agli olivi appena piantati. Siamo parte della loro tradizione e ne onoriamo la fatica ogni giorno.</p></div></div>',
+        fig("ralph-christina-olivo", "Ralph e Christina Striewski in piedi sotto un vecchio olivo nella luce del pomeriggio", "Sotto uno dei nostri olivi secolari"), rev=True),
         "section--cream", label="valori")
     + section(
         h2("Un anno nell’oliveto", "anno", "Il calendario")
@@ -415,7 +408,7 @@ PAGES = {
         "lead": "Ralph e Christina Striewski: una nuova pagina in una storia lunga quasi cinque secoli.",
         "hero": "sera-cipressi-pianura", "hero_alt": "Sera a Villa Belvedere: cipressi e olivi in controluce contro il cielo del tramonto sopra la pianura di Pisa",
         "schema": "AboutPage",
-        "images": ["sera-cipressi-pianura", "olivicoltori-ralph-christina", "raccolta-2026-albero"],
+        "images": ["sera-cipressi-pianura", "ralph-christina-lunetta", "ralph-christina-olivo", "raccolta-2026-albero"],
         "body": OLIVICOLTORI,
     },
     "contatti": {
