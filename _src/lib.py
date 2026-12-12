@@ -213,6 +213,10 @@ def credits_list(lang="it"):
               "en": "Photos of the 2026 harvest and atmospheric images"}[lang]
     rows = [f"<li>{titles.get(n, n)}: {credit(n)}</li>" for n, c in CREDITS.items() if c[3] is not None]
     rows.append(f'<li>{gunnar}: <small class="credit">© Gunnar Striewski</small></li>')
+    ki = {"it": "Ricostruzioni dei mezzadri in stile fotografia d’epoca: immagini generate con intelligenza artificiale (CellCog), non fotografie storiche",
+          "de": "Darstellungen der Mezzadri im Stil alter Fotografien: mit künstlicher Intelligenz erzeugt (CellCog), keine historischen Aufnahmen",
+          "en": "Depictions of the mezzadri in the style of old photographs: generated with artificial intelligence (CellCog), not historical photographs"}[lang]
+    rows.append(f"<li>{ki}</li>")
     return "<ul>" + "".join(rows) + "</ul>"
 
 
@@ -260,3 +264,16 @@ def testimonials(items):
                    f'<span class="t-role">{role}</span>{note}</span></figcaption></figure>')
     cls = "testimonials testimonials--single" if len(items) == 1 else "testimonials"
     return f'<div class="{cls}">{"".join(out)}</div>'
+
+
+def ki_row(title, intro, items, label, open_label):
+    """Reihe KI-erzeugter Bilder mit Transparenzhinweis (EU-KI-Verordnung Art. 50).
+    items: [(name, alt, caption)]"""
+    out = []
+    for name, alt, caption in items:
+        big = variants(name)[-1][2]
+        out.append(f'<figure><a href="{{{{BASE}}}}assets/img/{big}" title="{open_label}">'
+                   f'{img(name, alt, "(min-width: 760px) 33vw, 100vw")}</a>'
+                   f'<figcaption>{caption}<br><small class="credit ki-label">{label}</small></figcaption></figure>')
+    return (f'<div class="ki-block"><h3>{title}</h3><p class="section-intro">{intro}</p>'
+            f'<div class="maps ki-row">{"".join(out)}</div></div>')

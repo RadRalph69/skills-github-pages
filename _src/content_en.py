@@ -1,6 +1,6 @@
 """English texts. All texts are drafts and can be edited freely."""
 from config import LEGAL as L, LEGAL_DATE, FORM_PROVIDER as FP
-from lib import (testimonials, gallery, maps, photo, credits_list, fig, ph, link, section, split, h2, cards, portraits, facts, timeline, band,
+from lib import (ki_row, testimonials, gallery, maps, photo, credits_list, fig, ph, link, section, split, h2, cards, portraits, facts, timeline, band,
                  table, note, calendar, btn, contact_form)
 
 UI = {
@@ -111,7 +111,8 @@ CONTE = (
           "came – long poles beating the branches above cloths spread on the ground. The women looked after the garden, "
           "the animals and the house; the children gathered fallen olives, one by one. Half the harvest belonged to the "
           "Count.</p>",
-        fig("olivo-lunetta", "An old olive tree on its lunetta, the crescent-shaped stone wall, in the afternoon light", "An olive tree in its lunetta, the crescent-shaped wall built by the mezzadri")),
+        fig("olivo-lunetta", "An old olive tree on its lunetta, the crescent-shaped stone wall, in the afternoon light", "An olive tree in its lunetta, the crescent-shaped wall built by the mezzadri"))
+        + ki_row('What it may have looked like', 'No photographs of the mezzadri of Belvedere survive. These images recreate, in the style of old photographs, how work on the hill may have looked.', [('ki-mezzadri-ernte', 'Reconstruction in the style of an old sepia photograph: a sharecropping family harvesting olives onto cloths, men on ladders with long poles, a donkey with baskets', 'The olive harvest'), ('ki-mezzadri-lunetta', 'Reconstruction in the style of an old sepia photograph: two farmers building a crescent-shaped dry-stone wall around a young olive tree', 'Building a lunetta'), ('ki-mezzadri-famiglia', 'Reconstruction in the style of an old sepia photograph: portrait of a three-generation sharecropping family in front of a stone farmhouse', 'A sharecropping family')], 'AI-generated image, not a historical photograph', 'Open the image in full size'),
         "section--dark", label="lunette")
     + section(split(
         h2("From the Count’s mill to our own mill", "frantoio")
@@ -379,7 +380,7 @@ PAGES = {
         "lead": "From sharecroppers’ farmhouse to organic olive grove with its own mill: the story of Villa Belvedere.",
         "hero": "tramonto-olive-silhouette", "hero_alt": "Olive branches with olives silhouetted against the red sunset sky over Belvedere",
         "schema": "Article",
-        "images": ["tramonto-olive-silhouette", "oliveto-sera-pianura", "olivo-lunetta", "corliano-frantoio-1901", "corliano-facciata", "oliveto-sera-cielo"],
+        "images": ["tramonto-olive-silhouette", "ki-mezzadri-ernte", "ki-mezzadri-lunetta", "ki-mezzadri-famiglia", "oliveto-sera-pianura", "olivo-lunetta", "corliano-frantoio-1901", "corliano-facciata", "oliveto-sera-cielo"],
         "body": CONTE,
     },
     "energia": {

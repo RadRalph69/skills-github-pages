@@ -1,6 +1,6 @@
 """Deutsche Texte. Alle Texte sind Entwürfe und können frei angepasst werden."""
 from config import LEGAL as L, LEGAL_DATE, FORM_PROVIDER as FP
-from lib import (testimonials, gallery, maps, photo, credits_list, fig, ph, link, section, split, h2, cards, portraits, facts, timeline, band,
+from lib import (ki_row, testimonials, gallery, maps, photo, credits_list, fig, ph, link, section, split, h2, cards, portraits, facts, timeline, band,
                  table, note, calendar, btn, contact_form)
 
 UI = {
@@ -111,7 +111,8 @@ CONTE = (
           "langen Stangen schlug man die Zweige über ausgebreiteten Tüchern. Die Frauen versorgten Garten, Tiere und "
           "Haus; die Kinder sammelten die heruntergefallenen Oliven auf, eine nach der anderen. Die Hälfte der Ernte "
           "gehörte dem Grafen.</p>",
-        fig("olivo-lunetta", "Ein alter Olivenbaum auf seiner Lunetta, dem halbmondförmigen Steinmäuerchen, im Nachmittagslicht", "Ein Olivenbaum in seiner Lunetta, dem halbmondförmigen Mäuerchen der Mezzadri")),
+        fig("olivo-lunetta", "Ein alter Olivenbaum auf seiner Lunetta, dem halbmondförmigen Steinmäuerchen, im Nachmittagslicht", "Ein Olivenbaum in seiner Lunetta, dem halbmondförmigen Mäuerchen der Mezzadri"))
+        + ki_row('So könnte es damals ausgesehen haben', 'Von den Mezzadri in Belvedere gibt es keine Fotografien. Diese Bilder zeigen im Stil alter Fotografien, wie die Arbeit auf dem Hügel ausgesehen haben könnte.', [('ki-mezzadri-ernte', 'Nachempfundene Darstellung im Stil einer alten Sepia-Fotografie: eine Mezzadri-Familie erntet Oliven auf Tüchern, Männer auf Leitern mit langen Stangen, ein Esel mit Körben', 'Die Olivenernte'), ('ki-mezzadri-lunetta', 'Nachempfundene Darstellung im Stil einer alten Sepia-Fotografie: zwei Bauern bauen ein halbmondförmiges Trockenmäuerchen um einen jungen Olivenbaum', 'Der Bau einer Lunetta'), ('ki-mezzadri-famiglia', 'Nachempfundene Darstellung im Stil einer alten Sepia-Fotografie: Porträt einer Mezzadri-Familie aus drei Generationen vor einem steinernen Bauernhaus', 'Eine Mezzadri-Familie')], 'KI-generierte Darstellung, keine historische Aufnahme', 'Bild groß öffnen'),
         "section--dark", label="lunette")
     + section(split(
         h2("Von der Ölmühle des Grafen zur eigenen Ölmühle", "frantoio")
@@ -394,7 +395,7 @@ PAGES = {
         "lead": "Vom Bauernhaus der Halbpächter zum Bio-Olivenhain mit eigener Ölmühle: die Geschichte der Villa Belvedere.",
         "hero": "tramonto-olive-silhouette", "hero_alt": "Olivenzweige mit Oliven als Silhouette vor dem Abendrot über Belvedere",
         "schema": "Article",
-        "images": ["tramonto-olive-silhouette", "oliveto-sera-pianura", "olivo-lunetta", "corliano-frantoio-1901", "corliano-facciata", "oliveto-sera-cielo"],
+        "images": ["tramonto-olive-silhouette", "ki-mezzadri-ernte", "ki-mezzadri-lunetta", "ki-mezzadri-famiglia", "oliveto-sera-pianura", "olivo-lunetta", "corliano-frantoio-1901", "corliano-facciata", "oliveto-sera-cielo"],
         "body": CONTE,
     },
     "energia": {
