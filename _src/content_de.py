@@ -33,7 +33,7 @@ HOME = (
         + "<p>An den Hängen des Monte Pisano, zwischen Pisa und Lucca, liegt die Villa Belvedere di Corliano: ein altes toskanisches Bauernhaus aus Stein, umgeben von Oliventerrassen, die auf die Ebene und an klaren "
           "Tagen bis zum Meer blicken.</p>"
           "<p>Ab 1536 gehörte das Haus zu den Besitzungen der Grafen Agostini Fantini Venerosi della Seta. Um 1735 "
-          "begannen die Halbpächter – die <em>Mezzadri</em> – den Wald zu roden und Olivenbäume zu pflanzen, jeden einzelnen geschützt durch ein halbmondförmiges Steinmäuerchen, die sogenannte „Lunetta“. Manche dieser Bäume sind heute rund "
+          "begannen die Halbpächter – die <em>Mezzadri</em> – den kahlen Hügel urbar zu machen und Olivenbäume zu pflanzen, jeden einzelnen geschützt durch ein halbmondförmiges Steinmäuerchen, die sogenannte „Lunetta“. Manche dieser Bäume sind heute rund "
           "300 Jahre alt.</p>"
           "<p>Heute pflegen wir den Olivenhain biologisch und pressen die Oliven in unserer eigenen Ölmühle: Von der Ernte bis in "
           "die Flasche geschieht alles hier – mit demselben Respekt vor dem Hügel.</p>"
@@ -86,7 +86,7 @@ CONTE = (
         h2("Fünf Jahrhunderte im Überblick", "cronologia", "Zeitleiste")
         + timeline([
             ('1536', 'Die Besiedlung', 'Um Ebene und abgeholzte Hügel wieder zu besiedeln, kaufen Familien des Pisaner Patriziats christliche Arbeiter und Familien frei, die von der toskanischen Küste in die Barbareskenstaaten verschleppt worden waren. Auf der Tenuta di Corliano entstehen 25 Höfe mit rund 200 Hektar – darunter die Villa Belvedere.'),
-            ("um 1735", "Vom Wald zum Olivenhain", "Die Mezzadri beginnen, den Wald zu roden und Olivenbäume zu pflanzen – die meisten gestützt von kleinen halbmondförmigen Steinmäuerchen, den „Lunette“. Einige dieser Bäume wachsen noch heute."),
+            ("um 1735", "Vom kahlen Hügel zum Olivenhain", "Der Hügel ist noch kahl, wie ein Gemälde aus jener Zeit zeigt. Die Mezzadri beginnen, ihn urbar zu machen und Olivenbäume zu pflanzen – die meisten gestützt von kleinen halbmondförmigen Steinmäuerchen, den „Lunette“. Einige dieser Bäume wachsen noch heute."),
             ('18.–20. Jh.', 'Die Zeit der Halbpacht', 'Die Ernte wird zur Hälfte zwischen Grundbesitzer und Bauernfamilie geteilt. Im Haus leben bis zu drei Generationen, die jeden Hof und jeden Baum beim Namen kennen.'),
             ('1865 – 1892', 'Prämiertes Öl', 'Das Öl der Tenuta Agostini Venerosi della Seta di Corliano wird auf Ausstellungen in Europa und Amerika ausgezeichnet – unter anderem in Wien, Philadelphia, Liverpool und Palermo.'),
             ("1964", "Das Ende einer Epoche", "Die Ländereien des Grafen Agostini Fantini Venerosi della Seta fallen an einen sardischen Bauunternehmer – ausgenommen die Villa di Corliano am Fuß des Monte Pisano, direkt unterhalb von Belvedere. Die Mezzadri verlassen Belvedere."),
@@ -96,8 +96,8 @@ CONTE = (
         ]),
         "section--cream", label="cronologia")
     + section(split(
-        h2("Die Lunette: Olivenbäume, dem Wald abgerungen", "lunette")
-        + "<p>Um 1735 begannen die Mezzadri, den Hügel zu verwandeln. Sie rodeten den Wald von Hand, lasen die Steine "
+        h2("Die Lunette: Olivenbäume auf einem kahlen Hügel", "lunette")
+        + "<p>Um 1735 begannen die Mezzadri, den Hügel zu verwandeln. Der Hang war noch kahl, wie ein Gemälde aus jener Zeit zeigt. Sie machten ihn von Hand urbar, lasen die Steine "
           "aus dem Boden und bauten mit genau diesen Steinen um jeden jungen Olivenbaum ein kleines halbmondförmiges "
           "Mäuerchen: die <em>Lunetta</em> (Halbmond). Sie hält Erde und Regenwasser am steilen Hang und schützt die "
           "Wurzeln.</p>"

@@ -34,7 +34,7 @@ HOME = (
           "surrounded by olive terraces that look out over the plain and, on clear days, all "
           "the way to the sea.</p>"
           "<p>From 1536 the house was part of the estates of the Counts Agostini Fantini Venerosi della Seta. Around 1735 "
-          "the sharecroppers – the <em>mezzadri</em> – began clearing the forest and planting olive trees, each one "
+          "the sharecroppers – the <em>mezzadri</em> – began cultivating the bare hill and planting olive trees, each one "
           "protected by a crescent-shaped stone wall, the “lunetta”. Some of those trees are now around 300 years old.</p>"
           "<p>Today we farm the grove organically and press our olives in our own mill: from harvest to bottle, everything "
           "happens here, with the same respect for the hill.</p>"
@@ -87,7 +87,7 @@ CONTE = (
         h2("Five centuries at a glance", "cronologia", "Timeline")
         + timeline([
             ('1536', 'The settlement', 'To repopulate the plain and the deforested hills, families of the Pisan patriciate ransom Christian labourers and families who had been carried off from the Tuscan coast to the Barbary States. 25 farms, some 200 hectares, come into being on the Corliano estate – among them Villa Belvedere.'),
-            ("c. 1735", "From forest to olive grove", "The mezzadri begin clearing the forest and planting olive trees, most of them supported by small crescent-shaped dry-stone walls, the “lunette”. Some of those trees still grow today."),
+            ("c. 1735", "From bare hill to olive grove", "The hill is still bare, as a painting from the period shows. The mezzadri begin to cultivate it and plant olive trees, most of them supported by small crescent-shaped dry-stone walls, the “lunette”. Some of those trees still grow today."),
             ('18th–20th c.', 'The age of sharecropping', 'The harvest is split in half between landowner and farming family. Up to three generations live in the house, knowing every farm and every tree by name.'),
             ('1865 – 1892', 'An award-winning oil', 'The oil of the Tenuta Agostini Venerosi della Seta di Corliano receives awards at exhibitions in Europe and America – among them Vienna, Philadelphia, Liverpool and Palermo.'),
             ("1964", "The end of an era", "The lands of Count Agostini Fantini Venerosi della Seta pass to a Sardinian building contractor – except for Villa di Corliano at the foot of Monte Pisano, directly below Belvedere. The mezzadri leave Belvedere."),
@@ -97,8 +97,8 @@ CONTE = (
         ]),
         "section--cream", label="cronologia")
     + section(split(
-        h2("The lunette: olive trees won from the forest", "lunette")
-        + "<p>Around 1735 the mezzadri began to transform the hill. They cleared the forest by hand, pulled the stones "
+        h2("The lunette: olive trees on a bare hill", "lunette")
+        + "<p>Around 1735 the mezzadri began to transform the hill. The slope was still bare, as a painting from the period shows. They broke the ground by hand, pulled the stones "
           "from the soil and used those very stones to build a small crescent-shaped wall around each young olive tree: "
           "the <em>lunetta</em> (half-moon). It holds soil and rainwater on the steep slope and protects the roots.</p>"
           "<p>Most of our olive trees still stand inside their lunetta today. Some are around 300 years old: those "

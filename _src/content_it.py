@@ -35,7 +35,7 @@ HOME = (
           "in pietra, circondata da terrazze di olivi che guardano verso la pianura e, nelle giornate "
           "limpide, fino al mare.</p>"
           "<p>Dal 1536 la casa faceva parte dei possedimenti dei conti Agostini Fantini Venerosi della Seta. Intorno al "
-          "1735 i mezzadri cominciarono a disboscare la collina e a piantare olivi, ognuno protetto da un muretto in "
+          "1735 i mezzadri cominciarono a dissodare la collina spoglia e a piantare olivi, ognuno protetto da un muretto in "
           "pietra a mezzaluna, la «lunetta». Alcuni di quegli alberi hanno oggi circa trecento anni.</p>"
           "<p>Oggi curiamo l’oliveto con metodi biologici e frangiamo le olive nel nostro frantoio: dalla raccolta alla bottiglia, tutto avviene qui, con lo stesso rispetto per la collina.</p>"
           f"<p>{link('conte', 'Leggi la storia della Villa →')}</p>",
@@ -88,7 +88,7 @@ CONTE = (
         h2("Cinque secoli in breve", "cronologia", "Cronologia")
         + timeline([
             ('1536', 'L’insediamento', 'Per ripopolare la pianura e le colline disboscate, famiglie del patriziato pisano riscattano dalla schiavitù negli Stati Barbareschi lavoratori e famiglie cristiane catturati sulle coste toscane. Alla tenuta di Corliano nascono 25 poderi, circa 200 ettari – tra cui Villa Belvedere.'),
-            ("ca. 1735", "Dal bosco all’oliveto", "I mezzadri iniziano a disboscare la collina e a piantare olivi, quasi tutti sorretti da piccoli muretti in pietra a mezzaluna: le «lunette». Alcuni di quegli alberi crescono ancora oggi."),
+            ("ca. 1735", "Dalla collina spoglia all’oliveto", "La collina è ancora brulla, come mostra un dipinto dell’epoca. I mezzadri iniziano a dissodarla e a piantare olivi, quasi tutti sorretti da piccoli muretti in pietra a mezzaluna: le «lunette». Alcuni di quegli alberi crescono ancora oggi."),
             ('XVIII–XX sec.', 'Il tempo della mezzadria', 'Il raccolto si divide a metà tra il proprietario e la famiglia colonica. In casa vivono fino a tre generazioni, che conoscono ogni podere e albero per nome.'),
             ('1865 – 1892', 'Un olio premiato', 'L’olio della Tenuta Agostini Venerosi della Seta di Corliano viene premiato a esposizioni in Europa e in America – tra le altre a Vienna, Filadelfia, Liverpool e Palermo.'),
             ("1964", "La fine di un’epoca", "I terreni del conte Agostini Fantini Venerosi della Seta passano a un imprenditore edile sardo – a eccezione della Villa di Corliano, ai piedi del Monte Pisano, proprio sotto Belvedere. I mezzadri lasciano Belvedere."),
@@ -98,8 +98,8 @@ CONTE = (
         ]),
         "section--cream", label="cronologia")
     + section(split(
-        h2("Le lunette: olivi strappati al bosco", "lunette")
-        + "<p>Intorno al 1735 i mezzadri cominciarono a trasformare la collina. Disboscavano a mano, liberavano il "
+        h2("Le lunette: olivi su una collina spoglia", "lunette")
+        + "<p>Intorno al 1735 i mezzadri cominciarono a trasformare la collina. La collina era ancora spoglia, come mostra un dipinto dell’epoca. La dissodavano a mano, liberavano il "
           "terreno dalle pietre e con quelle stesse pietre costruivano, attorno a ogni giovane olivo, un piccolo muretto "
           "a mezzaluna: la <em>lunetta</em>. Trattiene la terra e l’acqua piovana sul pendio ripido e protegge le radici.</p>"
           "<p>La maggior parte dei nostri olivi cresce ancora oggi dentro la sua lunetta. Alcuni hanno circa trecento "
