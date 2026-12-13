@@ -35,7 +35,7 @@ HOME = (
           "in pietra, circondata da terrazze di olivi che guardano verso la pianura e, nelle giornate "
           "limpide, fino al mare.</p>"
           "<p>Dal 1536 la casa faceva parte dei possedimenti dei conti Agostini Fantini Venerosi della Seta. Intorno al "
-          "1735 i mezzadri cominciarono a disboscare la collina e a piantare olivi, ognuno protetto da un muretto in "
+          "1735 i mezzadri cominciarono a dissodare la collina spoglia e a piantare olivi, ognuno protetto da un muretto in "
           "pietra a mezzaluna, la «lunetta». Alcuni di quegli alberi hanno oggi circa trecento anni.</p>"
           "<p>Oggi curiamo l’oliveto con metodi biologici e frangiamo le olive nel nostro frantoio: dalla raccolta alla bottiglia, tutto avviene qui, con lo stesso rispetto per la collina.</p>"
           f"<p>{link('conte', 'Leggi la storia della Villa →')}</p>",
@@ -80,20 +80,16 @@ HOME = (
 CONTE = (
     section(split(
         h2("Una casa colonica sulle colline di Pisa", "origini", "Le origini")
-        + "<p>Nel 1536 la pianura di Pisa era ancora in gran parte paludosa e, in certe stagioni, sommersa dalle acque. "
-          "Per popolare le colline del Monte Pisano vennero chiamate famiglie di lavoratori poveri: ricevevano una "
-          "casa e un pezzo di terra, in cambio del lavoro e di una parte del raccolto.</p>"
-          "<p>Così nacque Villa Belvedere: una casa colonica in pietra, con stalla e aia, costruita "
-          "dove lo sguardo si apre sulla valle – da qui il suo nome. Il podere faceva parte dei possedimenti dei conti "
-          "Agostini Fantini Venerosi della Seta, nobile famiglia pisana. Allora la collina era ancora coperta di bosco.</p>",
+        + '<p>Nel 1536 la pianura di Pisa era ancora in gran parte paludosa e, in certe stagioni, sommersa dalle acque. Le colline dei Monti Pisani erano completamente disboscate e abbandonate.</p><p>Per ripopolare la pianura e le colline, alcune famiglie del patriziato pisano si impegnarono a riscattare dalla schiavitù nei cosiddetti Stati Barbareschi del Nord Africa lavoratori e famiglie cristiane, catturati durante le incursioni e le razzie sulle coste toscane.</p><p>I proprietari dei terreni si occupavano di rendere le colline coltivabili: facevano costruire una casa e fornivano le attrezzature e il bestiame necessari per coltivare la terra – il cosiddetto podere – e per la sussistenza alimentare degli abitanti. In cambio i coloni lo coltivavano, dividendo a metà il raccolto. Alla tenuta di Corliano nacquero così 25 poderi tra pianura e collina, per un totale di circa 200 ettari.</p><p>Uno di questi è Villa Belvedere: una casa colonica in pietra, con stalla e aia, costruita dove lo sguardo si apre sulla valle – da qui il suo nome.</p>'
+        + note('Queste informazioni storiche ci sono state gentilmente fornite dal Conte Agostino Agostini Venerosi della Seta di Corliano. Maggiori informazioni sulla Villa di Corliano: <a href="https://www.villadicorliano.it/" rel="noopener">villadicorliano.it</a>'),
         fig("oliveto-sera-pianura", "Olivi secolari sulle terrazze di Belvedere, sullo sfondo la pianura di Pisa nella luce della sera", "Il nostro oliveto al tramonto, con vista sulla pianura di Pisa")),
         label="origini")
     + section(
         h2("Cinque secoli in breve", "cronologia", "Cronologia")
         + timeline([
-            ("1536", "L’insediamento", "Sulle pendici del Monte Pisano si insediano famiglie di mezzadri. Nasce Villa Belvedere, casa colonica facente parte dei possedimenti dei conti Agostini Fantini Venerosi della Seta."),
-            ("ca. 1735", "Dal bosco all’oliveto", "I mezzadri iniziano a disboscare la collina e a piantare olivi, quasi tutti sorretti da piccoli muretti in pietra a mezzaluna: le «lunette». Alcuni di quegli alberi crescono ancora oggi."),
-            ("XVIII–XX sec.", "Il tempo della mezzadria", "Il raccolto si divide a metà tra il padrone e la famiglia colonica. In casa vivono fino a tre generazioni, che conoscono ogni albero per nome."),
+            ('1536', 'L’insediamento', 'Per ripopolare la pianura e le colline disboscate, famiglie del patriziato pisano riscattano dalla schiavitù negli Stati Barbareschi lavoratori e famiglie cristiane catturati sulle coste toscane. Alla tenuta di Corliano nascono 25 poderi, circa 200 ettari – tra cui Villa Belvedere.'),
+            ("ca. 1735", "Dalla collina spoglia all’oliveto", "La collina è ancora brulla, come mostra un dipinto dell’epoca. I mezzadri iniziano a dissodarla e a piantare olivi, quasi tutti sorretti da piccoli muretti in pietra a mezzaluna: le «lunette». Alcuni di quegli alberi crescono ancora oggi."),
+            ('XVIII–XX sec.', 'Il tempo della mezzadria', 'Il raccolto si divide a metà tra il proprietario e la famiglia colonica. In casa vivono fino a tre generazioni, che conoscono ogni podere e albero per nome.'),
             ('1865 – 1892', 'Un olio premiato', 'L’olio della Tenuta Agostini Venerosi della Seta di Corliano viene premiato a esposizioni in Europa e in America – tra le altre a Vienna, Filadelfia, Liverpool e Palermo.'),
             ("1964", "La fine di un’epoca", "I terreni del conte Agostini Fantini Venerosi della Seta passano a un imprenditore edile sardo – a eccezione della Villa di Corliano, ai piedi del Monte Pisano, proprio sotto Belvedere. I mezzadri lasciano Belvedere."),
             ("1964 – 1987", "Anni incerti", "Seguono anni di proprietà poco chiare, in cui l’oliveto non viene più curato come un tempo."),
@@ -102,8 +98,8 @@ CONTE = (
         ]),
         "section--cream", label="cronologia")
     + section(split(
-        h2("Le lunette: olivi strappati al bosco", "lunette")
-        + "<p>Intorno al 1735 i mezzadri cominciarono a trasformare la collina. Disboscavano a mano, liberavano il "
+        h2("Le lunette: olivi su una collina spoglia", "lunette")
+        + "<p>Intorno al 1735 i mezzadri cominciarono a trasformare la collina. La collina era ancora spoglia, come mostra un dipinto dell’epoca. La dissodavano a mano, liberavano il "
           "terreno dalle pietre e con quelle stesse pietre costruivano, attorno a ogni giovane olivo, un piccolo muretto "
           "a mezzaluna: la <em>lunetta</em>. Trattiene la terra e l’acqua piovana sul pendio ripido e protegge le radici.</p>"
           "<p>La maggior parte dei nostri olivi cresce ancora oggi dentro la sua lunetta. Alcuni hanno circa trecento "

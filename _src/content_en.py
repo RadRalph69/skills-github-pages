@@ -34,7 +34,7 @@ HOME = (
           "surrounded by olive terraces that look out over the plain and, on clear days, all "
           "the way to the sea.</p>"
           "<p>From 1536 the house was part of the estates of the Counts Agostini Fantini Venerosi della Seta. Around 1735 "
-          "the sharecroppers – the <em>mezzadri</em> – began clearing the forest and planting olive trees, each one "
+          "the sharecroppers – the <em>mezzadri</em> – began cultivating the bare hill and planting olive trees, each one "
           "protected by a crescent-shaped stone wall, the “lunetta”. Some of those trees are now around 300 years old.</p>"
           "<p>Today we farm the grove organically and press our olives in our own mill: from harvest to bottle, everything "
           "happens here, with the same respect for the hill.</p>"
@@ -79,21 +79,16 @@ HOME = (
 CONTE = (
     section(split(
         h2("A farmhouse in the hills of Pisa", "origini", "The beginnings")
-        + "<p>In 1536 the plain of Pisa was still largely marshland and, in some seasons, under water. To settle the "
-          "hills of Monte Pisano, poor labouring families were called in: they received a house and a plot of land in "
-          "exchange for their work and a share of the harvest.</p>"
-          "<p>That is how Villa Belvedere came to be: a stone farmhouse with a stable and a threshing "
-          "floor, built where the view opens onto the valley – hence its name, “beautiful view”. The farm was "
-          "part of the estates of the Counts Agostini Fantini Venerosi della Seta, a noble family of Pisa. At that time "
-          "the hill was still covered in forest.</p>",
+        + '<p>In 1536 the plain of Pisa was still largely marshland and, in some seasons, under water. The hills of Monte Pisano had been completely deforested and abandoned.</p><p>To repopulate the plain and the hills, several families of the Pisan patriciate undertook to ransom Christian labourers and families from slavery in the so-called Barbary States of North Africa, where they had been taken during raids and pillaging on the Tuscan coast.</p><p>The landowners made the hills fit for cultivation: they had a house built and provided the tools and livestock needed to work the land – the so-called podere – and to feed its inhabitants. In return the settlers farmed it and split the harvest in half. In this way 25 farms came into being on the Corliano estate, on the plain and on the hill, some 200 hectares in all.</p><p>One of them is Villa Belvedere: a stone farmhouse with a stable and a threshing floor, built where the view opens onto the valley – hence its name, “beautiful view”.</p>'
+        + note('This historical information was kindly provided to us by Conte Agostino Agostini Venerosi della Seta di Corliano. More information about Villa di Corliano: <a href="https://www.villadicorliano.it/en/home-english/" rel="noopener">villadicorliano.it</a>'),
         fig("oliveto-sera-pianura", "Old olive trees on the Belvedere terraces, with the plain of Pisa in the evening light behind", "Our olive grove in the evening light, looking out over the plain towards Pisa")),
         label="origini")
     + section(
         h2("Five centuries at a glance", "cronologia", "Timeline")
         + timeline([
-            ("1536", "The settlement", "Sharecropping families settle on the slopes of Monte Pisano. The Villa Belvedere farmhouse is built as part of the estates of the Counts Agostini Fantini Venerosi della Seta."),
-            ("c. 1735", "From forest to olive grove", "The mezzadri begin clearing the forest and planting olive trees, most of them supported by small crescent-shaped dry-stone walls, the “lunette”. Some of those trees still grow today."),
-            ("18th–20th c.", "The age of sharecropping", "The harvest is split in half between landowner and farming family. Up to three generations live in the house, knowing every tree by name."),
+            ('1536', 'The settlement', 'To repopulate the plain and the deforested hills, families of the Pisan patriciate ransom Christian labourers and families who had been carried off from the Tuscan coast to the Barbary States. 25 farms, some 200 hectares, come into being on the Corliano estate – among them Villa Belvedere.'),
+            ("c. 1735", "From bare hill to olive grove", "The hill is still bare, as a painting from the period shows. The mezzadri begin to cultivate it and plant olive trees, most of them supported by small crescent-shaped dry-stone walls, the “lunette”. Some of those trees still grow today."),
+            ('18th–20th c.', 'The age of sharecropping', 'The harvest is split in half between landowner and farming family. Up to three generations live in the house, knowing every farm and every tree by name.'),
             ('1865 – 1892', 'An award-winning oil', 'The oil of the Tenuta Agostini Venerosi della Seta di Corliano receives awards at exhibitions in Europe and America – among them Vienna, Philadelphia, Liverpool and Palermo.'),
             ("1964", "The end of an era", "The lands of Count Agostini Fantini Venerosi della Seta pass to a Sardinian building contractor – except for Villa di Corliano at the foot of Monte Pisano, directly below Belvedere. The mezzadri leave Belvedere."),
             ("1964 – 1987", "Uncertain years", "Years of unclear ownership follow, during which the olive grove is no longer tended as it once was."),
@@ -102,8 +97,8 @@ CONTE = (
         ]),
         "section--cream", label="cronologia")
     + section(split(
-        h2("The lunette: olive trees won from the forest", "lunette")
-        + "<p>Around 1735 the mezzadri began to transform the hill. They cleared the forest by hand, pulled the stones "
+        h2("The lunette: olive trees on a bare hill", "lunette")
+        + "<p>Around 1735 the mezzadri began to transform the hill. The slope was still bare, as a painting from the period shows. They broke the ground by hand, pulled the stones "
           "from the soil and used those very stones to build a small crescent-shaped wall around each young olive tree: "
           "the <em>lunetta</em> (half-moon). It holds soil and rainwater on the steep slope and protects the roots.</p>"
           "<p>Most of our olive trees still stand inside their lunetta today. Some are around 300 years old: those "
