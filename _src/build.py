@@ -338,7 +338,23 @@ def sitemap_xml():
     return "\n".join(out) + "\n"
 
 
+def external_new_tab(html):
+    """Externe Links (http/https, nicht die eigene Domain) öffnen in einem neuen Tab; rel enthält immer noopener."""
+    def fix(m):
+        tag = m.group(0)
+        if "target=" in tag:
+            return tag
+        if re.search(r'rel="[^"]*"', tag):
+            tag = re.sub(r'rel="([^"]*)"', lambda r: 'rel="' + (r.group(1) if "noopener" in r.group(1) else r.group(1) + " noopener") + '"', tag)
+        else:
+            tag = tag[:-1] + ' rel="noopener"' + ">"
+        return tag[:-1] + ' target="_blank">'
+    return re.sub(r'<a\s[^>]*href="https?://(?!' + re.escape(SITE_URL.split("://", 1)[1]) + r')[^"]*"[^>]*>', fix, html)
+
+
 def write(rel, text):
+    if rel.endswith(".html"):
+        text = external_new_tab(text)
     path = os.path.join(ROOT, rel)
     os.makedirs(os.path.dirname(path), exist_ok=True)
     with open(path, "w", encoding="utf-8") as f:
