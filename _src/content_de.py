@@ -78,21 +78,16 @@ HOME = (
 CONTE = (
     section(split(
         h2("Ein Bauernhaus auf den Hügeln von Pisa", "origini", "Die Anfänge")
-        + "<p>Im Jahr 1536 war die Ebene von Pisa noch weitgehend sumpfig und stand zu manchen Jahreszeiten unter "
-          "Wasser. Um die Hügel des Monte Pisano zu besiedeln, holte man arme Arbeiterfamilien: Sie bekamen ein Haus "
-          "und ein Stück Land – im Gegenzug für ihre Arbeit und einen Teil der Ernte.</p>"
-          "<p>So entstand die Villa Belvedere: ein steinernes Bauernhaus mit Stall und Tenne, "
-          "errichtet dort, wo sich der Blick ins Tal öffnet – daher sein Name, „schöne Aussicht“. Der Hof gehörte zu "
-          "den Besitzungen der Grafen Agostini Fantini Venerosi della Seta, einer Pisaner Adelsfamilie. Damals war "
-          "der Hügel noch von Wald bedeckt.</p>",
+        + '<p>Im Jahr 1536 war die Ebene von Pisa noch weitgehend sumpfig und stand zu manchen Jahreszeiten unter Wasser. Die Hügel des Monte Pisano waren vollständig abgeholzt und verlassen.</p><p>Um die Ebene und die Hügel wieder zu besiedeln, verpflichteten sich einige Familien des Pisaner Patriziats, christliche Arbeiter und Familien aus der Sklaverei in den sogenannten Barbareskenstaaten Nordafrikas freizukaufen. Sie waren bei Überfällen und Raubzügen an der toskanischen Küste verschleppt worden.</p><p>Die Grundbesitzer sorgten dafür, dass die Hügel bebaut werden konnten: Sie ließen ein Haus errichten und stellten die Geräte und das Vieh, die man zur Bewirtschaftung des Landes – des sogenannten Podere – und zur Ernährung seiner Bewohner brauchte. Im Gegenzug bewirtschafteten die Siedler das Land und teilten die Ernte zur Hälfte. So entstanden auf der Tenuta di Corliano 25 Höfe in der Ebene und am Hügel, insgesamt rund 200 Hektar.</p><p>Einer davon ist die Villa Belvedere: ein steinernes Bauernhaus mit Stall und Tenne, errichtet dort, wo sich der Blick ins Tal öffnet – daher sein Name, „schöne Aussicht“.</p>'
+        + note('Diese historischen Informationen hat uns freundlicherweise der Conte Agostino Agostini Venerosi della Seta di Corliano zur Verfügung gestellt. Mehr Informationen über die Villa di Corliano: <a href="https://www.villadicorliano.it/en/home-english/" rel="noopener">villadicorliano.it</a>'),
         fig("oliveto-sera-pianura", "Alte Olivenbäume auf den Terrassen von Belvedere, im Hintergrund die Ebene von Pisa im Abendlicht", "Unser Olivenhain im Abendlicht, mit Blick über die Ebene nach Pisa")),
         label="origini")
     + section(
         h2("Fünf Jahrhunderte im Überblick", "cronologia", "Zeitleiste")
         + timeline([
-            ("1536", "Die Besiedlung", "An den Hängen des Monte Pisano werden Halbpächterfamilien angesiedelt. Es entsteht das Bauernhaus Villa Belvedere, Teil der Besitzungen der Grafen Agostini Fantini Venerosi della Seta."),
+            ('1536', 'Die Besiedlung', 'Um Ebene und abgeholzte Hügel wieder zu besiedeln, kaufen Familien des Pisaner Patriziats christliche Arbeiter und Familien frei, die von der toskanischen Küste in die Barbareskenstaaten verschleppt worden waren. Auf der Tenuta di Corliano entstehen 25 Höfe mit rund 200 Hektar – darunter die Villa Belvedere.'),
             ("um 1735", "Vom Wald zum Olivenhain", "Die Mezzadri beginnen, den Wald zu roden und Olivenbäume zu pflanzen – die meisten gestützt von kleinen halbmondförmigen Steinmäuerchen, den „Lunette“. Einige dieser Bäume wachsen noch heute."),
-            ("18.–20. Jh.", "Die Zeit der Halbpacht", "Die Ernte wird zur Hälfte zwischen Grundherr und Bauernfamilie geteilt. Im Haus leben bis zu drei Generationen, die jeden Baum beim Namen kennen."),
+            ('18.–20. Jh.', 'Die Zeit der Halbpacht', 'Die Ernte wird zur Hälfte zwischen Grundbesitzer und Bauernfamilie geteilt. Im Haus leben bis zu drei Generationen, die jeden Hof und jeden Baum beim Namen kennen.'),
             ('1865 – 1892', 'Prämiertes Öl', 'Das Öl der Tenuta Agostini Venerosi della Seta di Corliano wird auf Ausstellungen in Europa und Amerika ausgezeichnet – unter anderem in Wien, Philadelphia, Liverpool und Palermo.'),
             ("1964", "Das Ende einer Epoche", "Die Ländereien des Grafen Agostini Fantini Venerosi della Seta fallen an einen sardischen Bauunternehmer – ausgenommen die Villa di Corliano am Fuß des Monte Pisano, direkt unterhalb von Belvedere. Die Mezzadri verlassen Belvedere."),
             ("1964 – 1987", "Unklare Jahre", "Es folgen Jahre mit ungeklärten Besitzverhältnissen, in denen der Olivenhain nicht mehr wie früher gepflegt wird."),
