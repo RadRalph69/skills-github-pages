@@ -87,7 +87,8 @@ CONTE = (
         h2("Five centuries at a glance", "cronologia", "Timeline")
         + timeline([
             ('1536', 'The settlement', 'To repopulate the plain and the deforested hills, families of the Pisan patriciate ransom Christian labourers and families who had been carried off from the Tuscan coast to the Barbary States. 25 farms, some 200 hectares, come into being on the Corliano estate – among them Villa Belvedere.'),
-            ("c. 1735", "From bare hill to olive grove", "The hill is still bare, as a painting from the period shows. The mezzadri begin to cultivate it and plant olive trees, most of them supported by small crescent-shaped dry-stone walls, the “lunette”. Some of those trees still grow today."),
+            ('1592', 'The oldest view', 'The oldest image of Villa di Corliano shows deforested hills and, around the villa, the medieval walls of the castle still standing.'),
+            ("c. 1735", "From bare hill to olive grove", "The hill is still bare: on a view of Villa di Corliano from 1755 no olive groves can yet be seen. The mezzadri begin to cultivate it and plant olive trees, most of them supported by small crescent-shaped dry-stone walls, the “lunette”. Some of those trees still grow today."),
             ('18th–20th c.', 'The age of sharecropping', 'The harvest is split in half between landowner and farming family. Up to three generations live in the house, knowing every farm and every tree by name.'),
             ('1865 – 1892', 'An award-winning oil', 'The oil of the Tenuta Agostini Venerosi della Seta di Corliano receives awards at exhibitions in Europe and America – among them Vienna, Philadelphia, Liverpool and Palermo.'),
             ("1964", "The end of an era", "The lands of Count Agostini Fantini Venerosi della Seta pass to a Sardinian building contractor – except for Villa di Corliano at the foot of Monte Pisano, directly below Belvedere. The mezzadri leave Belvedere."),
@@ -98,7 +99,7 @@ CONTE = (
         "section--cream", label="cronologia")
     + section(split(
         h2("The lunette: olive trees on a bare hill", "lunette")
-        + "<p>Around 1735 the mezzadri began to transform the hill. The slope was still bare, as a painting from the period shows. They broke the ground by hand, pulled the stones "
+        + "<p>Around 1735 the mezzadri began to transform the hill. The slope was still bare, as the oldest views of Villa di Corliano below show. They broke the ground by hand, pulled the stones "
           "from the soil and used those very stones to build a small crescent-shaped wall around each young olive tree: "
           "the <em>lunetta</em> (half-moon). It holds soil and rainwater on the steep slope and protects the roots.</p>"
           "<p>Most of our olive trees still stand inside their lunetta today. Some are around 300 years old: those "
@@ -108,6 +109,7 @@ CONTE = (
           "the animals and the house; the children gathered fallen olives, one by one. Half the harvest belonged to the "
           "Count.</p>",
         fig("olivo-lunetta", "An old olive tree on its lunetta, the crescent-shaped stone wall, in the afternoon light", "An olive tree in its lunetta, the crescent-shaped wall built by the mezzadri"))
+        + maps([('corliano-veduta-1592', 'Old painted view of Villa di Corliano in an oval frame: the villa with its walls, tall trees and bare hills behind', 'The oldest image (1592): the hills are deforested, and the medieval walls of the castle still surround the villa. Note the three fine black pines (<em>Pinus nigra</em>, “pino larice”), whose timber was used to build ships.', 'By kind permission of Conte Agostino Agostini Venerosi della Seta di Corliano'), ('corliano-veduta-1755', 'Oval engraving of Villa di Corliano with its side buildings, young trees on the lawn in front and the hills behind', 'Image from 1755: no olive groves are visible yet.', 'By kind permission of Conte Agostino Agostini Venerosi della Seta di Corliano')], 'Open large image')
         + ki_row('What it may have looked like', 'No photographs of the mezzadri of Belvedere survive. These images recreate, in the style of old photographs, how work on the hill may have looked.', [('ki-mezzadri-ernte', 'Reconstruction in the style of an old sepia photograph: a sharecropping family harvesting olives onto cloths, men on ladders with long poles, a donkey with baskets', 'The olive harvest'), ('ki-mezzadri-lunetta', 'Reconstruction in the style of an old sepia photograph: two farmers building a crescent-shaped dry-stone wall around a young olive tree', 'Building a lunetta'), ('ki-mezzadri-famiglia', 'Reconstruction in the style of an old sepia photograph: portrait of a three-generation sharecropping family in front of a stone farmhouse', 'A sharecropping family'), ('ki-mezzadri-frantoio', 'Reconstruction in the style of an old sepia photograph: mezzadri tipping olives into the millstone basin and stacking fiscoli on the press in the old Corliano mill', 'In the Corliano olive mill')], 'AI-generated image, not a historical photograph', 'Open the image in full size'),
         "section--dark", label="lunette")
     + section(split(

@@ -86,7 +86,8 @@ CONTE = (
         h2("Fünf Jahrhunderte im Überblick", "cronologia", "Zeitleiste")
         + timeline([
             ('1536', 'Die Besiedlung', 'Um Ebene und abgeholzte Hügel wieder zu besiedeln, kaufen Familien des Pisaner Patriziats christliche Arbeiter und Familien frei, die von der toskanischen Küste in die Barbareskenstaaten verschleppt worden waren. Auf der Tenuta di Corliano entstehen 25 Höfe mit rund 200 Hektar – darunter die Villa Belvedere.'),
-            ("um 1735", "Vom kahlen Hügel zum Olivenhain", "Der Hügel ist noch kahl, wie ein Gemälde aus jener Zeit zeigt. Die Mezzadri beginnen, ihn urbar zu machen und Olivenbäume zu pflanzen – die meisten gestützt von kleinen halbmondförmigen Steinmäuerchen, den „Lunette“. Einige dieser Bäume wachsen noch heute."),
+            ('1592', 'Die älteste Ansicht', 'Das älteste Bild der Villa di Corliano zeigt abgeholzte Hügel und um die Villa noch die mittelalterlichen Mauern der Burg.'),
+            ("um 1735", "Vom kahlen Hügel zum Olivenhain", "Der Hügel ist noch kahl: Auf einer Ansicht der Villa di Corliano von 1755 sind noch keine Olivenhaine zu sehen. Die Mezzadri beginnen, ihn urbar zu machen und Olivenbäume zu pflanzen – die meisten gestützt von kleinen halbmondförmigen Steinmäuerchen, den „Lunette“. Einige dieser Bäume wachsen noch heute."),
             ('18.–20. Jh.', 'Die Zeit der Halbpacht', 'Die Ernte wird zur Hälfte zwischen Grundbesitzer und Bauernfamilie geteilt. Im Haus leben bis zu drei Generationen, die jeden Hof und jeden Baum beim Namen kennen.'),
             ('1865 – 1892', 'Prämiertes Öl', 'Das Öl der Tenuta Agostini Venerosi della Seta di Corliano wird auf Ausstellungen in Europa und Amerika ausgezeichnet – unter anderem in Wien, Philadelphia, Liverpool und Palermo.'),
             ("1964", "Das Ende einer Epoche", "Die Ländereien des Grafen Agostini Fantini Venerosi della Seta fallen an einen sardischen Bauunternehmer – ausgenommen die Villa di Corliano am Fuß des Monte Pisano, direkt unterhalb von Belvedere. Die Mezzadri verlassen Belvedere."),
@@ -97,7 +98,7 @@ CONTE = (
         "section--cream", label="cronologia")
     + section(split(
         h2("Die Lunette: Olivenbäume auf einem kahlen Hügel", "lunette")
-        + "<p>Um 1735 begannen die Mezzadri, den Hügel zu verwandeln. Der Hang war noch kahl, wie ein Gemälde aus jener Zeit zeigt. Sie machten ihn von Hand urbar, lasen die Steine "
+        + "<p>Um 1735 begannen die Mezzadri, den Hügel zu verwandeln. Der Hang war noch kahl, das zeigen die ältesten Ansichten der Villa di Corliano unten. Sie machten ihn von Hand urbar, lasen die Steine "
           "aus dem Boden und bauten mit genau diesen Steinen um jeden jungen Olivenbaum ein kleines halbmondförmiges "
           "Mäuerchen: die <em>Lunetta</em> (Halbmond). Sie hält Erde und Regenwasser am steilen Hang und schützt die "
           "Wurzeln.</p>"
@@ -108,6 +109,7 @@ CONTE = (
           "Haus; die Kinder sammelten die heruntergefallenen Oliven auf, eine nach der anderen. Die Hälfte der Ernte "
           "gehörte dem Grafen.</p>",
         fig("olivo-lunetta", "Ein alter Olivenbaum auf seiner Lunetta, dem halbmondförmigen Steinmäuerchen, im Nachmittagslicht", "Ein Olivenbaum in seiner Lunetta, dem halbmondförmigen Mäuerchen der Mezzadri"))
+        + maps([('corliano-veduta-1592', 'Alte gemalte Ansicht der Villa di Corliano in einem ovalen Rahmen: die Villa mit Mauern, hohe Bäume und dahinter kahle Hügel', 'Das älteste Bild (1592): Die Hügel sind abgeholzt, um die Villa stehen noch die mittelalterlichen Mauern der Burg. Auffällig sind drei prächtige Schwarzkiefern (<em>Pinus nigra</em>, „pino larice“), aus deren Holz man Schiffe baute.', 'Mit freundlicher Genehmigung des Conte Agostino Agostini Venerosi della Seta di Corliano'), ('corliano-veduta-1755', 'Ovaler Kupferstich der Villa di Corliano mit Nebengebäuden, jungen Bäumen auf der Wiese davor und den Hügeln dahinter', 'Bild von 1755: Olivenhaine sind noch nicht zu sehen.', 'Mit freundlicher Genehmigung des Conte Agostino Agostini Venerosi della Seta di Corliano')], 'Bild groß öffnen')
         + ki_row('So könnte es damals ausgesehen haben', 'Von den Mezzadri in Belvedere gibt es keine Fotografien. Diese Bilder zeigen im Stil alter Fotografien, wie die Arbeit auf dem Hügel ausgesehen haben könnte.', [('ki-mezzadri-ernte', 'Nachempfundene Darstellung im Stil einer alten Sepia-Fotografie: eine Mezzadri-Familie erntet Oliven auf Tüchern, Männer auf Leitern mit langen Stangen, ein Esel mit Körben', 'Die Olivenernte'), ('ki-mezzadri-lunetta', 'Nachempfundene Darstellung im Stil einer alten Sepia-Fotografie: zwei Bauern bauen ein halbmondförmiges Trockenmäuerchen um einen jungen Olivenbaum', 'Der Bau einer Lunetta'), ('ki-mezzadri-famiglia', 'Nachempfundene Darstellung im Stil einer alten Sepia-Fotografie: Porträt einer Mezzadri-Familie aus drei Generationen vor einem steinernen Bauernhaus', 'Eine Mezzadri-Familie'), ('ki-mezzadri-frantoio', 'Nachempfundene Darstellung im Stil einer alten Sepia-Fotografie: Mezzadri schütten Oliven in das Mühlsteinbecken und stapeln Fiscoli auf der Presse in der alten Ölmühle von Corliano', 'In der Ölmühle von Corliano')], 'KI-generierte Darstellung, keine historische Aufnahme', 'Bild groß öffnen'),
         "section--dark", label="lunette")
     + section(split(
