@@ -17,7 +17,7 @@ from html import escape
 from urllib.parse import urlparse
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from config import SITE_URL, FORM_ENDPOINT, LEGAL, BRAND, SOCIAL  # noqa: E402
+from config import SITE_URL, FORM_ENDPOINT, LEGAL, BRAND, SOCIAL, GOATCOUNTER  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = (urlparse(SITE_URL).path.rstrip("/") + "/") or "/"
@@ -75,11 +75,20 @@ LOGO = ('<svg class="logo" viewBox="0 0 64 64" aria-hidden="true" focusable="fal
         '</svg>')
 
 
+def goatcounter_tag():
+    """Reichweitenmessung ohne Cookies; count.js liegt auf dem eigenen Server (assets/js/count.js)."""
+    if not GOATCOUNTER:
+        return ""
+    return (f'\n<script data-goatcounter="https://{GOATCOUNTER}.goatcounter.com/count" async '
+            f'src="{BASE}assets/js/count.js?v={_ver("assets/js/count.js")}"></script>')
+
+
 def csp():
     form = urlparse(FORM_ENDPOINT)
     origin = f"{form.scheme}://{form.netloc}"
-    return ("default-src 'self'; img-src 'self' data:; style-src 'self'; font-src 'self'; "
-            f"script-src 'self'; connect-src 'self' {origin}; form-action 'self' {origin}; "
+    gc = f" https://{GOATCOUNTER}.goatcounter.com" if GOATCOUNTER else ""
+    return (f"default-src 'self'; img-src 'self' data:{gc}; style-src 'self'; font-src 'self'; "
+            f"script-src 'self'; connect-src 'self' {origin}{gc}; form-action 'self' {origin}; "
             "base-uri 'self'; object-src 'none'; upgrade-insecure-requests")
 
 
@@ -257,7 +266,7 @@ def render(lang, key):
 {og_alt}
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{json_ld(lang, key, page)}</script>
-<script src="{BASE}assets/js/main.js?v={_ver('assets/js/main.js')}" defer></script>
+<script src="{BASE}assets/js/main.js?v={_ver('assets/js/main.js')}" defer></script>{goatcounter_tag()}
 </head>
 <body class="{body_cls}">
 {header(lang, key)}
