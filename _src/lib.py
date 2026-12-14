@@ -215,6 +215,10 @@ def credits_list(lang="it"):
               "en": "Photos of the 2026 harvest and atmospheric images"}[lang]
     rows = [f"<li>{titles.get(n, n)}: {credit(n)}</li>" for n, c in CREDITS.items() if c[3] is not None]
     rows.append(f'<li>{gunnar}: <small class="credit">© Gunnar Striewski</small></li>')
+    vedute = {"it": "Vedute storiche della Villa di Corliano (1592 e 1755): per gentile concessione del Conte Agostino Agostini Venerosi della Seta di Corliano",
+              "de": "Historische Ansichten der Villa di Corliano (1592 und 1755): mit freundlicher Genehmigung des Conte Agostino Agostini Venerosi della Seta di Corliano",
+              "en": "Historic views of Villa di Corliano (1592 and 1755): by kind permission of Conte Agostino Agostini Venerosi della Seta di Corliano"}[lang]
+    rows.append(f"<li>{vedute}</li>")
     ki = {"it": "Ricostruzioni dei mezzadri in stile fotografia d’epoca: immagini generate con intelligenza artificiale (CellCog), non fotografie storiche",
           "de": "Darstellungen der Mezzadri im Stil alter Fotografien: mit künstlicher Intelligenz erzeugt (CellCog), keine historischen Aufnahmen",
           "en": "Depictions of the mezzadri in the style of old photographs: generated with artificial intelligence (CellCog), not historical photographs"}[lang]
@@ -229,11 +233,13 @@ def photo(name, alt, caption):
 def maps(items, open_label):
     """Kleine Bildreihe historischer Karten; Klick öffnet die große Version. items: [(name, alt, caption)]"""
     out = []
-    for name, alt, caption in items:
+    for it in items:
+        name, alt, caption = it[:3]
+        cr = f'<small class="credit">{it[3]}</small>' if len(it) > 3 else credit(name)
         big = variants(name)[-1][2]
         out.append(f'<figure><a href="{{{{BASE}}}}assets/img/{big}" title="{open_label}">'
                    f'{img(name, alt, "(min-width: 760px) 33vw, 100vw")}</a>'
-                   f'<figcaption>{caption}<br>{credit(name)}</figcaption></figure>')
+                   f'<figcaption>{caption}<br>{cr}</figcaption></figure>')
     return f'<div class="maps">{"".join(out)}</div>'
 
 
