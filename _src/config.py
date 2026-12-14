@@ -43,7 +43,7 @@ LEGAL = {
 }
 
 # Datum, an dem Impressum/Datenschutz zuletzt geprüft wurden
-LEGAL_DATE = {"it": "novembre 2026", "de": "November 2026", "en": "November 2026"}
+LEGAL_DATE = {"it": "dicembre 2026", "de": "Dezember 2026", "en": "December 2026"}
 
 BRAND = "Villa Belvedere"
 
@@ -52,3 +52,6 @@ SOCIAL = [
     ("Instagram", "https://www.instagram.com/vanilla.pearl/"),
     ("Nostr", "https://njump.me/npub1fqxlx89g2t3n9z0utsscf4ens2kat8fexqqfjf8n480cdk96r2usd5a2qg"),
 ]
+
+# Reichweitenmessung ohne Cookies (GoatCounter). Code = Subdomain des GoatCounter-Kontos; leer = aus.
+GOATCOUNTER = "belvedere-oliveoil"
