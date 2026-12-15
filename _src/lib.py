@@ -143,9 +143,26 @@ def btn(key, text, cls="btn"):
     return f'<a class="{cls}" href="{{{{link:{key}}}}}">{text}</a>'
 
 
+def cta(text, tema, track, cls="btn"):
+    """Einladung zum Kontakt (kein Kaufaufruf): öffnet das Kontaktformular mit vorgewähltem Thema.
+    tema: olio | storia | visita | stampa | altro; track = anonymer Klickname für GoatCounter."""
+    return (f'<a class="{cls}" href="{{{{link:contatti}}}}?tema={tema}#scrivici" '
+            f'data-goatcounter-click="cta-{track}">{text}</a>')
+
+
+def cta_hint(text, link_text, tema, track):
+    return f'<p class="cta-hint">{text} {cta(link_text, tema, track, "cta-link")}</p>'
+
+
+def cta_band(title, hid, text, button):
+    return section('<div class="cta-box">' + h2(title, hid) + f"<p>{text}</p>" + button + "</div>",
+                   "section--cream", label=hid)
+
+
 def contact_form(F, lang):
     from config import FORM_ENDPOINT
-    opts = "".join(f"<option>{t}</option>" for t in F["topics"])
+    keys = ["olio", "storia", "visita", "stampa", "altro"]
+    opts = "".join(f'<option data-k="{k}">{t}</option>' for k, t in zip(keys, F["topics"]))
     privacy = F["privacy"].replace("{link}", f'<a href="{{{{link:privacy}}}}">{F["privacy_link"]}</a>')
     return f"""<form class="form" action="{FORM_ENDPOINT}" method="POST" data-js-form
       data-ok="{F['ok']}" data-err="{F['err']}" data-sending="{F['sending']}">

@@ -75,6 +75,15 @@ LOGO = ('<svg class="logo" viewBox="0 0 64 64" aria-hidden="true" focusable="fal
         '</svg>')
 
 
+def float_cta(lang, key):
+    """Schwebender Kontakt-Button auf dem Handy (nicht auf der Kontaktseite selbst)."""
+    if key == "contatti":
+        return ""
+    text = CONTENT[lang].UI["float_cta"]
+    return (f'\n<a class="float-cta" href="{url("contatti", lang)}?tema=olio#scrivici" '
+            f'data-goatcounter-click="cta-schwebend">{text}</a>')
+
+
 def goatcounter_tag():
     """Reichweitenmessung ohne Cookies; count.js liegt auf dem eigenen Server (assets/js/count.js)."""
     if not GOATCOUNTER:
@@ -145,7 +154,8 @@ def header(lang, key):
     items = []
     for k in NAV:
         cur = ' aria-current="page"' if k == key else ""
-        items.append(f'<li><a href="{url(k, lang)}"{cur}>{ui["nav"][k]}</a></li>')
+        cta = ' class="nav-cta" data-goatcounter-click="cta-menu"' if k == "contatti" else ""
+        items.append(f'<li><a href="{url(k, lang)}"{cur}{cta}>{ui["nav"][k]}</a></li>')
     langs = []
     for l in LANGS:
         cur = ' aria-current="true"' if l == lang else ""
@@ -174,6 +184,8 @@ def hero(lang, key, page):
     home = key == "home"
     cls = "hero hero--home" if home else "hero"
     kicker = f'<p class="kicker">{page["kicker"]}</p>' if page.get("kicker") else ""
+    if page.get("badge"):
+        kicker = f'<p class="hero-badge">{page["badge"]}</p>' + kicker
     lead = f'<p class="lead">{page["lead"]}</p>' if page.get("lead") else ""
     cta = page.get("hero_cta", "")
     return f"""<section class="{cls}">
@@ -275,7 +287,7 @@ def render(lang, key):
 {breadcrumb(lang, key, page)}
 {main}
 </main>
-{footer(lang)}
+{footer(lang)}{float_cta(lang, key)}
 </body>
 </html>
 """

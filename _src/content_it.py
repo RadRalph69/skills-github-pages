@@ -1,9 +1,10 @@
 """Testi in italiano (lingua principale). Tutti i testi sono bozze da rivedere."""
 from config import LEGAL as L, LEGAL_DATE, FORM_ENDPOINT, FORM_PROVIDER as FP
-from lib import (ki_row, testimonials, gallery, maps, photo, credits_list, fig, ph, link, section, split, h2, cards, portraits, facts, timeline, band,
+from lib import (cta, cta_hint, cta_band, ki_row, testimonials, gallery, maps, photo, credits_list, fig, ph, link, section, split, h2, cards, portraits, facts, timeline, band,
                  table, note, calendar, btn, contact_form)
 
 UI = {
+    "float_cta": 'Scriveteci',
     "skip": "Vai al contenuto",
     "menu": "Menu",
     "nav_label": "Navigazione principale",
@@ -59,7 +60,8 @@ HOME = (
     + section(
         h2("Voci sul nostro olio", "voci", "Recensioni")
         + '<p class="section-intro">Cosa dicono del nostro olio chi lo ha assaggiato: esperti, amici e ospiti.</p>'
-        + testimonials([('<p>Per me l’olio Belvedere di Ralph e Christina Striewski è una vera sorpresa. Sapendo con quanta ambizione si sono messi all’opera, le mie aspettative anche per il primo raccolto, quello del 2026, erano già alte. Eppure sono state superate.</p><p>Dal punto di vista stilistico l’olio è decisamente fruttato, con note aromatiche tipiche che ricordano gli agrumi e l’erba appena tagliata. In bocca è sorprendentemente denso, con una piacevole persistenza e una delicata piccantezza nel finale. Al primo colpo i due hanno realizzato un olio d’oliva di altissimo livello. Complimenti!</p>', 'Toni Wallner', 'Sommelier diplomato e commerciante di vini · <a href="https://falstaff-weinhandel.de/" rel="noopener">falstaff-weinhandel.de</a>', 'Tradotto dal tedesco', None)]),
+        + testimonials([('<p>Per me l’olio Belvedere di Ralph e Christina Striewski è una vera sorpresa. Sapendo con quanta ambizione si sono messi all’opera, le mie aspettative anche per il primo raccolto, quello del 2026, erano già alte. Eppure sono state superate.</p><p>Dal punto di vista stilistico l’olio è decisamente fruttato, con note aromatiche tipiche che ricordano gli agrumi e l’erba appena tagliata. In bocca è sorprendentemente denso, con una piacevole persistenza e una delicata piccantezza nel finale. Al primo colpo i due hanno realizzato un olio d’oliva di altissimo livello. Complimenti!</p>', 'Toni Wallner', 'Sommelier diplomato e commerciante di vini · <a href="https://falstaff-weinhandel.de/" rel="noopener">falstaff-weinhandel.de</a>', 'Tradotto dal tedesco', None)])
+        + cta_hint('Volete conoscere il nostro olio?', 'Scriveteci →', 'olio', 'home-stimmen'),
         "section--dark", label="voci")
     + band("oliveto-sera-pianura", "L’oliveto di Villa Belvedere nella luce della sera, con vista sulla pianura di Pisa fino al mare",
            "Da quassù si vede la pianura che un tempo era palude, la torre di Pisa e, la sera, il mare che diventa d’oro.",
@@ -72,7 +74,7 @@ HOME = (
     + section(
         '<div class="cta-box">' + h2("Venite a conoscerci", "visita")
         + "<p>Avete domande sul nostro olio, sulla storia della Villa o sul lavoro nell’oliveto? Scriveteci: "
-          "rispondiamo volentieri.</p>" + btn("contatti", "Scrivici") + "</div>",
+          "rispondiamo volentieri.</p>" + cta("Scriveteci", "olio", "home-ende") + "</div>",
         "section--cream", label="visita")
 )
 
@@ -152,6 +154,7 @@ CONTE = (
         "section--dark", label="venilia")
     + band("oliveto-sera-cielo", "Olivi di Belvedere sotto un cielo serale con nuvole, la valle verso Pisa sullo sfondo",
            "Un olivo non appartiene a chi lo pianta, ma a chi verrà dopo.", "Detto contadino toscano")
+    + cta_band('Curiosi di saperne di più?', 'contatto-storia', 'Cinque secoli di storia in un olio: volete sapere di più su Belvedere, Corliano e il nostro olio? Ve lo raccontiamo volentieri.', cta('Contattateci', 'storia', 'conte-ende'))
 )
 
 ENERGIA = (
@@ -175,7 +178,8 @@ ENERGIA = (
                  ["Mediana dei difetti", "= 0", "<span class=\"pending\">in attesa</span>"],
                  ["Mediana del fruttato", "> 0", "<span class=\"pending\">in attesa</span>"],
                  ["Polifenoli totali", "nessun limite di legge", "<strong>378 mg/kg</strong>"]],
-                "Rapporto di prova n. 2026-7563 del 23/10/2026, Enolab Service S.r.l., Capannoli (PI); campione della raccolta del 3 ottobre 2026. Polifenoli totali espressi come acido gallico. I valori mancanti seguiranno con le prossime analisi."),
+                "Rapporto di prova n. 2026-7563 del 23/10/2026, Enolab Service S.r.l., Capannoli (PI); campione della raccolta del 3 ottobre 2026. Polifenoli totali espressi come acido gallico. I valori mancanti seguiranno con le prossime analisi.")
+        + cta_hint('Il rapporto di laboratorio completo ve lo inviamo volentieri.', 'Richiedete il rapporto →', 'olio', 'energia-labor'),
         "section--cream", label="parametri")
     + section(split(
         h2("Polifenoli: la forza dell’olio", "polifenoli", "Il cuore della qualità")
@@ -234,6 +238,7 @@ ENERGIA = (
           "<p><strong>In cucina:</strong> a crudo su pane tostato, legumi, verdure e zuppe toscane; ma anche in "
           "cottura, perché grazie agli antiossidanti l’extravergine resiste bene al calore.</p>",
         "section--dark", label="assaggio")
+    + cta_band('Domande sul nostro olio?', 'domande', 'Su raccolta, varietà, degustazione o valori di laboratorio: rispondiamo volentieri e vi raccontiamo di più sull’olio di Belvedere.', cta('Fate una domanda', 'olio', 'energia-ende'))
 )
 
 # --------------------------------------------------------------------------- #
@@ -267,7 +272,8 @@ OLIVICOLTORI = (
             ("Ottobre – Novembre", "Raccolta e molitura", "Raccogliamo all’invaiatura e frangiamo le olive in giornata nel nostro frantoio.", "raccolta-2026-pendio", "Raccolta 2026 sul pendio ripido: una persona con il pettine raccoglitore sulle reti stese sotto gli olivi"),
             ("Dicembre", "Pulizia e olio nuovo", "Liberiamo le terrazze inselvatichite da arbusti e cespugli e rendiamo di nuovo visibili le lunette. La sera assaggiamo l’olio nuovo.", "dicembre-2026-pulizia", "Dicembre 2026: una persona con berretto giallo libera l’oliveto da sterpaglie e arbusti"),
         ])
-        + gallery([('dicembre-2026-oliveto', 'Tra due vecchi tronchi d’olivo: più in alto sul pendio una persona taglia le sterpaglie', 'Il pendio inselvatichito'), ('dicembre-2026-sega', 'Una persona con la sega sgombera rami e arbusti tra gli olivi', 'Sega e pazienza'), ('dicembre-2026-macchia', 'Una persona in abbigliamento ad alta visibilità quasi scompare nella fitta boscaglia', 'Nel cuore della macchia'), ('dicembre-2026-motosega', 'Una persona in abbigliamento ad alta visibilità inginocchiata con la motosega nel sottobosco', 'Con la motosega'), ('dicembre-2026-insieme', 'Due persone tirano insieme un cespuglio fuori dal pendio sotto gli olivi', 'Insieme'), ('dicembre-2026-ramaglie', 'Una persona in abbigliamento ad alta visibilità inginocchiata tra giovani fusti raccoglie i rami tagliati', 'Raccogliere le ramaglie')], 'Apri l’immagine grande', 'Pulizia dell’oliveto, dicembre 2026'),
+        + gallery([('dicembre-2026-oliveto', 'Tra due vecchi tronchi d’olivo: più in alto sul pendio una persona taglia le sterpaglie', 'Il pendio inselvatichito'), ('dicembre-2026-sega', 'Una persona con la sega sgombera rami e arbusti tra gli olivi', 'Sega e pazienza'), ('dicembre-2026-macchia', 'Una persona in abbigliamento ad alta visibilità quasi scompare nella fitta boscaglia', 'Nel cuore della macchia'), ('dicembre-2026-motosega', 'Una persona in abbigliamento ad alta visibilità inginocchiata con la motosega nel sottobosco', 'Con la motosega'), ('dicembre-2026-insieme', 'Due persone tirano insieme un cespuglio fuori dal pendio sotto gli olivi', 'Insieme'), ('dicembre-2026-ramaglie', 'Una persona in abbigliamento ad alta visibilità inginocchiata tra giovani fusti raccoglie i rami tagliati', 'Raccogliere le ramaglie')], 'Apri l’immagine grande', 'Pulizia dell’oliveto, dicembre 2026')
+        + cta_hint('Vivete con noi la raccolta 2027: parlatecene.', 'Partecipare alla raccolta →', 'visita', 'olivicoltori-ernte'),
         "section--dark", label="anno")
     + section(split(
         h2("Gli olivi di Belvedere", "olivi")
@@ -280,6 +286,7 @@ OLIVICOLTORI = (
           f"<p>{link('energia', 'Scopri le caratteristiche del nostro olio →')}</p>",
         photo("raccolta-2026-albero", "Una persona raccoglie le olive con un pettine sulle reti stese sotto un olivo", "Raccolta 2026 sotto un vecchio olivo"),
         rev=True), label="olivi")
+    + cta_band('Venite a trovarci nell’oliveto', 'visita-oliveto', 'Su appuntamento vi mostriamo le lunette, gli alberi secolari e il nostro frantoio.', cta('Concordate una visita', 'visita', 'olivicoltori-ende'))
 )
 
 # --------------------------------------------------------------------------- #
@@ -353,7 +360,7 @@ PRIVACY_PAGE = section(
       "efficiente). GitHub può trattare dati negli USA; GitHub è certificata ai sensi dell’EU-U.S. Data Privacy "
       "Framework (art. 45 GDPR). Ulteriori informazioni: "
       "<a href='https://docs.github.com/it/site-policy/privacy-policies/github-general-privacy-statement' rel='noopener'>informativa privacy di GitHub</a>.</p>"
-    + "<h2>4. Statistiche delle visite con GoatCounter</h2><p>Per sapere quante persone visitano il nostro sito e quali pagine vengono lette utilizziamo il servizio di analisi web GoatCounter (gestito da Martin Tournoij, Irlanda; server presso Hetzner Online GmbH in Germania e Finlandia). Quando aprite una pagina, il vostro browser invia a GoatCounter una richiesta con: pagina visitata, titolo della pagina, URL di provenienza (referrer), larghezza dello schermo e i dati tecnici che ogni browser trasmette (indirizzo IP, identificativo del browser, lingua). GoatCounter elabora questi dati solo in forma aggregata (ad es. browser, sistema operativo, paese, lingua) e non memorizza né indirizzi IP né l’identificativo completo del browser né un ID del visitatore. Non vengono impostati cookie né salvate informazioni sul vostro dispositivo; non ci è possibile risalire a singole persone.</p><p>La base giuridica è l’art. 6, par. 1, lett. f GDPR (legittimo interesse a una valutazione anonima dell’utilizzo del nostro sito). Lo script di conteggio si trova sul nostro server; i dati sono trattati esclusivamente nell’UE. Potete opporvi al conteggio disattivando JavaScript nel browser o utilizzando un blocco dei contenuti. Ulteriori informazioni: <a href='https://www.goatcounter.com/help/privacy' rel='noopener'>informativa privacy di GoatCounter</a>.</p>"
+    + "<h2>4. Statistiche delle visite con GoatCounter</h2><p>Per sapere quante persone visitano il nostro sito e quali pagine vengono lette utilizziamo il servizio di analisi web GoatCounter (gestito da Martin Tournoij, Irlanda; server presso Hetzner Online GmbH in Germania e Finlandia). Quando aprite una pagina, il vostro browser invia a GoatCounter una richiesta con: pagina visitata, titolo della pagina, URL di provenienza (referrer), larghezza dello schermo e i dati tecnici che ogni browser trasmette (indirizzo IP, identificativo del browser, lingua). GoatCounter elabora questi dati solo in forma aggregata (ad es. browser, sistema operativo, paese, lingua) e non memorizza né indirizzi IP né l’identificativo completo del browser né un ID del visitatore. GoatCounter conta inoltre in forma anonima quante volte vengono cliccati i nostri pulsanti di contatto. Non vengono impostati cookie né salvate informazioni sul vostro dispositivo; non ci è possibile risalire a singole persone.</p><p>La base giuridica è l’art. 6, par. 1, lett. f GDPR (legittimo interesse a una valutazione anonima dell’utilizzo del nostro sito). Lo script di conteggio si trova sul nostro server; i dati sono trattati esclusivamente nell’UE. Potete opporvi al conteggio disattivando JavaScript nel browser o utilizzando un blocco dei contenuti. Ulteriori informazioni: <a href='https://www.goatcounter.com/help/privacy' rel='noopener'>informativa privacy di GoatCounter</a>.</p>"
     + "<h2>5. Modulo di contatto</h2>"
     + f"<p>Se ci scrivete tramite il modulo di contatto, i dati inseriti (nome, e-mail, argomento, messaggio) "
       f"vengono trasmessi tramite il servizio {FP['name']} (USA), che ce li inoltra via e-mail. "
@@ -383,6 +390,7 @@ PRIVACY_PAGE = section(
 # --------------------------------------------------------------------------- #
 PAGES = {
     "home": {
+        "badge": 'Olio nuovo · Raccolta 2026',
         "title": "Villa Belvedere – Olio extravergine d’oliva biologico del Monte Pisano",
         "description": "Villa Belvedere: antica casa colonica sul Monte Pisano dal 1536. Olio extravergine d’oliva "
                        "biologico ricco di polifenoli, storia, oliveto e olivicoltori.",
@@ -407,6 +415,7 @@ PAGES = {
         "body": CONTE,
     },
     "energia": {
+        "badge": 'Olio nuovo · Raccolta 2026',
         "title": "Olio, Energia della Vita – extravergine bio e polifenoli",
         "description": "Cosa rende speciale un extravergine biologico ricco di polifenoli: parametri, oleocantale, "
                        "idrossitirosolo, raccolta precoce, assaggio e conservazione.",

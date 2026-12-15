@@ -1,9 +1,10 @@
 """English texts. All texts are drafts and can be edited freely."""
 from config import LEGAL as L, LEGAL_DATE, FORM_PROVIDER as FP
-from lib import (ki_row, testimonials, gallery, maps, photo, credits_list, fig, ph, link, section, split, h2, cards, portraits, facts, timeline, band,
+from lib import (cta, cta_hint, cta_band, ki_row, testimonials, gallery, maps, photo, credits_list, fig, ph, link, section, split, h2, cards, portraits, facts, timeline, band,
                  table, note, calendar, btn, contact_form)
 
 UI = {
+    "float_cta": 'Write to us',
     "skip": "Skip to content",
     "menu": "Menu",
     "nav_label": "Main navigation",
@@ -59,7 +60,8 @@ HOME = (
     + section(
         h2("What people say about our oil", "voci", "Reviews")
         + '<p class="section-intro">What experts, friends and guests say about our oil.</p>'
-        + testimonials([('<p>For me, the Belvedere olive oil from Ralph and Christina Striewski is a genuine surprise. Having seen how ambitiously they set to work, my expectations of their first harvest, in 2026, were already high. Yet they were exceeded.</p><p>Stylistically the oil is clearly fruit-forward, with typical aromatic notes reminiscent of citrus and freshly cut grass. On the palate it is remarkably dense, with a pleasant length and a delicate pungency on the finish. At the very first attempt, the two have produced a top-class olive oil. Compliments!</p>', 'Toni Wallner', 'Certified sommelier and wine merchant · <a href="https://falstaff-weinhandel.de/" rel="noopener">falstaff-weinhandel.de</a>', 'Translated from German', None)]),
+        + testimonials([('<p>For me, the Belvedere olive oil from Ralph and Christina Striewski is a genuine surprise. Having seen how ambitiously they set to work, my expectations of their first harvest, in 2026, were already high. Yet they were exceeded.</p><p>Stylistically the oil is clearly fruit-forward, with typical aromatic notes reminiscent of citrus and freshly cut grass. On the palate it is remarkably dense, with a pleasant length and a delicate pungency on the finish. At the very first attempt, the two have produced a top-class olive oil. Compliments!</p>', 'Toni Wallner', 'Certified sommelier and wine merchant · <a href="https://falstaff-weinhandel.de/" rel="noopener">falstaff-weinhandel.de</a>', 'Translated from German', None)])
+        + cta_hint('Would you like to get to know our oil?', 'Write to us →', 'olio', 'home-stimmen'),
         "section--dark", label="voci")
     + band("oliveto-sera-pianura", "The Villa Belvedere olive grove in the evening light, looking out over the plain of Pisa to the sea",
            "From up here you see the plain that was once marshland, the tower of Pisa – and, in the evening, the sea turning to gold.",
@@ -72,7 +74,7 @@ HOME = (
     + section(
         '<div class="cta-box">' + h2("Get to know us", "visita")
         + "<p>Do you have questions about our oil, the history of the Villa or life in the olive grove? Write to us – "
-          "we are happy to answer.</p>" + btn("contatti", "Write to us") + "</div>",
+          "we are happy to answer.</p>" + cta("Write to us", "olio", "home-ende") + "</div>",
         "section--cream", label="visita")
 )
 
@@ -153,6 +155,7 @@ CONTE = (
         "section--dark", label="venilia")
     + band("oliveto-sera-cielo", "Belvedere olive trees under a cloudy evening sky, with the valley towards Pisa behind",
            "An olive tree does not belong to the one who plants it, but to those who come after.", "Tuscan farmers’ saying")
+    + cta_band('Curious to learn more?', 'contatto-storia', 'Five centuries of history in one oil: would you like to know more about Belvedere, Corliano and our oil? We would love to tell you.', cta('Get in touch', 'storia', 'conte-ende'))
 )
 
 ENERGIA = (
@@ -176,7 +179,8 @@ ENERGIA = (
                  ["Median of defects", "= 0", "<span class=\"pending\">to follow</span>"],
                  ["Median of fruitiness", "> 0", "<span class=\"pending\">to follow</span>"],
                  ["Total polyphenols", "no legal limit", "<strong>378 mg/kg</strong>"]],
-                "Test report no. 2026-7563 of 23 October 2026, Enolab Service S.r.l., Capannoli (PI); sample from the harvest of 3 October 2026. Total polyphenols expressed as gallic acid. The missing values will follow with the next analyses."),
+                "Test report no. 2026-7563 of 23 October 2026, Enolab Service S.r.l., Capannoli (PI); sample from the harvest of 3 October 2026. Total polyphenols expressed as gallic acid. The missing values will follow with the next analyses.")
+        + cta_hint('We will gladly send you the full laboratory report.', 'Request the report →', 'olio', 'energia-labor'),
         "section--cream", label="parametri")
     + section(split(
         h2("Polyphenols: the strength of the oil", "polifenoli", "The heart of quality")
@@ -234,6 +238,7 @@ ENERGIA = (
           "<p><strong>In the kitchen:</strong> raw on toasted bread, pulses, vegetables and Tuscan soups – but also for "
           "cooking, as its antioxidants help extra virgin olive oil withstand heat well.</p>",
         "section--dark", label="assaggio")
+    + cta_band('Questions about our oil?', 'domande', 'About the harvest, varieties, tasting or lab values – we are happy to answer and tell you more about the oil of Belvedere.', cta('Ask a question', 'olio', 'energia-ende'))
 )
 
 OLIVICOLTORI = (
@@ -264,7 +269,8 @@ OLIVICOLTORI = (
             ("October – November", "Harvest and milling", "We pick as the olives turn colour and press them the same day in our own mill.", "raccolta-2026-pendio", "2026 harvest on the steep slope: a person with a harvesting rake on nets spread beneath the olive trees"),
             ("December", "Clearing and new oil", "We free overgrown terraces from shrubs and bushes and bring the lunette back into view. In the evenings we taste the new oil.", "dicembre-2026-pulizia", "December 2026: a person in a yellow beanie clearing scrub and shrubs in the olive grove"),
         ])
-        + gallery([('dicembre-2026-oliveto', 'Between two old olive trunks: further up the slope a person is clearing scrub', 'The overgrown slope'), ('dicembre-2026-sega', 'A person with a saw clearing branches and shrubs between the olive trees', 'Saw and patience'), ('dicembre-2026-macchia', 'A person in high-visibility clothing almost disappears into the dense scrub on the slope', 'Deep in the macchia'), ('dicembre-2026-motosega', 'A person in high-visibility clothing kneeling with a chainsaw in the undergrowth', 'With the chainsaw'), ('dicembre-2026-insieme', 'Two people pulling a bush out of the slope together beneath the olive trees', 'Working together'), ('dicembre-2026-ramaglie', 'A person in high-visibility clothing kneeling between young stems, gathering cut branches', 'Gathering the cuttings')], 'Open large image', 'Clearing the olive grove, December 2026'),
+        + gallery([('dicembre-2026-oliveto', 'Between two old olive trunks: further up the slope a person is clearing scrub', 'The overgrown slope'), ('dicembre-2026-sega', 'A person with a saw clearing branches and shrubs between the olive trees', 'Saw and patience'), ('dicembre-2026-macchia', 'A person in high-visibility clothing almost disappears into the dense scrub on the slope', 'Deep in the macchia'), ('dicembre-2026-motosega', 'A person in high-visibility clothing kneeling with a chainsaw in the undergrowth', 'With the chainsaw'), ('dicembre-2026-insieme', 'Two people pulling a bush out of the slope together beneath the olive trees', 'Working together'), ('dicembre-2026-ramaglie', 'A person in high-visibility clothing kneeling between young stems, gathering cut branches', 'Gathering the cuttings')], 'Open large image', 'Clearing the olive grove, December 2026')
+        + cta_hint('Experience the 2027 harvest with us – just let us know.', 'Join the harvest →', 'visita', 'olivicoltori-ernte'),
         "section--dark", label="anno")
     + section(split(
         h2("The olive trees of Belvedere", "olivi")
@@ -277,6 +283,7 @@ OLIVICOLTORI = (
           f"<p>{link('energia', 'Discover the qualities of our oil →')}</p>",
         photo("raccolta-2026-albero", "A person harvesting olives with a rake onto nets spread beneath an olive tree", "2026 harvest beneath an old olive tree"),
         rev=True), label="olivi")
+    + cta_band('Visit us in the olive grove', 'visita-oliveto', 'By appointment we will show you the lunette, the ancient trees and our olive mill.', cta('Arrange a visit', 'visita', 'olivicoltori-ende'))
 )
 
 FORM = {
@@ -347,7 +354,7 @@ PRIVACY_PAGE = section(
       "data in the USA; GitHub is certified under the EU-U.S. Data Privacy Framework (adequacy decision, Art. 45 "
       "GDPR). More information: "
       "<a href='https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement' rel='noopener'>GitHub privacy statement</a>.</p>"
-    + "<h2>4. Visitor statistics with GoatCounter</h2><p>To find out how many people visit our website and which pages are read, we use the web analytics service GoatCounter (operated by Martin Tournoij, Ireland; servers at Hetzner Online GmbH in Germany and Finland). When you open a page, your browser sends GoatCounter a request containing: the page visited, its title, the referrer URL (the page you came from), the screen width and the technical data every browser sends (IP address, browser identifier, language). GoatCounter only evaluates this data in aggregate form (e.g. browser, operating system, country, language) and stores neither IP addresses nor the full browser identifier nor a visitor ID. No cookies are set and no information is stored on your device; we cannot identify individual persons.</p><p>The legal basis is Art. 6(1)(f) GDPR (legitimate interest in an anonymous evaluation of the use of our website). The counting script is hosted on our own server; the data is processed exclusively in the EU. You can object to the counting by disabling JavaScript in your browser or using a content blocker. Further information: <a href='https://www.goatcounter.com/help/privacy' rel='noopener'>GoatCounter privacy policy</a>.</p>"
+    + "<h2>4. Visitor statistics with GoatCounter</h2><p>To find out how many people visit our website and which pages are read, we use the web analytics service GoatCounter (operated by Martin Tournoij, Ireland; servers at Hetzner Online GmbH in Germany and Finland). When you open a page, your browser sends GoatCounter a request containing: the page visited, its title, the referrer URL (the page you came from), the screen width and the technical data every browser sends (IP address, browser identifier, language). GoatCounter only evaluates this data in aggregate form (e.g. browser, operating system, country, language) and stores neither IP addresses nor the full browser identifier nor a visitor ID. GoatCounter also counts anonymously how often our contact buttons are clicked. No cookies are set and no information is stored on your device; we cannot identify individual persons.</p><p>The legal basis is Art. 6(1)(f) GDPR (legitimate interest in an anonymous evaluation of the use of our website). The counting script is hosted on our own server; the data is processed exclusively in the EU. You can object to the counting by disabling JavaScript in your browser or using a content blocker. Further information: <a href='https://www.goatcounter.com/help/privacy' rel='noopener'>GoatCounter privacy policy</a>.</p>"
     + "<h2>5. Contact form</h2>"
     + f"<p>If you write to us using the contact form, your details (name, email address, subject, message) are "
       f"forwarded to us by email via the service {FP['name']} (USA). The provider may process data in "
@@ -375,6 +382,7 @@ PRIVACY_PAGE = section(
 
 PAGES = {
     "home": {
+        "badge": 'Olio nuovo · 2026 harvest',
         "title": "Villa Belvedere – Organic Extra Virgin Olive Oil from Monte Pisano",
         "description": "Villa Belvedere: an old farmhouse on Monte Pisano since 1536. Organic extra virgin olive oil rich "
                        "in polyphenols – history, olive grove and olive growers.",
@@ -399,6 +407,7 @@ PAGES = {
         "body": CONTE,
     },
     "energia": {
+        "badge": 'Olio nuovo · 2026 harvest',
         "title": "Oil, Energy of Life – Organic Olive Oil and Polyphenols",
         "description": "What makes an organic extra virgin olive oil rich in polyphenols: legal parameters, oleocanthal, "
                        "hydroxytyrosol, early harvest, tasting and storage.",
