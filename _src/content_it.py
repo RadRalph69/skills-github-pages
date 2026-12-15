@@ -67,7 +67,7 @@ HOME = (
            "Da quassù si vede la pianura che un tempo era palude, la torre di Pisa e, la sera, il mare che diventa d’oro.",
            "Villa Belvedere, Monte Pisano")
     + section(
-        h2("Atmosfere di Belvedere – autunno 2026", "atmosfere", "Galleria")
+        h2("Atmosfere di Belvedere – Inverno toscano", "atmosfere", "Galleria")
         + '<p class="section-intro">Sere di raccolta, luci sulla pianura, olivi controluce: qualche istante dell’autunno sulla nostra collina.</p>'
         + gallery([('notte-pisa-oliveto', 'Di notte dall’oliveto di Belvedere: le luci della pianura di Pisa e gli olivi illuminati', 'Notte sulla pianura di Pisa'), ('crepuscolo-cipressi', 'Cipressi in controluce nel cielo del crepuscolo', 'Cipressi al crepuscolo'), ('lanterna-belvedere', 'Una lanterna accesa tra i cipressi nella sera blu di Belvedere', 'La lanterna della sera'), ('pisa-durante-raccolta', 'Vista dall’oliveto sulla pianura di Pisa durante la raccolta', 'La pianura durante la raccolta'), ('olive-controluce-sera', 'Rami di olivo con olive in controluce nel rosso della sera', 'Olive nella luce della sera'), ('olive-mature-rami', 'Olive mature e scure tra le foglie argentate', 'Olive mature')], "Apri l’immagine in grande", "Fotografie: © Gunnar Striewski"),
         "section--cream", label="atmosfere")

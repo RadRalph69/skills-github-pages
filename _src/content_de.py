@@ -66,7 +66,7 @@ HOME = (
            "Von hier oben sieht man die Ebene, die einst Sumpf war, den Turm von Pisa – und am Abend das Meer, das golden wird.",
            "Villa Belvedere, Monte Pisano")
     + section(
-        h2("Stimmungen aus Belvedere – Herbst 2026", "atmosfere", "Galerie")
+        h2("Stimmungen aus Belvedere – Toskanischer Winter", "atmosfere", "Galerie")
         + '<p class="section-intro">Abende der Ernte, Lichter über der Ebene, Olivenzweige im Gegenlicht: ein paar Augenblicke aus dem Herbst auf unserem Hügel.</p>'
         + gallery([('notte-pisa-oliveto', 'Nachts vom Olivenhain der Villa Belvedere: die Lichter der Ebene von Pisa und beleuchtete Olivenbäume', 'Nacht über der Ebene von Pisa'), ('crepuscolo-cipressi', 'Zypressen im Gegenlicht vor dem Dämmerungshimmel', 'Zypressen in der Dämmerung'), ('lanterna-belvedere', 'Eine brennende Laterne zwischen Zypressen am blauen Abend in Belvedere', 'Die Laterne am Abend'), ('pisa-durante-raccolta', 'Blick vom Olivenhain über die Ebene von Pisa während der Ernte', 'Die Ebene während der Ernte'), ('olive-controluce-sera', 'Olivenzweige mit Oliven im Gegenlicht vor dem roten Abendhimmel', 'Oliven im Abendlicht'), ('olive-mature-rami', 'Reife, dunkle Oliven zwischen silbrigen Blättern', 'Reife Oliven')], "Bild groß öffnen", "Fotos: © Gunnar Striewski"),
         "section--cream", label="atmosfere")
