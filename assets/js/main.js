@@ -42,6 +42,22 @@
     });
   }
 
+  // Kontaktformular: Thema aus dem Link vorwählen (?tema=olio|storia|visita|stampa|altro)
+  var topic = document.getElementById('f-topic');
+  if (topic && window.URLSearchParams) {
+    var t = new URLSearchParams(location.search).get('tema');
+    var opt = t && topic.querySelector('option[data-k="' + t.replace(/[^a-z]/g, '') + '"]');
+    if (opt) opt.selected = true;
+  }
+
+  // Schwebender Kontakt-Button (Handy): erst nach etwas Scrollen einblenden
+  var fl = document.querySelector('.float-cta');
+  if (fl) {
+    var onScroll = function () { fl.classList.toggle('is-visible', window.scrollY > 500); };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+  }
+
   // Bildvergrößerung (Lightbox) für Karten, Galerie und historische Bilder
   var LB_LABELS = {
     it: { close: 'Chiudi', prev: 'Immagine precedente', next: 'Immagine successiva', dialog: 'Immagine ingrandita' },
