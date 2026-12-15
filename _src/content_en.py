@@ -67,7 +67,7 @@ HOME = (
            "From up here you see the plain that was once marshland, the tower of Pisa – and, in the evening, the sea turning to gold.",
            "Villa Belvedere, Monte Pisano")
     + section(
-        h2("Moods of Belvedere – autumn 2026", "atmosfere", "Gallery")
+        h2("Moods of Belvedere – Tuscan winter", "atmosfere", "Gallery")
         + '<p class="section-intro">Harvest evenings, lights over the plain, olive branches against the light: a few moments of autumn on our hill.</p>'
         + gallery([('notte-pisa-oliveto', 'At night from the Villa Belvedere olive grove: the lights of the plain of Pisa and illuminated olive trees', 'Night over the plain of Pisa'), ('crepuscolo-cipressi', 'Cypresses silhouetted against the twilight sky', 'Cypresses at dusk'), ('lanterna-belvedere', 'A lit lantern among cypresses in the blue evening at Belvedere', 'The evening lantern'), ('pisa-durante-raccolta', 'View from the olive grove over the plain of Pisa during the harvest', 'The plain during the harvest'), ('olive-controluce-sera', 'Olive branches with olives against the red evening sky', 'Olives in the evening light'), ('olive-mature-rami', 'Ripe dark olives among silvery leaves', 'Ripe olives')], "Open the image in full size", "Photos: © Gunnar Striewski"),
         "section--cream", label="atmosfere")
