@@ -274,16 +274,17 @@ def gallery(items, open_label, credit_text, cls=""):
 def testimonials(items):
     """Bewertungen als Karten: farbiger Streifen oben, Zitat, darunter die Unterschrift
     „Name, Funktion“ (optional mit kleinem rundem Foto).
-    items: [(zitat_html, name, rolle_html, hinweis_oder_None, foto_oder_None)]"""
+    items: [(zitat_html, name, rolle_html, hinweis_oder_None, foto_oder_None[, foto_alt])]"""
     out = []
     for i, it in enumerate(items):
         quote, name, role, hint = it[:4]
         photo = it[4] if len(it) > 4 else None
+        alt = it[5] if len(it) > 5 else name
         av = ""
         if photo:
             w, h, f = variants(photo)[0]
             av = (f'<img class="t-avatar" src="{{{{BASE}}}}assets/img/{f}" width="{w}" height="{h}" '
-                  f'alt="{escape(name)}" loading="lazy" decoding="async">')
+                  f'alt="{escape(alt)}" loading="lazy" decoding="async">')
         note = f'<span class="t-note">{hint}</span>' if hint else ""
         out.append(f'<figure class="testimonial t-{i % 4}"><blockquote>{quote}</blockquote>'
                    f' <figcaption class="t-foot">{av}<span class="t-sign">— <strong>{name}</strong>, '
