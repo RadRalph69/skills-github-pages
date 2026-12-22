@@ -268,7 +268,8 @@ def gallery(items, open_label, credit_text, cls=""):
         out.append(f'<figure><a href="{{{{BASE}}}}assets/img/{big}" title="{open_label}">'
                    f'{img(name, alt, "(min-width: 960px) 33vw, 50vw")}</a><figcaption>{caption}</figcaption></figure>')
     c = f" {cls}" if cls else ""
-    return f'<div class="gallery{c}">{"".join(out)}</div><p class="fineprint">{credit_text}</p>'
+    fine = f'<p class="fineprint">{credit_text}</p>' if credit_text else ""
+    return f'<div class="gallery{c}">{"".join(out)}</div>{fine}'
 
 
 def testimonials(items):
