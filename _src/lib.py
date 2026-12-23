@@ -90,7 +90,7 @@ def cards(items, more):
         out.append(
             f'<article class="card"><div class="card-img">{img(im, alt, "(min-width: 960px) 33vw, 100vw")}{badge}</div>'
             f'<div class="card-body"><h3><a class="card-link" href="{{{{link:{key}}}}}">{title}</a></h3>'
-            f'<p>{text}</p><p class="more" aria-hidden="true">{more} →</p></div></article>')
+            f'<p>{text}</p><p class="more" aria-hidden="true">{more}</p></div></article>')
     return f'<div class="cards">{"".join(out)}</div>'
 
 

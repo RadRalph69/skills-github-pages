@@ -39,7 +39,7 @@ HOME = (
           "protected by a crescent-shaped stone wall, the “lunetta”. Some of those trees are now around 300 years old.</p>"
           "<p>Today we farm the grove organically and press our olives in our own mill: from harvest to bottle, everything "
           "happens here, with the same respect for the hill.</p>"
-          f"<p>{link('conte', 'Read the story of the Villa →')}</p>",
+          f"<p>{link('conte', 'Read the story of the Villa')}</p>",
         fig("tramonto-giardino-belvedere", "Sunset in the garden of Villa Belvedere: pines, cypresses, a hammock and the sun over the plain of Pisa and the sea",
             "Sunset in our garden, looking out over the plain of Pisa to the sea")),
         "section--cream", label="intro")
@@ -61,7 +61,7 @@ HOME = (
         h2("What people say about our oil", "voci", "Reviews")
         + '<p class="section-intro">What experts, friends and guests say about our oil.</p>'
         + testimonials([('<p>For me, the Belvedere olive oil from Ralph and Christina Striewski is a genuine surprise. Having seen how ambitiously they set to work, my expectations of their first harvest, in 2026, were already high. Yet they were exceeded.</p><p>Stylistically the oil is clearly fruit-forward, with typical aromatic notes reminiscent of citrus and freshly cut grass. On the palate it is remarkably dense, with a pleasant length and a delicate pungency on the finish. At the very first attempt, the two have produced a top-class olive oil. Compliments!</p>', 'Toni Wallner', 'Certified sommelier and wine merchant · <a href="https://falstaff-weinhandel.de/" rel="noopener">falstaff-weinhandel.de</a>', 'Translated from German', None), ('<p>I had the pleasure of tasting this extra virgin olive oil and found it truly excellent. It presents an intense, enveloping fruitiness, marked by pleasant notes of artichoke and accompanied by a medium-intensity pungency that is well balanced and harmonious.</p><p>On the palate it is smooth, round and balanced, with a pleasant persistence that brings out its organoleptic qualities. It is an oil that fully expresses the typicity and identity of the Tuscan territory, faithfully reflecting the distinctive traits of the oils of Monte Pisano.</p><p>A product of great quality, an authentic expression of its territory, which tells the story of the Tuscan olive-growing tradition through its aromas and flavours.</p>', 'Nico Baroni', 'Agronomist, technician and expert in virgin and extra virgin olive oils', 'Translated from Italian', None), ('<p>Belvedere has 2,000 years of Roman and Tuscan history. When we took over the estate from Count Agostini in 1986, it was a Sleeping Beauty’s castle, with 2,500 ancient olive trees hidden beneath bramble hedges ten metres high. After the olive grove was restored and registered as an organic farm, Belvedere became a natural paradise, with views of the sea and the islands of the Tuscan Archipelago.</p><p>Over the last 160 years, the wonderful olive oil of Belvedere has won many gold and silver medals, from Palermo and London to the 1867 World’s Fair in Paris. Our family and our many friends spent forty wonderful years here. We are happy to have found in Christina and Ralph Striewski the ideal successors to carry on this historic estate.</p>', 'Simone and Rolf Freitag', 'Former owners of Belvedere · December 2026', 'Translated from German', 'rolf-freitag', 'Rolf Freitag')])
-        + cta_hint('Would you like to get to know our oil?', 'Write to us →', 'olio', 'home-stimmen'),
+        + cta_hint('Would you like to get to know our oil?', 'Write to us', 'olio', 'home-stimmen'),
         "section--dark", label="voci")
     + band("oliveto-sera-pianura", "The Villa Belvedere olive grove in the evening light, looking out over the plain of Pisa to the sea",
            "From up here you see the plain that was once marshland, the tower of Pisa – and, in the evening, the sea turning to gold.",
@@ -125,7 +125,7 @@ CONTE = (
           "In 2024 we took over from him not only Villa Belvedere and its grove, but also the Azienda Agricola Villa Belvedere "
           "di Corliano, with its organic certification and <strong>its own olive mill</strong>.</p>"
           "<p>That is why today the whole process – from harvest to bottle – takes place right here on our estate.</p>"
-          f"<p>{link('olivicoltori', 'Who looks after the trees today →')}</p>",
+          f"<p>{link('olivicoltori', 'Who looks after the trees today')}</p>",
         photo("corliano-frantoio-1901", "Historic photograph of the Corliano olive mill in 1901", "The Corliano olive mill in 1901 – open to visitors today"),
         rev=True), label="frantoio")
     + section(
@@ -180,7 +180,7 @@ ENERGIA = (
                  ["Median of fruitiness", "> 0", "<span class=\"pending\">to follow</span>"],
                  ["Total polyphenols", "no legal limit", "<strong>378 mg/kg</strong>"]],
                 "Test report no. 2026-7563 of 23 October 2026, Enolab Service S.r.l., Capannoli (PI); sample from the harvest of 3 October 2026. Total polyphenols expressed as gallic acid. The missing values will follow with the next analyses.")
-        + cta_hint('We will gladly send you the full laboratory report.', 'Request the report →', 'olio', 'energia-labor'),
+        + cta_hint('We will gladly send you the full laboratory report.', 'Request the report', 'olio', 'energia-labor'),
         "section--cream", label="parametri")
     + section(split(
         h2("Polyphenols: the strength of the oil", "polifenoli", "The heart of quality")
@@ -270,7 +270,7 @@ OLIVICOLTORI = (
             ("December", "Clearing and new oil", "We free overgrown terraces from shrubs and bushes and bring the lunette back into view. In the evenings we taste the new oil.", "dicembre-2026-pulizia", "December 2026: a person in a yellow beanie clearing scrub and shrubs in the olive grove"),
         ])
         + gallery([('dicembre-2026-oliveto', 'Between two old olive trunks: further up the slope a person is clearing scrub', 'The overgrown slope'), ('dicembre-2026-sega', 'A person with a saw clearing branches and shrubs between the olive trees', 'Saw and patience'), ('dicembre-2026-macchia', 'A person in high-visibility clothing almost disappears into the dense scrub on the slope', 'Deep in the macchia'), ('dicembre-2026-motosega', 'A person in high-visibility clothing kneeling with a chainsaw in the undergrowth', 'With the chainsaw'), ('dicembre-2026-insieme', 'Two people pulling a bush out of the slope together beneath the olive trees', 'Working together'), ('dicembre-2026-ramaglie', 'A person in high-visibility clothing kneeling between young stems, gathering cut branches', 'Gathering the cuttings')], 'Open large image', 'Clearing the olive grove, December 2026')
-        + cta_hint('Experience the 2027 harvest with us – just let us know.', 'Join the harvest →', 'visita', 'olivicoltori-ernte'),
+        + cta_hint('Experience the 2027 harvest with us – just let us know.', 'Join the harvest', 'visita', 'olivicoltori-ernte'),
         "section--dark", label="anno")
     + section(split(
         h2("The olive trees of Belvedere", "olivi")
@@ -280,7 +280,7 @@ OLIVICOLTORI = (
           "<p>When we bought Villa Belvedere and its grove in 2024, there was – and still is – a good deal of work to do before "
           "every tree can be harvested again. With the Azienda Agricola Villa Belvedere di Corliano we also took over the organic certification and the estate’s own olive mill, so the whole process, from harvest to bottle, "
           "takes place here on our land.</p>"
-          f"<p>{link('energia', 'Discover the qualities of our oil →')}</p>",
+          f"<p>{link('energia', 'Discover the qualities of our oil')}</p>",
         photo("raccolta-2026-albero", "A person harvesting olives with a rake onto nets spread beneath an olive tree", "2026 harvest beneath an old olive tree"),
         rev=True), label="olivi")
     + cta_band('Visit us in the olive grove', 'visita-oliveto', 'By appointment we will show you the lunette, the ancient trees and our olive mill.', cta('Arrange a visit', 'visita', 'olivicoltori-ende'))

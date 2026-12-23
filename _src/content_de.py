@@ -38,7 +38,7 @@ HOME = (
           "300 Jahre alt.</p>"
           "<p>Heute pflegen wir den Olivenhain biologisch und pressen die Oliven in unserer eigenen Ölmühle: Von der Ernte bis in "
           "die Flasche geschieht alles hier – mit demselben Respekt vor dem Hügel.</p>"
-          f"<p>{link('conte', 'Die Geschichte der Villa lesen →')}</p>",
+          f"<p>{link('conte', 'Die Geschichte der Villa lesen')}</p>",
         fig("tramonto-giardino-belvedere", "Sonnenuntergang im Garten der Villa Belvedere: Pinien, Zypressen, eine Hängematte und die Sonne über der Ebene von Pisa und dem Meer",
             "Sonnenuntergang in unserem Garten, mit Blick über die Ebene von Pisa bis zum Meer")),
         "section--cream", label="intro")
@@ -60,7 +60,7 @@ HOME = (
         h2("Stimmen zu unserem Öl", "voci", "Bewertungen")
         + '<p class="section-intro">Was Kenner, Freunde und Gäste über unser Öl sagen.</p>'
         + testimonials([('<p>Eine echte Überraschung ist für mich das Belvedere-Olivenöl von Ralph und Christina Striewski. Da ich mitbekommen habe, mit wieviel Ehrgeiz man hier zur Tat geschritten ist, war meine Erwartung auch an die erste 2026er Ernte schon hoch. Doch sie wurde übertroffen.</p><p>Das Öl ist in Bezug zur Stilistik grundsätzlich fruchtbetont und weist typische Aromanoten auf, die an Zitrus und frisch geschnittenes Gras erinnern. Im Geschmack ist es erstaunlich dicht, mit angenehmer Länge und einer delikaten Schärfe im Nachhall. Auf Anhieb ist den beiden hier ein Top-Olivenöl gelungen. Kompliment!</p>', 'Toni Wallner', 'Dipl.-Sommelier und Weinhändler · <a href="https://falstaff-weinhandel.de/" rel="noopener">falstaff-weinhandel.de</a>', None, None), ('<p>Ich hatte das Vergnügen, dieses native Olivenöl extra zu verkosten, und fand es wirklich ausgezeichnet. Es zeigt eine intensive, umhüllende Fruchtigkeit, geprägt von angenehmen Noten von Artischocke, begleitet von einer mittelstarken Schärfe, gut ausgewogen und harmonisch.</p><p>Am Gaumen ist es weich, rund und ausgewogen, mit einer angenehmen Länge, die seine sensorischen Eigenschaften unterstreicht. Es ist ein Öl, das die Typizität und Identität der toskanischen Landschaft voll zum Ausdruck bringt und die charakteristischen Merkmale der Öle vom Monte Pisano getreu widerspiegelt.</p><p>Ein Erzeugnis von großer Qualität, authentischer Ausdruck seiner Herkunft, das mit seinen Düften und Aromen von der toskanischen Tradition des Olivenanbaus erzählt.</p>', 'Nico Baroni', 'Agronom, Techniker und Experte für native und native extra Olivenöle', 'Aus dem Italienischen übersetzt', None), ('<p>Belvedere hat 2000 Jahre römisch-toskanische Geschichte. Als wir das Anwesen 1986 vom Grafen Agostini übernommen haben, war es ein Dornröschenschloss mit 2500 uralten Olivenbäumen, versteckt unter 10 Meter hohen Brombeerhecken. Nach Wiederherstellung des Olivenhains und Registrierung als Biobetrieb hat sich Belvedere zum Naturparadies entwickelt, mit Blick aufs Meer und auf die Inseln im toskanischen Archipel.</p><p>Das wunderbare Olivenöl von Belvedere hat in den letzten 160 Jahren von Palermo und London bis zur Weltausstellung in Paris 1867 viele Gold- und Silbermedaillen gewonnen. Unsere Familie und die vielen Freunde haben hier vierzig wunderschöne Jahre verbracht. Wir sind glücklich, mit Christina und Ralph Striewski die idealen Nachfolger zur Weiterführung der historischen Azienda gefunden zu haben.</p>', 'Simone und Rolf Freitag', 'Vorbesitzer von Belvedere · Dezember 2026', None, 'rolf-freitag', 'Rolf Freitag')])
-        + cta_hint('Möchten Sie unser Öl kennenlernen?', 'Schreiben Sie uns →', 'olio', 'home-stimmen'),
+        + cta_hint('Möchten Sie unser Öl kennenlernen?', 'Schreiben Sie uns', 'olio', 'home-stimmen'),
         "section--dark", label="voci")
     + band("oliveto-sera-pianura", "Der Olivenhain der Villa Belvedere im Abendlicht, mit Blick über die Ebene von Pisa bis zum Meer",
            "Von hier oben sieht man die Ebene, die einst Sumpf war, den Turm von Pisa – und am Abend das Meer, das golden wird.",
@@ -125,7 +125,7 @@ CONTE = (
           "Olivenhain wieder produktiv. Von ihm haben wir 2024 nicht nur die Villa Belvedere und den Olivenhain übernommen, sondern auch "
           "die Azienda Agricola Villa Belvedere di Corliano mit Bio-Zertifizierung und <strong>eigener Ölmühle</strong>.</p>"
           "<p>Deshalb findet heute der gesamte Weg – von der Ernte bis in die Flasche – bei uns auf dem Grundstück statt.</p>"
-          f"<p>{link('olivicoltori', 'Wer sich heute um die Bäume kümmert →')}</p>",
+          f"<p>{link('olivicoltori', 'Wer sich heute um die Bäume kümmert')}</p>",
         photo("corliano-frantoio-1901", "Historisches Foto der Ölmühle von Corliano aus dem Jahr 1901", "Die Ölmühle von Corliano im Jahr 1901 – heute zu besichtigen"),
         rev=True), label="frantoio")
     + section(
@@ -181,7 +181,7 @@ ENERGIA = (
                  ["Median der Fruchtigkeit", "> 0", "<span class=\"pending\">folgt</span>"],
                  ["Polyphenole gesamt", "kein gesetzlicher Grenzwert", "<strong>378 mg/kg</strong>"]],
                 "Prüfbericht Nr. 2026-7563 vom 23.10.2026, Enolab Service S.r.l., Capannoli (PI); Probe aus der Ernte vom 3. Oktober 2026. Gesamtpolyphenole berechnet als Gallussäure. Die fehlenden Werte folgen mit den nächsten Analysen.")
-        + cta_hint('Den vollständigen Laborbericht senden wir Ihnen gern zu.', 'Laborbericht anfragen →', 'olio', 'energia-labor'),
+        + cta_hint('Den vollständigen Laborbericht senden wir Ihnen gern zu.', 'Laborbericht anfragen', 'olio', 'energia-labor'),
         "section--cream", label="parametri")
     + section(split(
         h2("Polyphenole: die Kraft des Öls", "polifenoli", "Das Herz der Qualität")
@@ -276,7 +276,7 @@ OLIVICOLTORI = (
             ("Dezember", "Freischneiden und neues Öl", "Wir befreien verwilderte Terrassen von Sträuchern und Büschen und machen die Lunette wieder sichtbar. Abends probieren wir das neue Öl.", "dicembre-2026-pulizia", "Dezember 2026: Ein Mensch mit gelber Mütze schneidet im Olivenhain Gestrüpp und Sträucher frei"),
         ])
         + gallery([('dicembre-2026-oliveto', 'Zwischen zwei alten Olivenstämmen hindurch: ein Mensch schneidet weiter oben am Hang Gestrüpp frei', 'Der verwilderte Hang'), ('dicembre-2026-sega', 'Ein Mensch mit Säge räumt Äste und Sträucher zwischen den Olivenbäumen', 'Säge und Geduld'), ('dicembre-2026-macchia', 'Ein Mensch in Warnkleidung verschwindet fast im dichten Buschwerk am Hang', 'Mitten in der Macchia'), ('dicembre-2026-motosega', 'Ein Mensch in Warnkleidung kniet mit der Motorsäge im Unterholz', 'Mit der Motorsäge'), ('dicembre-2026-insieme', 'Zwei Menschen ziehen gemeinsam einen Busch aus dem Hang unter den Olivenbäumen', 'Gemeinsam anpacken'), ('dicembre-2026-ramaglie', 'Ein Mensch in Warnkleidung kniet zwischen jungen Stämmen und räumt abgeschnittene Äste zusammen', 'Äste aufräumen')], 'Bild groß öffnen', 'Freischneiden im Olivenhain, Dezember 2026')
-        + cta_hint('Erleben Sie die Ernte 2027 mit – sprechen Sie uns an.', 'Ernte miterleben →', 'visita', 'olivicoltori-ernte'),
+        + cta_hint('Erleben Sie die Ernte 2027 mit – sprechen Sie uns an.', 'Ernte miterleben', 'visita', 'olivicoltori-ernte'),
         "section--dark", label="anno")
     + section(split(
         h2("Die Olivenbäume von Belvedere", "olivi")
@@ -287,7 +287,7 @@ OLIVICOLTORI = (
           "wieder abernten können. Mit der Azienda Agricola Villa Belvedere di Corliano haben wir auch die "
           "Bio-Zertifizierung und die eigene Ölmühle übernommen. Deshalb findet der gesamte Prozess – vom Ernten bis in "
           "die Flasche – bei uns auf dem Grundstück statt.</p>"
-          f"<p>{link('energia', 'Die Eigenschaften unseres Öls entdecken →')}</p>",
+          f"<p>{link('energia', 'Die Eigenschaften unseres Öls entdecken')}</p>",
         photo("raccolta-2026-albero", "Ein Mensch erntet mit einem Erntekamm Oliven auf ausgelegte Netze unter einem Olivenbaum", "Ernte 2026 unter einem alten Olivenbaum"),
         rev=True), label="olivi")
     + cta_band('Besuchen Sie uns im Olivenhain', 'visita-oliveto', 'Nach Absprache zeigen wir Ihnen die Lunette, die alten Bäume und unsere Ölmühle.', cta('Besuch vereinbaren', 'visita', 'olivicoltori-ende'))

@@ -387,3 +387,30 @@ figcaption{font-family:var(--serif);font-style:italic;font-size:1.1rem;color:var
 /* Fußzeile: Abstand vor Zwischenüberschriften */
 .footer-grid .footer-h{margin-top:1.8rem}
 .footer-grid>div>.footer-h:first-child{margin-top:0}
+
+/* ===== Typografie (Feinschliff) =====
+   Klare Skala (Verhältnis ~1,25), Zeilen unter 75 Zeichen, keine Großbuchstaben-Etiketten,
+   Überschriften ausgewogen umbrochen, Fließtext mit Silbentrennung. */
+body{font-size:1.0625rem;line-height:1.68;font-kerning:normal}
+h1,h2,h3{line-height:1.08;letter-spacing:-.01em;text-wrap:balance}
+h1{font-size:clamp(2.7rem,5.6vw,4.6rem);font-weight:500;letter-spacing:-.015em}
+h2{font-size:clamp(2.05rem,3.4vw,2.85rem);font-weight:500}
+h3{font-size:clamp(1.45rem,2vw,1.66rem);line-height:1.15}
+p,li,dd{text-wrap:pretty}
+.prose p,.prose li,.section-intro,.note,.cta-box p,.card p,.timeline p{hyphens:auto;-webkit-hyphens:auto;hyphenate-limit-chars:10 4 4}
+.prose{max-width:37rem}
+.section-intro{max-width:36rem;font-size:1.15rem;line-height:1.6;color:inherit}
+/* Etiketten über Überschriften: kursive Antiqua statt gesperrter Versalien */
+.kicker{font-family:var(--serif);font-style:italic;font-weight:500;text-transform:none;letter-spacing:0;font-size:1.2rem;line-height:1.3;margin-bottom:.35rem}
+.hero .kicker{font-size:clamp(1.15rem,1.8vw,1.35rem)}
+.hero-badge{text-transform:none;letter-spacing:.02em;font-size:.88rem;font-weight:500}
+.footer-h{text-transform:none;letter-spacing:0;font-family:var(--serif);font-style:italic;font-weight:500;font-size:1.15rem}
+/* Bildunterschriften und Kleingedrucktes */
+figcaption{font-size:1.05rem;line-height:1.4}
+.fineprint,.credit{line-height:1.45}
+/* Textlinks: ruhige Unterstreichung, beim Zeigen kräftiger */
+.prose a,.cta-link,.section-intro a,.note a{text-decoration-thickness:1px;text-underline-offset:.22em;transition:text-decoration-thickness .15s}
+.prose a:hover,.cta-link:hover,.section-intro a:hover,.note a:hover{text-decoration-thickness:2px}
+.card .more{font-weight:600;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.22em}
+/* Knöpfe: etwas ruhiger gesetzt */
+.btn{letter-spacing:.01em}
