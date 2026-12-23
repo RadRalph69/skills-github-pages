@@ -44,7 +44,7 @@ HOME = (
             "Sunset in our garden, looking out over the plain of Pisa to the sea")),
         "section--cream", label="intro")
     + '<section class="facts-band" aria-label="Villa Belvedere in numbers"><div class="wrap">'
-    + facts([("1536", "year the farm was founded"), ("2,320 olive trees", "on dry-stone terraces"),
+    + facts([("1536", "year the farm was founded"), ("2,320", "olive trees on dry-stone terraces"),
              ("135 m", "above sea level on Monte Pisano"), ("Organic", "certified organic farming")])
     + "</div></section>"
     + section(

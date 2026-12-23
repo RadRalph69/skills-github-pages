@@ -331,3 +331,57 @@ figcaption{font-family:var(--serif);font-style:italic;font-size:1.1rem;color:var
   .float-cta{display:inline-flex;position:fixed;right:1rem;bottom:calc(1rem + env(safe-area-inset-bottom));z-index:40;padding:.75rem 1.2rem;border-radius:999px;background:var(--gold);color:var(--night);font-weight:600;text-decoration:none;box-shadow:0 8px 24px rgba(0,0,0,.35);opacity:0;transform:translateY(12px);pointer-events:none;transition:opacity .3s,transform .3s}
   .float-cta.is-visible{opacity:1;transform:none;pointer-events:auto}
 }
+
+/* ===== Feinschliff Dezember 2026 ===== */
+/* Titelbild: Text liegt auf einem ruhigen, dunklen Verlauf */
+.hero-shade{background:
+  linear-gradient(180deg,rgba(43,31,46,.28) 0%,rgba(43,31,46,.08) 28%,rgba(36,25,40,.5) 58%,rgba(30,20,34,.9) 100%),
+  linear-gradient(90deg,rgba(30,20,34,.6) 0%,rgba(30,20,34,.25) 42%,rgba(30,20,34,0) 68%)}
+.hero .kicker,.hero .lead,.hero-badge{text-shadow:0 1px 3px rgba(20,12,24,.7),0 0 18px rgba(20,12,24,.55)}
+.hero-badge{background:rgba(20,12,24,.55);backdrop-filter:blur(4px)}
+@media (max-width:700px){
+  .hero-shade{background:linear-gradient(180deg,rgba(43,31,46,.35) 0%,rgba(30,20,34,.5) 30%,rgba(30,20,34,.82) 62%,rgba(30,20,34,.94) 100%)}
+}
+
+/* Zahlenleiste: Zahl groß, Beschriftung klein, kein Umbruch */
+.facts{grid-template-columns:repeat(2,minmax(0,1fr));gap:1.6rem 1.2rem}
+@media (min-width:760px){.facts{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.facts dt{white-space:nowrap;font-size:clamp(2.2rem,4.6vw,3.1rem);line-height:1}
+.facts dd{font-size:.84rem;line-height:1.4;margin-top:.45rem;opacity:.92;max-width:16rem}
+
+/* Text und Bild: oben und unten bündig */
+.prose>:first-child{margin-top:0}
+.prose>:last-child{margin-bottom:0}
+@media (min-width:900px){
+  .split{align-items:stretch}
+  .split>figure{display:flex;flex-direction:column}
+  .split>figure>img{flex:1 1 0;min-height:20rem;width:100%;height:auto;object-fit:cover}
+  .split>figure figcaption{flex:none}
+  .split--whole{align-items:start}
+  .split--whole>figure>img{flex:none;min-height:0;object-fit:contain}
+}
+
+/* Rezensionen: Auszug mit „Weiterlesen“ */
+.testimonial blockquote.t-clamped{flex:none;max-height:15.5rem;overflow:hidden;
+  -webkit-mask-image:linear-gradient(180deg,#000 62%,transparent);mask-image:linear-gradient(180deg,#000 62%,transparent)}
+.t-more{align-self:flex-start;margin:.2rem 1.8rem 1.3rem;margin-bottom:auto;padding:.2rem 0;background:none;border:0;
+  font:inherit;font-size:.92rem;font-weight:600;color:var(--wine);text-decoration:underline;text-underline-offset:.22em;cursor:pointer}
+.t-more:hover{color:var(--terracotta)}
+.testimonial .t-foot{margin-top:auto}
+
+/* Kontakt in der Kopfzeile (Handy/Tablet) statt schwebendem Knopf */
+.header-cta{display:none}
+@media (max-width:1060px){
+  .header-cta{display:inline-flex;align-items:center;min-height:2.5rem;padding:0 .95rem;margin-right:.6rem;border-radius:999px;
+    background:var(--gold);color:var(--night);font-weight:600;font-size:.9rem;text-decoration:none;white-space:nowrap}
+  .header-cta:hover{background:var(--honey)}
+}
+@media (max-width:400px){
+  .brand{font-size:1.3rem;gap:.45rem}
+  .logo{width:1.8rem;height:1.8rem}
+  .header-cta{padding:0 .75rem;font-size:.85rem;margin-right:.45rem}
+}
+
+/* Fußzeile: Abstand vor Zwischenüberschriften */
+.footer-grid .footer-h{margin-top:1.8rem}
+.footer-grid>div>.footer-h:first-child{margin-top:0}

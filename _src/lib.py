@@ -66,8 +66,13 @@ def section(inner, cls="", sid=None, label=None):
     return f'<section class="section {cls}"{i}{a}><div class="wrap">{inner}</div></section>'
 
 
+# Bilder, die neben Text nie beschnitten werden dürfen (historische Fotos, Gemälde)
+NOCROP = ("corliano-frantoio-1901", "venilia-corliano", "venilia-nettuno")
+
+
 def split(text, figure, rev=False):
-    return f'<div class="split{" split--rev" if rev else ""}"><div class="prose">{text}</div>{figure}</div>'
+    cls = "split" + (" split--rev" if rev else "") + (" split--whole" if any(n + "-" in figure for n in NOCROP) else "")
+    return f'<div class="{cls}"><div class="prose">{text}</div>{figure}</div>'
 
 
 def h2(text, hid=None, kicker=None):

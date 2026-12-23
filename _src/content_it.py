@@ -44,7 +44,7 @@ HOME = (
             "Il tramonto dal nostro giardino, sulla pianura di Pisa fino al mare")),
         "section--cream", label="intro")
     + '<section class="facts-band" aria-label="Villa Belvedere in cifre"><div class="wrap">'
-    + facts([("1536", "anno di fondazione del podere"), ("2.320 olivi", "su terrazze in pietra a secco"),
+    + facts([("1536", "anno di fondazione del podere"), ("2.320", "olivi su terrazze in pietra a secco"),
              ("135 m", "di altitudine sul Monte Pisano"), ("Bio", "agricoltura biologica certificata")])
     + "</div></section>"
     + section(

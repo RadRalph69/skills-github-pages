@@ -162,11 +162,14 @@ def header(lang, key):
         langs.append(
             f'<li><a href="{url(key, l)}" hreflang="{l}" lang="{l}" title="{LANG_NAME[l]}"{cur}>'
             f'<span aria-hidden="true">{l.upper()}</span><span class="sr-only">{LANG_NAME[l]}</span></a></li>')
+    header_cta = ("" if key == "contatti" else
+                  f'<a class="header-cta" href="{url("contatti", lang)}?tema=olio#scrivici" '
+                  f'data-goatcounter-click="cta-kopfzeile">{ui["nav"]["contatti"]}</a>\n    ')
     return f"""<a class="skip" href="#main">{ui['skip']}</a>
 <header class="site-header">
   <div class="wrap header-inner">
     <a class="brand" href="{url('home', lang)}" aria-label="{BRAND} – {ui['nav']['home']}">{LOGO}<span>{BRAND}</span></a>
-    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+    {header_cta}<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
       <span class="nav-toggle-bar" aria-hidden="true"></span><span class="sr-only">{ui['menu']}</span>
     </button>
     <nav id="site-nav" class="site-nav" aria-label="{ui['nav_label']}">
@@ -287,7 +290,7 @@ def render(lang, key):
 {breadcrumb(lang, key, page)}
 {main}
 </main>
-{footer(lang)}{float_cta(lang, key)}
+{footer(lang)}
 </body>
 </html>
 """

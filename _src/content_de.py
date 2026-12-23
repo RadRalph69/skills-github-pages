@@ -43,7 +43,7 @@ HOME = (
             "Sonnenuntergang in unserem Garten, mit Blick über die Ebene von Pisa bis zum Meer")),
         "section--cream", label="intro")
     + '<section class="facts-band" aria-label="Villa Belvedere in Zahlen"><div class="wrap">'
-    + facts([("1536", "Gründungsjahr des Hofes"), ("2.320 Olivenbäume", "auf Trockenmauer-Terrassen"),
+    + facts([("1536", "Gründungsjahr des Hofes"), ("2.320", "Olivenbäume auf Trockenmauer-Terrassen"),
              ("135 m", "Höhe am Monte Pisano"), ("Bio", "zertifizierter ökologischer Anbau")])
     + "</div></section>"
     + section(

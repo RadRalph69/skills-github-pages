@@ -50,13 +50,26 @@
     if (opt) opt.selected = true;
   }
 
-  // Schwebender Kontakt-Button (Handy): erst nach etwas Scrollen einblenden
-  var fl = document.querySelector('.float-cta');
-  if (fl) {
-    var onScroll = function () { fl.classList.toggle('is-visible', window.scrollY > 500); };
-    window.addEventListener('scroll', onScroll, { passive: true });
-    onScroll();
-  }
+  // Rezensionen: lange Texte als Auszug mit „Weiterlesen“
+  var MORE = { it: ['Continua a leggere', 'Mostra meno'], de: ['Weiterlesen', 'Weniger anzeigen'], en: ['Read more', 'Show less'] };
+  var ml = MORE[(document.documentElement.lang || 'it').slice(0, 2)] || MORE.it;
+  Array.prototype.forEach.call(document.querySelectorAll('.testimonial blockquote'), function (q, i) {
+    q.classList.add('t-clamped');
+    if (q.scrollHeight <= q.clientHeight + 8) { q.classList.remove('t-clamped'); return; }
+    q.id = q.id || 'voce-' + (i + 1);
+    var btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 't-more';
+    btn.setAttribute('aria-expanded', 'false');
+    btn.setAttribute('aria-controls', q.id);
+    btn.textContent = ml[0];
+    btn.addEventListener('click', function () {
+      var open = q.classList.toggle('t-clamped') === false;
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.textContent = open ? ml[1] : ml[0];
+    });
+    q.parentNode.insertBefore(btn, q.nextSibling);
+  });
 
   // Bildvergrößerung (Lightbox) für Karten, Galerie und historische Bilder
   var LB_LABELS = {
