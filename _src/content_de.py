@@ -4,7 +4,7 @@ from lib import (cta, cta_hint, cta_band, ki_row, testimonials, gallery, maps, p
                  table, note, calendar, btn, contact_form)
 
 UI = {
-    "float_cta": 'Schreiben Sie uns',
+    "float_cta": 'Schreib uns',
     "skip": "Zum Inhalt springen",
     "menu": "Menü",
     "nav_label": "Hauptnavigation",
@@ -19,7 +19,6 @@ UI = {
     "footer_legal": "Rechtliches",
     "info_only": "Diese Website dient ausschließlich der Information. Über diese Website werden keine Waren "
                  "verkauft und keine Verträge geschlossen.",
-    "images_note": "Illustrationen: digital erstellte Platzhalterbilder",
     "og_alt": "Olivenhain der Villa Belvedere am Monte Pisano bei Sonnenuntergang",
     "nf_title": "Seite nicht gefunden",
     "nf_text": "Die gesuchte Seite existiert nicht oder wurde verschoben.",
@@ -30,6 +29,14 @@ MORE = "Weiterlesen"
 
 HOME = (
     section(split(
+        h2("Warum so wenig?", "perche", "Die Rettung der alten Bäume")
+        + "<p>Zwischen den alten Stämmen wächst Gestrüpp. Wir schneiden die verwilderten Terrassen frei, Baum für Baum.</p>"
+          "<p>2026 konnten wir erst rund 450 von 2.320 Bäumen ernten: 380 Liter, ungefähr eine Flasche pro Baum. "
+          "Die übrigen folgen nach und nach.</p>"
+          f"<p>{link('olivicoltori', 'Wer die Bäume zurückholt')}</p>",
+        fig("dicembre-2026-pulizia", "Ein Mensch mit gelber Mütze schneidet im Olivenhain Gestrüpp und Sträucher frei", "Freischneiden im Olivenhain, Dezember 2026")),
+        label="perche")
+    + section(split(
         h2("Ein Hof, fünf Jahrhunderte, ein Öl", "intro", "Willkommen in der Villa Belvedere")
         + "<p>An den Hängen des Monte Pisano, zwischen Pisa und Lucca, liegt die Villa Belvedere di Corliano: ein altes toskanisches Bauernhaus aus Stein, umgeben von Oliventerrassen, die auf die Ebene und an klaren "
           "Tagen bis zum Meer blicken.</p>"
@@ -49,8 +56,8 @@ HOME = (
     + section(
         h2("Drei Geschichten, ein Öl", "storie")
         + cards([
-            ("conte", "ki-mezzadri-frantoio", "Nachempfundene Darstellung im Stil einer alten Sepia-Fotografie: Mezzadri arbeiten in der alten Ölmühle der Villa di Corliano, Mühlsteine und Presse", "Öl des Grafen",
-             "Fast 500 Jahre Geschichte: die Grafen della Seta, die Mezzadri, die Lunette und die Wiedergeburt der Villa.", "KI-generierte Darstellung"),
+            ("conte", "corliano-frantoio-1901", "Historisches Foto der Ölmühle von Corliano aus dem Jahr 1901", "Öl des Grafen",
+             "Fast 500 Jahre Geschichte: die Grafen della Seta, die Mezzadri, die Lunette und die Wiedergeburt der Villa."),
             ("energia", "olio-versato-2026", "Grüngoldenes Olivenöl fließt aus einer Flasche der Villa Belvedere auf einen weißen Teller", "Öl, Energie des Lebens",
              "Was ein biologisches Olivenöl extra vergine mit vielen Polyphenolen besonders macht – einfach erklärt."),
             ("olivicoltori", "ralph-christina-collina", "Ralph und Christina Striewski auf einer Steinmauer, im Hintergrund der Hügel mit den Olivenbäumen", "Die Ölbauern",
@@ -60,7 +67,7 @@ HOME = (
         h2("Stimmen zu unserem Öl", "voci", "Bewertungen")
         + '<p class="section-intro">Was Kenner, Freunde und Gäste über unser Öl sagen.</p>'
         + testimonials([('<p>Eine echte Überraschung ist für mich das Belvedere-Olivenöl von Ralph und Christina Striewski. Da ich mitbekommen habe, mit wieviel Ehrgeiz man hier zur Tat geschritten ist, war meine Erwartung auch an die erste 2026er Ernte schon hoch. Doch sie wurde übertroffen.</p><p>Das Öl ist in Bezug zur Stilistik grundsätzlich fruchtbetont und weist typische Aromanoten auf, die an Zitrus und frisch geschnittenes Gras erinnern. Im Geschmack ist es erstaunlich dicht, mit angenehmer Länge und einer delikaten Schärfe im Nachhall. Auf Anhieb ist den beiden hier ein Top-Olivenöl gelungen. Kompliment!</p>', 'Toni Wallner', 'Dipl.-Sommelier und Weinhändler · <a href="https://falstaff-weinhandel.de/" rel="noopener">falstaff-weinhandel.de</a>', None, None), ('<p>Ich hatte das Vergnügen, dieses native Olivenöl extra zu verkosten, und fand es wirklich ausgezeichnet. Es zeigt eine intensive, umhüllende Fruchtigkeit, geprägt von angenehmen Noten von Artischocke, begleitet von einer mittelstarken Schärfe, gut ausgewogen und harmonisch.</p><p>Am Gaumen ist es weich, rund und ausgewogen, mit einer angenehmen Länge, die seine sensorischen Eigenschaften unterstreicht. Es ist ein Öl, das die Typizität und Identität der toskanischen Landschaft voll zum Ausdruck bringt und die charakteristischen Merkmale der Öle vom Monte Pisano getreu widerspiegelt.</p><p>Ein Erzeugnis von großer Qualität, authentischer Ausdruck seiner Herkunft, das mit seinen Düften und Aromen von der toskanischen Tradition des Olivenanbaus erzählt.</p>', 'Nico Baroni', 'Agronom, Techniker und Experte für native und native extra Olivenöle', 'Aus dem Italienischen übersetzt', None), ('<p>Belvedere hat 2000 Jahre römisch-toskanische Geschichte. Als wir das Anwesen 1986 vom Grafen Agostini übernommen haben, war es ein Dornröschenschloss mit 2500 uralten Olivenbäumen, versteckt unter 10 Meter hohen Brombeerhecken. Nach Wiederherstellung des Olivenhains und Registrierung als Biobetrieb hat sich Belvedere zum Naturparadies entwickelt, mit Blick aufs Meer und auf die Inseln im toskanischen Archipel.</p><p>Das wunderbare Olivenöl von Belvedere hat in den letzten 160 Jahren von Palermo und London bis zur Weltausstellung in Paris 1867 viele Gold- und Silbermedaillen gewonnen. Unsere Familie und die vielen Freunde haben hier vierzig wunderschöne Jahre verbracht. Wir sind glücklich, mit Christina und Ralph Striewski die idealen Nachfolger zur Weiterführung der historischen Azienda gefunden zu haben.</p>', 'Simone und Rolf Freitag', 'Vorbesitzer von Belvedere · Dezember 2026', None, 'rolf-freitag', 'Rolf Freitag')])
-        + cta_hint('Möchten Sie unser Öl kennenlernen?', 'Schreiben Sie uns', 'olio', 'home-stimmen'),
+        + cta_hint('Möchtest du unser Öl kennenlernen?', 'Schreib uns', 'olio', 'home-stimmen'),
         "section--dark", label="voci")
     + band("oliveto-sera-pianura", "Der Olivenhain der Villa Belvedere im Abendlicht, mit Blick über die Ebene von Pisa bis zum Meer",
            "Von hier oben sieht man die Ebene, die einst Sumpf war, den Turm von Pisa – und am Abend das Meer, das golden wird.",
@@ -68,12 +75,12 @@ HOME = (
     + section(
         h2("Stimmungen aus Belvedere – Toskanischer Winter", "atmosfere", "Galerie")
         + '<p class="section-intro">Wintersonne über dem Hang, sattes Gras zwischen den Steinen, Kaktusfeigen zwischen den Olivenbäumen: ein paar Augenblicke aus dem Winter auf unserem Hügel.</p>'
-        + gallery([('inverno-olivo-secolare', 'Ein alter Olivenbaum mit knorrigem Stamm am Hang, dahinter die Hügel des Monte Pisano', 'Alter Olivenbaum am Hang'), ('inverno-sole-oliveto', 'Die Wintersonne als Stern über dem Olivenhain, im Hintergrund die Ebene', 'Wintersonne über dem Hain'), ('fico-india-1', 'Rote Früchte des Feigenkaktus an einem Kaktusblatt, im Hintergrund unscharf der Olivenhain', 'Fico d’India im Winter'), ('inverno-roccia-muschio', 'Ein moosbewachsener Fels im grünen Gras zwischen alten Olivenbäumen', 'Moos und Fels zwischen den Bäumen'), ('inverno-sole-colline', 'Tiefe Wintersonne im Gegenlicht über den Olivenbäumen und den Hügeln', 'Tiefe Sonne über den Hügeln'), ('inverno-olivo-pietre', 'Ein Olivenbaum über Steinen und Gräsern vor tiefblauem Himmel', 'Olivenbaum vor blauem Himmel'), ('inverno-controluce-olivi', 'Gegenlicht am späten Nachmittag zwischen den Olivenbäumen, Blick in die Ebene', 'Nachmittag im Gegenlicht'), ('fico-india-3', 'Rote Kaktusfeigen auf den Blättern eines Feigenkaktus zwischen Olivenbäumen', 'Kaktusfeigen zwischen den Oliven'), ('inverno-cartello-caccia', 'Ein altes Schild „Divieto di caccia“ an einem Olivenstamm im Licht', 'Altes Jagdverbotsschild am Stamm'), ('inverno-olivo-roccia', 'Ein Olivenbaum hinter einem flachen Felsen im leuchtend grünen Wintergras', 'Grünes Wintergras'), ('inverno-olivo-pendio', 'Ein Olivenbaum über einem Felsen am Hang unter blauem Himmel', 'Olivenbaum über dem Felsen'), ('fico-india-4', 'Nahaufnahme reifer roter Kaktusfeigen in der Sonne', 'Kaktusfeigen in der Wintersonne')], 'Bild groß öffnen', ""),
+        + gallery([('inverno-olivo-secolare', 'Ein alter Olivenbaum mit knorrigem Stamm am Hang, dahinter die Hügel des Monte Pisano', 'Alter Olivenbaum am Hang'), ('inverno-sole-oliveto', 'Die Wintersonne als Stern über dem Olivenhain, im Hintergrund die Ebene', 'Wintersonne über dem Hain'), ('fico-india-1', 'Rote Früchte des Feigenkaktus an einem Kaktusblatt, im Hintergrund unscharf der Olivenhain', 'Fico d’India im Winter'), ('inverno-roccia-muschio', 'Ein moosbewachsener Fels im grünen Gras zwischen alten Olivenbäumen', 'Moos und Fels zwischen den Bäumen'), ('inverno-sole-colline', 'Tiefe Wintersonne im Gegenlicht über den Olivenbäumen und den Hügeln', 'Tiefe Sonne über den Hügeln'), ('inverno-olivo-pietre', 'Ein Olivenbaum über Steinen und Gräsern vor tiefblauem Himmel', 'Olivenbaum vor blauem Himmel'), ('inverno-controluce-olivi', 'Gegenlicht am späten Nachmittag zwischen den Olivenbäumen, Blick in die Ebene', 'Nachmittag im Gegenlicht'), ('fico-india-3', 'Rote Kaktusfeigen auf den Blättern eines Feigenkaktus zwischen Olivenbäumen', 'Kaktusfeigen zwischen den Oliven'), ('inverno-cartello-caccia', 'Ein altes Schild „Divieto di caccia“ an einem Olivenstamm im Licht', 'Altes Jagdverbotsschild am Stamm'), ('inverno-olivo-roccia', 'Ein Olivenbaum hinter einem flachen Felsen im leuchtend grünen Wintergras', 'Grünes Wintergras'), ('inverno-olivo-pendio', 'Ein Olivenbaum über einem Felsen am Hang unter blauem Himmel', 'Olivenbaum über dem Felsen'), ('fico-india-4', 'Nahaufnahme reifer roter Kaktusfeigen in der Sonne', 'Kaktusfeigen in der Wintersonne')], 'Bild groß öffnen', "", more="Mehr Bilder ansehen"),
         "section--cream", label="atmosfere")
     + section(
-        '<div class="cta-box">' + h2("Lernen Sie uns kennen", "visita")
-        + "<p>Sie haben Fragen zu unserem Öl, zur Geschichte der Villa oder zur Arbeit im Olivenhain? Schreiben Sie "
-          "uns – wir antworten gern.</p>" + cta("Schreiben Sie uns", "olio", "home-ende") + "</div>",
+        '<div class="cta-box">' + h2("Lern uns kennen", "visita")
+        + "<p>Du hast Fragen zu unserem Öl, zur Geschichte der Villa oder zur Arbeit im Olivenhain? Schreib "
+          "uns – wir antworten gern.</p>" + cta("Schreib uns", "olio", "home-ende") + "</div>",
         "section--cream", label="visita")
 )
 
@@ -155,7 +162,7 @@ CONTE = (
         "section--dark", label="venilia")
     + band("oliveto-sera-cielo", "Olivenbäume von Belvedere unter einem wolkigen Abendhimmel, im Hintergrund das Tal Richtung Pisa",
            "Ein Olivenbaum gehört nicht dem, der ihn pflanzt, sondern denen, die nach ihm kommen.", "Toskanisches Bauernsprichwort")
-    + cta_band('Neugierig auf mehr?', 'contatto-storia', 'Fünf Jahrhunderte Geschichte in einem Öl: Möchten Sie mehr über Belvedere, Corliano und unser Öl erfahren? Wir erzählen gern.', cta('Kontakt aufnehmen', 'storia', 'conte-ende'))
+    + cta_band('Neugierig auf mehr?', 'contatto-storia', 'Fünf Jahrhunderte Geschichte in einem Öl: Möchtest du mehr über Belvedere, Corliano und unser Öl erfahren? Wir erzählen gern.', cta('Kontakt aufnehmen', 'storia', 'conte-ende'))
 )
 
 ENERGIA = (
@@ -181,7 +188,7 @@ ENERGIA = (
                  ["Median der Fruchtigkeit", "> 0", "<span class=\"pending\">folgt</span>"],
                  ["Polyphenole gesamt", "kein gesetzlicher Grenzwert", "<strong>378 mg/kg</strong>"]],
                 "Prüfbericht Nr. 2026-7563 vom 23.10.2026, Enolab Service S.r.l., Capannoli (PI); Probe aus der Ernte vom 3. Oktober 2026. Gesamtpolyphenole berechnet als Gallussäure. Die fehlenden Werte folgen mit den nächsten Analysen.")
-        + cta_hint('Den vollständigen Laborbericht senden wir Ihnen gern zu.', 'Laborbericht anfragen', 'olio', 'energia-labor'),
+        + cta_hint('Den vollständigen Laborbericht senden wir dir gern zu.', 'Laborbericht anfragen', 'olio', 'energia-labor'),
         "section--cream", label="parametri")
     + section(split(
         h2("Polyphenole: die Kraft des Öls", "polifenoli", "Das Herz der Qualität")
@@ -242,7 +249,7 @@ ENERGIA = (
           "<p><strong>In der Küche:</strong> roh auf geröstetem Brot, Hülsenfrüchten, Gemüse und toskanischen Suppen – "
           "aber auch zum Kochen, denn dank seiner Antioxidantien verträgt Olivenöl extra vergine Hitze gut.</p>",
         "section--dark", label="assaggio")
-    + cta_band('Fragen zu unserem Öl?', 'domande', 'Zu Ernte, Sorten, Verkostung oder Laborwerten – wir antworten gern und erzählen Ihnen mehr über das Öl von Belvedere.', cta('Frage stellen', 'olio', 'energia-ende'))
+    + cta_band('Fragen zu unserem Öl?', 'domande', 'Zu Ernte, Sorten, Verkostung oder Laborwerten – wir antworten gern und erzählen dir mehr über das Öl von Belvedere.', cta('Frage stellen', 'olio', 'energia-ende'))
 )
 
 OLIVICOLTORI = (
@@ -276,11 +283,11 @@ OLIVICOLTORI = (
             ("Dezember", "Freischneiden und neues Öl", "Wir befreien verwilderte Terrassen von Sträuchern und Büschen und machen die Lunette wieder sichtbar. Abends probieren wir das neue Öl.", "dicembre-2026-pulizia", "Dezember 2026: Ein Mensch mit gelber Mütze schneidet im Olivenhain Gestrüpp und Sträucher frei"),
         ])
         + gallery([('dicembre-2026-oliveto', 'Zwischen zwei alten Olivenstämmen hindurch: ein Mensch schneidet weiter oben am Hang Gestrüpp frei', 'Der verwilderte Hang'), ('dicembre-2026-sega', 'Ein Mensch mit Säge räumt Äste und Sträucher zwischen den Olivenbäumen', 'Säge und Geduld'), ('dicembre-2026-macchia', 'Ein Mensch in Warnkleidung verschwindet fast im dichten Buschwerk am Hang', 'Mitten in der Macchia'), ('dicembre-2026-motosega', 'Ein Mensch in Warnkleidung kniet mit der Motorsäge im Unterholz', 'Mit der Motorsäge'), ('dicembre-2026-insieme', 'Zwei Menschen ziehen gemeinsam einen Busch aus dem Hang unter den Olivenbäumen', 'Gemeinsam anpacken'), ('dicembre-2026-ramaglie', 'Ein Mensch in Warnkleidung kniet zwischen jungen Stämmen und räumt abgeschnittene Äste zusammen', 'Äste aufräumen')], 'Bild groß öffnen', 'Freischneiden im Olivenhain, Dezember 2026')
-        + cta_hint('Erleben Sie die Ernte 2027 mit – sprechen Sie uns an.', 'Ernte miterleben', 'visita', 'olivicoltori-ernte'),
+        + cta_hint('Erlebe die Ernte 2027 mit – sprich uns an.', 'Ernte miterleben', 'visita', 'olivicoltori-ernte'),
         "section--dark", label="anno")
     + section(split(
         h2("Die Olivenbäume von Belvedere", "olivi")
-        + f"<p>Unser Olivenhain umfasst rund 2.300 Bäume auf ca. 7,5 Hektar Terrassen, zwischen 100 und "
+        + f"<p>Unser Olivenhain umfasst 2.320 Bäume auf ca. 7,5 Hektar Terrassen, zwischen 100 und "
           f"160 Metern Höhe. Manche Bäume sind ca. 300 Jahre alt: Die Mezzadri haben sie in "
           "ihre Lunette gepflanzt, und sie werden noch Früchte tragen, wenn wir längst nicht mehr hier sind.</p>"
           "<p>Als wir 2024 die Villa Belvedere und ihren Olivenhain kauften, war – und ist immer noch – einiges zu tun, damit wir alle Bäume "
@@ -290,30 +297,32 @@ OLIVICOLTORI = (
           f"<p>{link('energia', 'Die Eigenschaften unseres Öls entdecken')}</p>",
         photo("raccolta-2026-albero", "Ein Mensch erntet mit einem Erntekamm Oliven auf ausgelegte Netze unter einem Olivenbaum", "Ernte 2026 unter einem alten Olivenbaum"),
         rev=True), label="olivi")
-    + cta_band('Besuchen Sie uns im Olivenhain', 'visita-oliveto', 'Nach Absprache zeigen wir Ihnen die Lunette, die alten Bäume und unsere Ölmühle.', cta('Besuch vereinbaren', 'visita', 'olivicoltori-ende'))
+    + cta_band('Besuch uns im Olivenhain', 'visita-oliveto', 'Nach Absprache zeigen wir dir die Lunette, die alten Bäume und unsere Ölmühle.', cta('Besuch vereinbaren', 'visita', 'olivicoltori-ende'))
 )
 
 FORM = {
     "name": "Vor- und Nachname", "email": "E-Mail", "topic": "Thema",
-    "topics": ["Informationen zum Öl", "Geschichte der Villa", "Besuch im Olivenhain", "Presse und Medien", "Sonstiges"],
-    "message": "Nachricht", "privacy": "Ich habe die {link} zur Kenntnis genommen.",
+    "topics": ["Informationen zum Öl", "Vom neuen Öl erfahren", "Geschichte der Villa", "Besuch im Olivenhain", "Presse und Medien", "Sonstiges"],
+    "message": "Nachricht",
+    "news": "Ja, schreibt mir eine E-Mail, wenn es Neuigkeiten zum neuen Öl gibt. Meine Einwilligung kann ich jederzeit widerrufen.",
+    "privacy": "Ich habe die {link} zur Kenntnis genommen.",
     "privacy_link": "Datenschutzerklärung", "send": "Nachricht senden", "required": "Pflichtfelder",
-    "ok": "Vielen Dank! Ihre Nachricht wurde gesendet. Wir melden uns so bald wie möglich.",
-    "err": "Leider ist ein Fehler aufgetreten. Bitte versuchen Sie es erneut oder schreiben Sie uns direkt per E-Mail.",
+    "ok": "Vielen Dank! Deine Nachricht wurde gesendet. Wir melden uns so bald wie möglich.",
+    "err": "Leider ist ein Fehler aufgetreten. Bitte versuch es erneut oder schreib uns direkt per E-Mail.",
     "sending": "Wird gesendet …", "hp": "Dieses Feld bitte leer lassen",
 }
 
 CONTATTI = section(
     '<div class="contact-grid"><div class="prose">'
-    + h2("Schreiben Sie uns", "scrivici")
-    + "<p>Sie haben Fragen zu unserem Öl, zur Geschichte der Villa Belvedere oder zur Arbeit im Olivenhain? Sie "
-      "möchten uns persönlich kennenlernen? Nutzen Sie das Formular oder schreiben Sie uns eine E-Mail.</p>"
+    + h2("Schreib uns", "scrivici")
+    + "<p>Du hast Fragen zu unserem Öl, zur Geschichte der Villa Belvedere oder zur Arbeit im Olivenhain? Du "
+      "möchtest uns persönlich kennenlernen? Nutze das Formular oder schreib uns eine E-Mail.</p>"
     + note("Das Formular ist ausschließlich für Fragen und Informationen gedacht. Über diese Website werden keine "
            "Bestellungen angenommen und keine Verträge geschlossen.")
     + f"<h3>Direkter Kontakt</h3><address>{L['company']}<br>{L['street']}<br>{L['zip_city']}<br>Italien<br>"
       f"Tel.: {L['phone']}<br>E-Mail: {L['email']}</address>"
     + "<h3>Anfahrt</h3><p>Die Villa Belvedere liegt an den Hängen des Monte Pisano bei San Giuliano Terme, "
-      "unweit von Pisa. Eine Wegbeschreibung schicken wir Ihnen gern auf Anfrage. Bitte melden Sie sich vor einem "
+      "unweit von Pisa. Eine Wegbeschreibung schicken wir dir gern auf Anfrage. Bitte melde dich vor einem "
       "Besuch bei uns: Der Olivenhain ist ein Arbeitsort.</p>"
     + "</div>"
     + contact_form(FORM, "de")
@@ -359,7 +368,7 @@ PRIVACY_PAGE = section(
     + "<h2>2. Auf einen Blick</h2><p>Diese Website verwendet keine Cookies, keine Tracking-Werkzeuge, "
       "keine Werbung, keine Social-Media-Plugins, keine Karten und keine Schriftarten von Drittanbietern. Die "
       "Schriften werden von unserem eigenen Server geladen. Personenbezogene Daten verarbeiten wir nur, soweit "
-      "dies für die Bereitstellung der Website technisch nötig ist oder wenn Sie uns kontaktieren. Für eine anonyme Besucherstatistik nutzen wir GoatCounter, ohne Cookies und ohne Speicherung von IP-Adressen (siehe Punkt 4).</p>"
+      "dies für die Bereitstellung der Website technisch nötig ist oder wenn du uns kontaktierst. Für eine anonyme Besucherstatistik nutzen wir GoatCounter, ohne Cookies und ohne Speicherung von IP-Adressen (siehe Punkt 4).</p>"
     + "<h2>3. Hosting und Server-Logfiles</h2><p>Diese Website wird bei GitHub Pages gehostet, einem Dienst der "
       "GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Beim Aufruf der Website "
       "werden automatisch technische Daten erfasst (IP-Adresse, Datum und Uhrzeit, aufgerufene Seite, Browser, "
@@ -368,30 +377,36 @@ PRIVACY_PAGE = section(
       "effizienten Bereitstellung). GitHub kann Daten in den USA verarbeiten; GitHub ist nach dem EU-U.S. Data "
       "Privacy Framework zertifiziert (Angemessenheitsbeschluss, Art. 45 DSGVO). Weitere Informationen: "
       "<a href='https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement' rel='noopener'>Datenschutzerklärung von GitHub</a>.</p>"
-    + "<h2>4. Reichweitenmessung mit GoatCounter</h2><p>Um zu erfahren, wie viele Menschen unsere Website besuchen und welche Seiten gelesen werden, nutzen wir den Webanalyse-Dienst GoatCounter (betrieben von Martin Tournoij, Irland; Server bei der Hetzner Online GmbH in Deutschland und Finnland). Beim Aufruf einer Seite sendet Ihr Browser eine Anfrage an GoatCounter mit: aufgerufener Seite, Seitentitel, Referrer-URL (von welcher Seite Sie kommen), Bildschirmbreite sowie den technischen Angaben, die jeder Browser mitsendet (IP-Adresse, Browser-Kennung, Sprache). GoatCounter wertet diese Angaben nur zusammengefasst aus (z. B. Browser, Betriebssystem, Land, Sprache) und speichert weder IP-Adressen noch die vollständige Browser-Kennung oder eine Besucher-ID. Außerdem zählt GoatCounter anonym, wie oft unsere Kontakt-Schaltflächen angeklickt werden. Es werden keine Cookies gesetzt und keine Informationen auf Ihrem Endgerät gespeichert; ein Rückschluss auf einzelne Personen ist uns nicht möglich.</p><p>Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einer anonymen Auswertung der Nutzung unserer Website). Das Zählskript liegt auf unserem eigenen Server; die Daten werden ausschließlich in der EU verarbeitet. Sie können der Zählung widersprechen, indem Sie in Ihrem Browser JavaScript deaktivieren oder einen Inhaltsblocker verwenden. Weitere Informationen: <a href='https://www.goatcounter.com/help/privacy' rel='noopener'>Datenschutzhinweise von GoatCounter</a>.</p>"
+    + "<h2>4. Reichweitenmessung mit GoatCounter</h2><p>Um zu erfahren, wie viele Menschen unsere Website besuchen und welche Seiten gelesen werden, nutzen wir den Webanalyse-Dienst GoatCounter (betrieben von Martin Tournoij, Irland; Server bei der Hetzner Online GmbH in Deutschland und Finnland). Beim Aufruf einer Seite sendet dein Browser eine Anfrage an GoatCounter mit: aufgerufener Seite, Seitentitel, Referrer-URL (von welcher Seite du kommst), Bildschirmbreite sowie den technischen Angaben, die jeder Browser mitsendet (IP-Adresse, Browser-Kennung, Sprache). GoatCounter wertet diese Angaben nur zusammengefasst aus (z. B. Browser, Betriebssystem, Land, Sprache) und speichert weder IP-Adressen noch die vollständige Browser-Kennung oder eine Besucher-ID. Außerdem zählt GoatCounter anonym, wie oft unsere Kontakt-Schaltflächen angeklickt werden. Es werden keine Cookies gesetzt und keine Informationen auf deinem Endgerät gespeichert; ein Rückschluss auf einzelne Personen ist uns nicht möglich.</p><p>Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einer anonymen Auswertung der Nutzung unserer Website). Das Zählskript liegt auf unserem eigenen Server; die Daten werden ausschließlich in der EU verarbeitet. Du kannst der Zählung widersprechen, indem du in deinem Browser JavaScript deaktivierst oder einen Inhaltsblocker verwendest. Weitere Informationen: <a href='https://www.goatcounter.com/help/privacy' rel='noopener'>Datenschutzhinweise von GoatCounter</a>.</p>"
     + "<h2>5. Kontaktformular</h2>"
-    + f"<p>Wenn Sie uns über das Kontaktformular schreiben, werden Ihre Angaben (Name, E-Mail-Adresse, Thema, "
+    + f"<p>Wenn du uns über das Kontaktformular schreibst, werden deine Angaben (Name, E-Mail-Adresse, Thema, "
       f"Nachricht) über den Dienst {FP['name']} (USA) an uns per E-Mail weitergeleitet. Der Anbieter "
       f"kann Daten in den {FP['country']} verarbeiten; die Übermittlung erfolgt auf Grundlage des EU-U.S. Data "
       f"Privacy Framework bzw. von EU-Standardvertragsklauseln (Art. 46 DSGVO). Datenschutzhinweise des Anbieters: "
       f"<a href='{FP['privacy_url']}' rel='noopener'>{FP['privacy_url']}</a>.</p>"
-      "<p>Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an der Beantwortung von Anfragen); soweit Ihre Anfrage auf den Abschluss eines Vertrags gerichtet ist, zusätzlich Art. 6 Abs. 1 lit. b DSGVO. Die Daten werden gelöscht, sobald "
-      "Ihre Anfrage erledigt ist, sofern keine gesetzlichen Aufbewahrungspflichten bestehen.</p>"
-    + "<h2>6. Kontakt per E-Mail oder Telefon</h2><p>Wenn Sie uns per E-Mail oder Telefon kontaktieren, verarbeiten "
-      "wir Ihre Angaben nur zur Bearbeitung Ihrer Anfrage (Art. 6 Abs. 1 lit. b und f DSGVO) und löschen sie, "
+      "<p>Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an der Beantwortung von Anfragen); soweit deine Anfrage auf den Abschluss eines Vertrags gerichtet ist, zusätzlich Art. 6 Abs. 1 lit. b DSGVO. Die Daten werden gelöscht, sobald "
+      "deine Anfrage erledigt ist, sofern keine gesetzlichen Aufbewahrungspflichten bestehen.</p>"
+      "<p><strong>Nachricht zum neuen Öl:</strong> Wenn du im Formular das Thema „Vom neuen Öl erfahren“ wählst und das "
+      "Kästchen dafür ankreuzt, speichern wir deinen Namen, deine E-Mail-Adresse und den Zeitpunkt deiner Einwilligung, um dich per E-Mail "
+      "über das neue Öl von Belvedere zu informieren. Rechtsgrundlage ist deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO). "
+      "Sie ist freiwillig, und du kannst sie jederzeit widerrufen: Eine kurze E-Mail an "
+      f"{L['email']} genügt. Die Rechtmäßigkeit der Verarbeitung bis zum Widerruf bleibt davon unberührt. Wir speichern "
+      "diese Angaben bis zu deinem Widerruf und geben sie nicht zu Werbezwecken weiter.</p>"
+    + "<h2>6. Kontakt per E-Mail oder Telefon</h2><p>Wenn du uns per E-Mail oder Telefon kontaktierst, verarbeiten "
+      "wir deine Angaben nur zur Bearbeitung deiner Anfrage (Art. 6 Abs. 1 lit. b und f DSGVO) und löschen sie, "
       "sobald sie nicht mehr erforderlich sind.</p>"
     + "<h2>7. Cookies und lokale Speicherung</h2><p>Diese Website setzt keine Cookies und speichert keine "
-      "Informationen auf Ihrem Endgerät (§ 25 TDDDG) – auch die Reichweitenmessung mit GoatCounter kommt ohne aus. Ein Cookie-Banner ist daher nicht erforderlich.</p>"
-    + "<h2>8. Ihre Rechte</h2><p>Sie haben das Recht auf Auskunft (Art. 15), Berichtigung (Art. 16), Löschung "
+      "Informationen auf deinem Endgerät (§ 25 TDDDG) – auch die Reichweitenmessung mit GoatCounter kommt ohne aus. Ein Cookie-Banner ist daher nicht erforderlich.</p>"
+    + "<h2>8. Deine Rechte</h2><p>Du hast das Recht auf Auskunft (Art. 15), Berichtigung (Art. 16), Löschung "
       "(Art. 17), Einschränkung der Verarbeitung (Art. 18), Datenübertragbarkeit (Art. 20) und Widerspruch "
-      "(Art. 21 DSGVO). Eine erteilte Einwilligung können Sie jederzeit mit Wirkung für die Zukunft widerrufen.</p>"
-      "<p><strong>Widerspruchsrecht:</strong> Sie können der Verarbeitung Ihrer Daten, die auf Art. 6 Abs. 1 lit. f "
-      "DSGVO beruht, aus Gründen, die sich aus Ihrer besonderen Situation ergeben, jederzeit widersprechen.</p>"
-    + f"<h2>9. Beschwerderecht</h2><p>Sie haben das Recht, sich bei einer Datenschutz-Aufsichtsbehörde zu beschweren, "
-      f"insbesondere in dem Mitgliedstaat Ihres Aufenthaltsorts. Für uns zuständig ist: {L['authority_privacy']}.</p>"
+      "(Art. 21 DSGVO). Eine erteilte Einwilligung kannst du jederzeit mit Wirkung für die Zukunft widerrufen.</p>"
+      "<p><strong>Widerspruchsrecht:</strong> Du kannst der Verarbeitung deiner Daten, die auf Art. 6 Abs. 1 lit. f "
+      "DSGVO beruht, aus Gründen, die sich aus deiner besonderen Situation ergeben, jederzeit widersprechen.</p>"
+    + f"<h2>9. Beschwerderecht</h2><p>Du hast das Recht, sich bei einer Datenschutz-Aufsichtsbehörde zu beschweren, "
+      f"insbesondere in dem Mitgliedstaat deines Aufenthaltsorts. Für uns zuständig ist: {L['authority_privacy']}.</p>"
     + "<h2>10. Sicherheit</h2><p>Diese Website nutzt aus Sicherheitsgründen eine SSL-/TLS-Verschlüsselung (HTTPS).</p>"
-    + "<h2>11. Pflicht zur Bereitstellung</h2><p>Sie sind nicht verpflichtet, uns personenbezogene Daten zu "
-      "überlassen. Ohne E-Mail-Adresse können wir Ihre Anfrage jedoch nicht beantworten.</p>"
+    + "<h2>11. Pflicht zur Bereitstellung</h2><p>Du bist nicht verpflichtet, uns personenbezogene Daten zu "
+      "überlassen. Ohne E-Mail-Adresse können wir deine Anfrage jedoch nicht beantworten.</p>"
     + f"<p class='fineprint'>Stand: {LEGAL_DATE['de']}</p>"
     + "</div>")
 
@@ -401,11 +416,12 @@ PAGES = {
         "title": "Villa Belvedere – Bio-Olivenöl extra vergine vom Monte Pisano",
         "description": "Villa Belvedere: altes Bauernhaus am Monte Pisano seit 1536. Biologisches Olivenöl extra "
                        "vergine mit vielen Polyphenolen – Geschichte, Olivenhain und Ölbauern.",
-        "h1": "Villa Belvedere", "kicker": "Monte Pisano · seit 1536",
-        "lead": "Biologisches Olivenöl extra vergine von den Terrassen eines Bauernhauses, das in den Sonnenuntergang blickt.",
+        "h1": "2.320 Olivenbäume. Rund 450 sind wieder wach.",
+        "lead": "Ein Hof von 1536 am Monte Pisano und sein natives Olivenöl extra.",
+        "text": "Baum für Baum holen wir den alten Hain zurück. 2026 gab er 380 Liter: fruchtig, mit Zitrus, frischem Gras und Artischocke.",
         "hero": "villa-belvedere-crepuscolo-2026",
         "hero_alt": "Die Villa Belvedere in der blauen Stunde: Zypressen und Olivenbäume als Silhouetten vor dem Abendhimmel, Laternen im Garten und der Pergola, am Horizont die Ebene von Pisa",
-        "hero_cta": '<p class="hero-cta">' + btn("conte", "Die Geschichte der Villa") + btn("energia", "Unser Öl", "btn btn--ghost") + "</p>",
+        "hero_cta": '<p class="hero-cta">' + btn("conte", "Die Geschichte entdecken") + cta("Als Erster vom neuen Öl erfahren", "nuovo", "home-hero", "btn btn--ghost") + "</p>",
         "images": ["villa-belvedere-crepuscolo-2026", "vista-belvedere-sera", "tramonto-giardino-belvedere", "oliveto-sera-pianura",
                    "notte-pisa-oliveto", "crepuscolo-cipressi", "lanterna-belvedere", "pisa-durante-raccolta", "olive-controluce-sera", "olive-mature-rami"],
         "body": HOME,
@@ -448,8 +464,8 @@ PAGES = {
         "title": "Kontakt – Villa Belvedere",
         "description": "Kontakt zur Villa Belvedere am Monte Pisano: Fragen zum biologischen Olivenöl extra vergine, "
                        "zur Geschichte der Villa oder zum Olivenhain.",
-        "h1": "Kontakt", "nav": "Kontakt", "kicker": "Schreiben Sie uns",
-        "lead": "Wir freuen uns auf Ihre Fragen.",
+        "h1": "Kontakt", "nav": "Kontakt", "kicker": "Schreib uns",
+        "lead": "Wir freuen uns auf deine Fragen.",
         "hero": "tramonto-giardino-belvedere", "hero_alt": "Sonnenuntergang im Garten der Villa Belvedere über der Ebene von Pisa",
         "schema": "ContactPage",
         "body": CONTATTI,

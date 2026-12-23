@@ -4,7 +4,7 @@ from lib import (cta, cta_hint, cta_band, ki_row, testimonials, gallery, maps, p
                  table, note, calendar, btn, contact_form)
 
 UI = {
-    "float_cta": 'Scriveteci',
+    "float_cta": 'Scrivici',
     "skip": "Vai al contenuto",
     "menu": "Menu",
     "nav_label": "Navigazione principale",
@@ -19,7 +19,6 @@ UI = {
     "footer_legal": "Informazioni legali",
     "info_only": "Questo sito ha esclusivamente scopo informativo. Tramite questo sito non si vendono prodotti "
                  "e non si concludono contratti.",
-    "images_note": "Illustrazioni: immagini segnaposto create digitalmente",
     "og_alt": "Oliveto di Villa Belvedere sul Monte Pisano al tramonto",
     "nf_title": "Pagina non trovata",
     "nf_text": "La pagina che cerchi non esiste o è stata spostata.",
@@ -31,6 +30,14 @@ MORE = "Scopri di più"
 # --------------------------------------------------------------------------- #
 HOME = (
     section(split(
+        h2("Perché così poco?", "perche", "Il recupero dei vecchi olivi")
+        + "<p>Tra i vecchi tronchi crescono le sterpaglie. Liberiamo le terrazze inselvatichite, albero dopo albero.</p>"
+          "<p>Nel 2026 abbiamo potuto raccogliere solo da circa 450 dei 2.320 olivi: 380 litri, più o meno una bottiglia per albero. "
+          "Gli altri seguiranno, poco a poco.</p>"
+          f"<p>{link('olivicoltori', 'Chi riporta in vita gli alberi')}</p>",
+        fig("dicembre-2026-pulizia", "Una persona con berretto giallo libera l’oliveto da sterpaglie e arbusti", "Pulizia dell’oliveto, dicembre 2026")),
+        label="perche")
+    + section(split(
         h2("Un podere, cinque secoli, un olio", "intro", "Benvenuti a Villa Belvedere")
         + "<p>Sulle pendici del Monte Pisano, tra Pisa e Lucca, sorge Villa Belvedere di Corliano: un’antica casa colonica "
           "in pietra, circondata da terrazze di olivi che guardano verso la pianura e, nelle giornate "
@@ -50,8 +57,8 @@ HOME = (
     + section(
         h2("Tre storie, un solo olio", "storie")
         + cards([
-            ("conte", "ki-mezzadri-frantoio", "Ricostruzione in stile fotografia d’epoca seppiata: mezzadri al lavoro nell’antico frantoio della Villa di Corliano, macine in pietra e torchio", "L’Olio del Conte",
-             "Quasi cinquecento anni di storia: i conti della Seta, i mezzadri, le lunette e la rinascita della Villa.", "Immagine generata con IA"),
+            ("conte", "corliano-frantoio-1901", "Fotografia storica del frantoio di Corliano, 1901", "L’Olio del Conte",
+             "Quasi cinquecento anni di storia: i conti della Seta, i mezzadri, le lunette e la rinascita della Villa."),
             ("energia", "olio-versato-2026", "Olio extravergine verde-oro versato da una bottiglia di Villa Belvedere su un piatto bianco", "Olio, Energia della Vita",
              "Che cosa rende speciale un extravergine biologico ricco di polifenoli – spiegato con semplicità."),
             ("olivicoltori", "ralph-christina-collina", "Ralph e Christina Striewski seduti su un muretto, sullo sfondo la collina con gli olivi", "Gli Olivicoltori",
@@ -61,7 +68,7 @@ HOME = (
         h2("Voci sul nostro olio", "voci", "Recensioni")
         + '<p class="section-intro">Cosa dicono del nostro olio chi lo ha assaggiato: esperti, amici e ospiti.</p>'
         + testimonials([('<p>Per me l’olio Belvedere di Ralph e Christina Striewski è una vera sorpresa. Sapendo con quanta ambizione si sono messi all’opera, le mie aspettative anche per il primo raccolto, quello del 2026, erano già alte. Eppure sono state superate.</p><p>Dal punto di vista stilistico l’olio è decisamente fruttato, con note aromatiche tipiche che ricordano gli agrumi e l’erba appena tagliata. In bocca è sorprendentemente denso, con una piacevole persistenza e una delicata piccantezza nel finale. Al primo colpo i due hanno realizzato un olio d’oliva di altissimo livello. Complimenti!</p>', 'Toni Wallner', 'Sommelier diplomato e commerciante di vini · <a href="https://falstaff-weinhandel.de/" rel="noopener">falstaff-weinhandel.de</a>', 'Tradotto dal tedesco', None), ('<p>Ho avuto il piacere di degustare questo olio extravergine di oliva e l’ho trovato davvero eccellente. Si presenta con un fruttato intenso e avvolgente, caratterizzato da piacevoli note di carciofo, accompagnate da una piccantezza di media intensità, ben equilibrata e armoniosa.</p><p>Al palato risulta morbido, rotondo ed equilibrato, con una piacevole persistenza che ne esalta le caratteristiche organolettiche. È un olio che esprime pienamente la tipicità e l’identità del territorio toscano, rispecchiando fedelmente i tratti distintivi degli oli del Monte Pisano.</p><p>Un prodotto di grande qualità, autentica espressione del suo territorio, che racconta attraverso i suoi profumi e sapori la tradizione olivicola toscana.</p>', 'Nico Baroni', 'Agronomo, Tecnico ed Esperto degli oli di oliva vergini ed extravergini', None, None), ('<p>Belvedere ha duemila anni di storia romana e toscana. Quando nel 1986 abbiamo rilevato la proprietà dal conte Agostini, era un castello della Bella Addormentata, con 2500 olivi secolari nascosti sotto siepi di rovi alte dieci metri. Dopo il recupero dell’oliveto e la registrazione come azienda biologica, Belvedere è diventato un paradiso naturale, con vista sul mare e sulle isole dell’Arcipelago toscano.</p><p>Negli ultimi 160 anni il meraviglioso olio di Belvedere ha vinto molte medaglie d’oro e d’argento, da Palermo e Londra fino all’Esposizione universale di Parigi del 1867. La nostra famiglia e i tanti amici hanno trascorso qui quarant’anni bellissimi. Siamo felici di aver trovato in Christina e Ralph Striewski i successori ideali per portare avanti questa azienda storica.</p>', 'Simone e Rolf Freitag', 'Precedenti proprietari di Belvedere · dicembre 2026', 'Tradotto dal tedesco', 'rolf-freitag', 'Rolf Freitag')])
-        + cta_hint('Volete conoscere il nostro olio?', 'Scriveteci', 'olio', 'home-stimmen'),
+        + cta_hint('Vuoi conoscere il nostro olio?', 'Scrivici', 'olio', 'home-stimmen'),
         "section--dark", label="voci")
     + band("oliveto-sera-pianura", "L’oliveto di Villa Belvedere nella luce della sera, con vista sulla pianura di Pisa fino al mare",
            "Da quassù si vede la pianura che un tempo era palude, la torre di Pisa e, la sera, il mare che diventa d’oro.",
@@ -69,12 +76,12 @@ HOME = (
     + section(
         h2("Atmosfere di Belvedere – Inverno toscano", "atmosfere", "Galleria")
         + '<p class="section-intro">Sole d’inverno sul pendio, erba verde tra le pietre, fichi d’India tra gli olivi: qualche istante dell’inverno sulla nostra collina.</p>'
-        + gallery([('inverno-olivo-secolare', 'Un vecchio olivo dal tronco nodoso sul pendio, sullo sfondo le colline del Monte Pisano', 'Olivo secolare sul pendio'), ('inverno-sole-oliveto', 'Il sole d’inverno come una stella sopra l’oliveto, sullo sfondo la pianura', 'Sole d’inverno sull’oliveto'), ('fico-india-1', 'Frutti rossi di fico d’India su una pala, sullo sfondo sfocato l’oliveto', 'Fico d’India in inverno'), ('inverno-roccia-muschio', 'Una roccia coperta di muschio nell’erba verde tra vecchi olivi', 'Muschio e roccia tra gli alberi'), ('inverno-sole-colline', 'Sole basso d’inverno in controluce sopra gli olivi e le colline', 'Sole basso sulle colline'), ('inverno-olivo-pietre', 'Un olivo sopra pietre ed erbe contro un cielo blu intenso', 'Olivo nel cielo blu'), ('inverno-controluce-olivi', 'Controluce nel tardo pomeriggio tra gli olivi, vista sulla pianura', 'Pomeriggio in controluce'), ('fico-india-3', 'Fichi d’India rossi sulle pale di un fico d’India tra gli olivi', 'Fichi d’India tra gli olivi'), ('inverno-cartello-caccia', 'Un vecchio cartello „Divieto di caccia“ su un tronco di olivo nella luce', 'Vecchio cartello sul tronco'), ('inverno-olivo-roccia', 'Un olivo dietro una roccia piatta nell’erba verde dell’inverno', 'Erba verde d’inverno'), ('inverno-olivo-pendio', 'Un olivo sopra una roccia sul pendio sotto il cielo blu', 'Olivo sopra la roccia'), ('fico-india-4', 'Primo piano di fichi d’India maturi e rossi al sole', 'Fichi d’India al sole d’inverno')], 'Apri l’immagine', ""),
+        + gallery([('inverno-olivo-secolare', 'Un vecchio olivo dal tronco nodoso sul pendio, sullo sfondo le colline del Monte Pisano', 'Olivo secolare sul pendio'), ('inverno-sole-oliveto', 'Il sole d’inverno come una stella sopra l’oliveto, sullo sfondo la pianura', 'Sole d’inverno sull’oliveto'), ('fico-india-1', 'Frutti rossi di fico d’India su una pala, sullo sfondo sfocato l’oliveto', 'Fico d’India in inverno'), ('inverno-roccia-muschio', 'Una roccia coperta di muschio nell’erba verde tra vecchi olivi', 'Muschio e roccia tra gli alberi'), ('inverno-sole-colline', 'Sole basso d’inverno in controluce sopra gli olivi e le colline', 'Sole basso sulle colline'), ('inverno-olivo-pietre', 'Un olivo sopra pietre ed erbe contro un cielo blu intenso', 'Olivo nel cielo blu'), ('inverno-controluce-olivi', 'Controluce nel tardo pomeriggio tra gli olivi, vista sulla pianura', 'Pomeriggio in controluce'), ('fico-india-3', 'Fichi d’India rossi sulle pale di un fico d’India tra gli olivi', 'Fichi d’India tra gli olivi'), ('inverno-cartello-caccia', 'Un vecchio cartello „Divieto di caccia“ su un tronco di olivo nella luce', 'Vecchio cartello sul tronco'), ('inverno-olivo-roccia', 'Un olivo dietro una roccia piatta nell’erba verde dell’inverno', 'Erba verde d’inverno'), ('inverno-olivo-pendio', 'Un olivo sopra una roccia sul pendio sotto il cielo blu', 'Olivo sopra la roccia'), ('fico-india-4', 'Primo piano di fichi d’India maturi e rossi al sole', 'Fichi d’India al sole d’inverno')], 'Apri l’immagine', "", more="Mostra altre immagini"),
         "section--cream", label="atmosfere")
     + section(
-        '<div class="cta-box">' + h2("Venite a conoscerci", "visita")
-        + "<p>Avete domande sul nostro olio, sulla storia della Villa o sul lavoro nell’oliveto? Scriveteci: "
-          "rispondiamo volentieri.</p>" + cta("Scriveteci", "olio", "home-ende") + "</div>",
+        '<div class="cta-box">' + h2("Vieni a conoscerci", "visita")
+        + "<p>Hai domande sul nostro olio, sulla storia della Villa o sul lavoro nell’oliveto? Scrivici: "
+          "rispondiamo volentieri.</p>" + cta("Scrivici", "olio", "home-ende") + "</div>",
         "section--cream", label="visita")
 )
 
@@ -154,7 +161,7 @@ CONTE = (
         "section--dark", label="venilia")
     + band("oliveto-sera-cielo", "Olivi di Belvedere sotto un cielo serale con nuvole, la valle verso Pisa sullo sfondo",
            "Un olivo non appartiene a chi lo pianta, ma a chi verrà dopo.", "Detto contadino toscano")
-    + cta_band('Curiosi di saperne di più?', 'contatto-storia', 'Cinque secoli di storia in un olio: volete sapere di più su Belvedere, Corliano e il nostro olio? Ve lo raccontiamo volentieri.', cta('Contattateci', 'storia', 'conte-ende'))
+    + cta_band('Curiosi di saperne di più?', 'contatto-storia', 'Cinque secoli di storia in un olio: vuoi sapere di più su Belvedere, Corliano e il nostro olio? Te lo raccontiamo volentieri.', cta('Contattaci', 'storia', 'conte-ende'))
 )
 
 ENERGIA = (
@@ -179,7 +186,7 @@ ENERGIA = (
                  ["Mediana del fruttato", "> 0", "<span class=\"pending\">in attesa</span>"],
                  ["Polifenoli totali", "nessun limite di legge", "<strong>378 mg/kg</strong>"]],
                 "Rapporto di prova n. 2026-7563 del 23/10/2026, Enolab Service S.r.l., Capannoli (PI); campione della raccolta del 3 ottobre 2026. Polifenoli totali espressi come acido gallico. I valori mancanti seguiranno con le prossime analisi.")
-        + cta_hint('Il rapporto di laboratorio completo ve lo inviamo volentieri.', 'Richiedete il rapporto', 'olio', 'energia-labor'),
+        + cta_hint('Il rapporto di laboratorio completo te lo inviamo volentieri.', 'Richiedi il rapporto', 'olio', 'energia-labor'),
         "section--cream", label="parametri")
     + section(split(
         h2("Polifenoli: la forza dell’olio", "polifenoli", "Il cuore della qualità")
@@ -238,7 +245,7 @@ ENERGIA = (
           "<p><strong>In cucina:</strong> a crudo su pane tostato, legumi, verdure e zuppe toscane; ma anche in "
           "cottura, perché grazie agli antiossidanti l’extravergine resiste bene al calore.</p>",
         "section--dark", label="assaggio")
-    + cta_band('Domande sul nostro olio?', 'domande', 'Su raccolta, varietà, degustazione o valori di laboratorio: rispondiamo volentieri e vi raccontiamo di più sull’olio di Belvedere.', cta('Fate una domanda', 'olio', 'energia-ende'))
+    + cta_band('Domande sul nostro olio?', 'domande', 'Su raccolta, varietà, degustazione o valori di laboratorio: rispondiamo volentieri e ti raccontiamo di più sull’olio di Belvedere.', cta('Fai una domanda', 'olio', 'energia-ende'))
 )
 
 # --------------------------------------------------------------------------- #
@@ -273,11 +280,11 @@ OLIVICOLTORI = (
             ("Dicembre", "Pulizia e olio nuovo", "Liberiamo le terrazze inselvatichite da arbusti e cespugli e rendiamo di nuovo visibili le lunette. La sera assaggiamo l’olio nuovo.", "dicembre-2026-pulizia", "Dicembre 2026: una persona con berretto giallo libera l’oliveto da sterpaglie e arbusti"),
         ])
         + gallery([('dicembre-2026-oliveto', 'Tra due vecchi tronchi d’olivo: più in alto sul pendio una persona taglia le sterpaglie', 'Il pendio inselvatichito'), ('dicembre-2026-sega', 'Una persona con la sega sgombera rami e arbusti tra gli olivi', 'Sega e pazienza'), ('dicembre-2026-macchia', 'Una persona in abbigliamento ad alta visibilità quasi scompare nella fitta boscaglia', 'Nel cuore della macchia'), ('dicembre-2026-motosega', 'Una persona in abbigliamento ad alta visibilità inginocchiata con la motosega nel sottobosco', 'Con la motosega'), ('dicembre-2026-insieme', 'Due persone tirano insieme un cespuglio fuori dal pendio sotto gli olivi', 'Insieme'), ('dicembre-2026-ramaglie', 'Una persona in abbigliamento ad alta visibilità inginocchiata tra giovani fusti raccoglie i rami tagliati', 'Raccogliere le ramaglie')], 'Apri l’immagine grande', 'Pulizia dell’oliveto, dicembre 2026')
-        + cta_hint('Vivete con noi la raccolta 2027: parlatecene.', 'Partecipare alla raccolta', 'visita', 'olivicoltori-ernte'),
+        + cta_hint('Vivi con noi la raccolta 2027: parlacene.', 'Partecipare alla raccolta', 'visita', 'olivicoltori-ernte'),
         "section--dark", label="anno")
     + section(split(
         h2("Gli olivi di Belvedere", "olivi")
-        + f"<p>Il nostro oliveto conta circa 2.300 piante su circa 7,5 ettari di terrazze, tra 100 e "
+        + f"<p>Il nostro oliveto conta 2.320 piante su circa 7,5 ettari di terrazze, tra 100 e "
           f"160 metri di altitudine. Alcuni alberi hanno circa 300 anni: li hanno piantati i mezzadri "
           "nelle loro lunette, e porteranno frutti per chi verrà dopo di noi.</p>"
           "<p>Quando nel 2024 abbiamo acquistato Villa Belvedere e il suo oliveto, c’era – e c’è ancora – parecchio lavoro da fare "
@@ -286,14 +293,16 @@ OLIVICOLTORI = (
           f"<p>{link('energia', 'Scopri le caratteristiche del nostro olio')}</p>",
         photo("raccolta-2026-albero", "Una persona raccoglie le olive con un pettine sulle reti stese sotto un olivo", "Raccolta 2026 sotto un vecchio olivo"),
         rev=True), label="olivi")
-    + cta_band('Venite a trovarci nell’oliveto', 'visita-oliveto', 'Su appuntamento vi mostriamo le lunette, gli alberi secolari e il nostro frantoio.', cta('Concordate una visita', 'visita', 'olivicoltori-ende'))
+    + cta_band('Vieni a trovarci nell’oliveto', 'visita-oliveto', 'Su appuntamento ti mostriamo le lunette, gli alberi secolari e il nostro frantoio.', cta('Concorda una visita', 'visita', 'olivicoltori-ende'))
 )
 
 # --------------------------------------------------------------------------- #
 FORM = {
     "name": "Nome e cognome", "email": "E-mail", "topic": "Argomento",
-    "topics": ["Informazioni sull’olio", "Storia della Villa", "Visita all’oliveto", "Stampa e media", "Altro"],
-    "message": "Messaggio", "privacy": "Ho preso visione dell’{link}.",
+    "topics": ["Informazioni sull’olio", "Notizie sull’olio nuovo", "Storia della Villa", "Visita all’oliveto", "Stampa e media", "Altro"],
+    "message": "Messaggio",
+    "news": "Sì, scrivetemi un’e-mail quando ci sono novità sull’olio nuovo. Posso revocare il consenso in qualsiasi momento.",
+    "privacy": "Ho preso visione dell’{link}.",
     "privacy_link": "informativa sulla privacy", "send": "Invia messaggio", "required": "Campi obbligatori",
     "ok": "Grazie! Il tuo messaggio è stato inviato. Ti risponderemo al più presto.",
     "err": "Si è verificato un errore. Riprova oppure scrivici direttamente via e-mail.",
@@ -302,15 +311,15 @@ FORM = {
 
 CONTATTI = section(
     '<div class="contact-grid"><div class="prose">'
-    + h2("Scriveteci", "scrivici")
-    + "<p>Avete domande sul nostro olio, sulla storia di Villa Belvedere o sul lavoro nell’oliveto? Desiderate "
-      "conoscerci di persona? Usate il modulo oppure scriveteci un’e-mail.</p>"
+    + h2("Scrivici", "scrivici")
+    + "<p>Hai domande sul nostro olio, sulla storia di Villa Belvedere o sul lavoro nell’oliveto? Desideri "
+      "conoscerci di persona? Usa il modulo oppure scrivici un’e-mail.</p>"
     + note("Il modulo serve esclusivamente per domande e informazioni. Tramite questo sito non si accettano "
            "ordini e non si concludono contratti.")
     + f"<h3>Contatto diretto</h3><address>{L['company']}<br>{L['street']}<br>{L['zip_city']}<br>{L['country']}<br>"
       f"Tel.: {L['phone']}<br>E-mail: {L['email']}</address>"
     + "<h3>Come raggiungerci</h3><p>Villa Belvedere si trova sulle pendici del Monte Pisano, a San Giuliano Terme, "
-      "a pochi chilometri da Pisa. Le indicazioni stradali sono disponibili su richiesta. Per una visita vi preghiamo "
+      "a pochi chilometri da Pisa. Le indicazioni stradali sono disponibili su richiesta. Per una visita ti preghiamo "
       "di contattarci prima: l’oliveto è un luogo di lavoro.</p>"
     + "</div>"
     + contact_form(FORM, "it")
@@ -351,39 +360,45 @@ PRIVACY_PAGE = section(
       f"Tel.: {L['phone']}.</p>"
     + "<h2>2. In sintesi</h2><p>Questo sito non utilizza cookie, strumenti di tracciamento, pubblicità, social plugin, "
       "mappe o caratteri tipografici di terzi. I font sono ospitati sul nostro server. Trattiamo dati personali "
-      "soltanto quando ciò è tecnicamente necessario per mostrare il sito o quando ci contattate. Per una statistica anonima delle visite utilizziamo GoatCounter, senza cookie e senza memorizzare indirizzi IP (vedi punto 4).</p>"
+      "soltanto quando ciò è tecnicamente necessario per mostrare il sito o quando ci contatti. Per una statistica anonima delle visite utilizziamo GoatCounter, senza cookie e senza memorizzare indirizzi IP (vedi punto 4).</p>"
     + "<h2>3. Hosting e file di log</h2><p>Il sito è ospitato da GitHub Pages, un servizio di GitHub, Inc., "
-      "88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Quando visitate il sito, il server registra "
+      "88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Quando visiti il sito, il server registra "
       "automaticamente dati tecnici (indirizzo IP, data e ora, pagina richiesta, browser, sistema operativo, "
       "sito di provenienza). Questi dati servono a garantire il funzionamento e la sicurezza del sito.</p>"
       "<p>Base giuridica: art. 6, par. 1, lett. f) GDPR (legittimo interesse a una presentazione sicura ed "
       "efficiente). GitHub può trattare dati negli USA; GitHub è certificata ai sensi dell’EU-U.S. Data Privacy "
       "Framework (art. 45 GDPR). Ulteriori informazioni: "
       "<a href='https://docs.github.com/it/site-policy/privacy-policies/github-general-privacy-statement' rel='noopener'>informativa privacy di GitHub</a>.</p>"
-    + "<h2>4. Statistiche delle visite con GoatCounter</h2><p>Per sapere quante persone visitano il nostro sito e quali pagine vengono lette utilizziamo il servizio di analisi web GoatCounter (gestito da Martin Tournoij, Irlanda; server presso Hetzner Online GmbH in Germania e Finlandia). Quando aprite una pagina, il vostro browser invia a GoatCounter una richiesta con: pagina visitata, titolo della pagina, URL di provenienza (referrer), larghezza dello schermo e i dati tecnici che ogni browser trasmette (indirizzo IP, identificativo del browser, lingua). GoatCounter elabora questi dati solo in forma aggregata (ad es. browser, sistema operativo, paese, lingua) e non memorizza né indirizzi IP né l’identificativo completo del browser né un ID del visitatore. GoatCounter conta inoltre in forma anonima quante volte vengono cliccati i nostri pulsanti di contatto. Non vengono impostati cookie né salvate informazioni sul vostro dispositivo; non ci è possibile risalire a singole persone.</p><p>La base giuridica è l’art. 6, par. 1, lett. f GDPR (legittimo interesse a una valutazione anonima dell’utilizzo del nostro sito). Lo script di conteggio si trova sul nostro server; i dati sono trattati esclusivamente nell’UE. Potete opporvi al conteggio disattivando JavaScript nel browser o utilizzando un blocco dei contenuti. Ulteriori informazioni: <a href='https://www.goatcounter.com/help/privacy' rel='noopener'>informativa privacy di GoatCounter</a>.</p>"
+    + "<h2>4. Statistiche delle visite con GoatCounter</h2><p>Per sapere quante persone visitano il nostro sito e quali pagine vengono lette utilizziamo il servizio di analisi web GoatCounter (gestito da Martin Tournoij, Irlanda; server presso Hetzner Online GmbH in Germania e Finlandia). Quando apri una pagina, il tuo browser invia a GoatCounter una richiesta con: pagina visitata, titolo della pagina, URL di provenienza (referrer), larghezza dello schermo e i dati tecnici che ogni browser trasmette (indirizzo IP, identificativo del browser, lingua). GoatCounter elabora questi dati solo in forma aggregata (ad es. browser, sistema operativo, paese, lingua) e non memorizza né indirizzi IP né l’identificativo completo del browser né un ID del visitatore. GoatCounter conta inoltre in forma anonima quante volte vengono cliccati i nostri pulsanti di contatto. Non vengono impostati cookie né salvate informazioni sul tuo dispositivo; non ci è possibile risalire a singole persone.</p><p>La base giuridica è l’art. 6, par. 1, lett. f GDPR (legittimo interesse a una valutazione anonima dell’utilizzo del nostro sito). Lo script di conteggio si trova sul nostro server; i dati sono trattati esclusivamente nell’UE. Puoi opporti al conteggio disattivando JavaScript nel browser o utilizzando un blocco dei contenuti. Ulteriori informazioni: <a href='https://www.goatcounter.com/help/privacy' rel='noopener'>informativa privacy di GoatCounter</a>.</p>"
     + "<h2>5. Modulo di contatto</h2>"
-    + f"<p>Se ci scrivete tramite il modulo di contatto, i dati inseriti (nome, e-mail, argomento, messaggio) "
+    + f"<p>Se ci scrivi tramite il modulo di contatto, i dati inseriti (nome, e-mail, argomento, messaggio) "
       f"vengono trasmessi tramite il servizio {FP['name']} (USA), che ce li inoltra via e-mail. "
       f"Il fornitore può trattare i dati negli {FP['country']}; il trasferimento avviene sulla base "
       f"dell’EU-U.S. Data Privacy Framework o di clausole contrattuali standard (art. 46 GDPR). "
       f"Informativa del fornitore: <a href='{FP['privacy_url']}' rel='noopener'>{FP['privacy_url']}</a>.</p>"
       "<p>Base giuridica: art. 6, par. 1, lett. f) GDPR (legittimo interesse a rispondere alle richieste); se la richiesta riguarda la conclusione di un contratto, anche art. 6, par. 1, lett. b) GDPR. I dati vengono cancellati quando la richiesta è "
       "evasa, salvo obblighi di conservazione previsti dalla legge.</p>"
-    + "<h2>6. Contatto via e-mail o telefono</h2><p>Se ci contattate via e-mail o telefono, trattiamo i vostri dati "
+      "<p><strong>Notizie sull’olio nuovo:</strong> se nel modulo scegli l’argomento «Notizie sull’olio nuovo» e spunti la "
+      "relativa casella, conserviamo il tuo nome, il tuo indirizzo e-mail e il momento del consenso per informarti via e-mail "
+      "sull’olio nuovo di Belvedere. La base giuridica è il tuo consenso (art. 6, par. 1, lett. a) GDPR). Il consenso è "
+      f"facoltativo e puoi revocarlo in qualsiasi momento: basta una breve e-mail a {L['email']}. La revoca non pregiudica "
+      "la liceità del trattamento effettuato in precedenza. Conserviamo questi dati fino alla revoca e non li cediamo a terzi "
+      "per scopi pubblicitari.</p>"
+    + "<h2>6. Contatto via e-mail o telefono</h2><p>Se ci contatti via e-mail o telefono, trattiamo i tuoi dati "
       "solo per rispondere alla richiesta (art. 6, par. 1, lett. b) e f) GDPR) e li cancelliamo quando non sono "
       "più necessari.</p>"
     + "<h2>7. Cookie e memorizzazione locale</h2><p>Questo sito – anche per le statistiche con GoatCounter – non imposta cookie e non salva informazioni sul "
-      "vostro dispositivo. Per questo non è necessario un banner per i cookie.</p>"
-    + "<h2>8. I vostri diritti</h2><p>Avete diritto di accesso (art. 15), rettifica (art. 16), cancellazione "
+      "tuo dispositivo. Per questo non è necessario un banner per i cookie.</p>"
+    + "<h2>8. I tuoi diritti</h2><p>Hai diritto di accesso (art. 15), rettifica (art. 16), cancellazione "
       "(art. 17), limitazione (art. 18), portabilità (art. 20) e opposizione (art. 21 GDPR). Se il trattamento si "
-      "basa sul consenso, potete revocarlo in qualsiasi momento con effetto per il futuro.</p>"
-      "<p><strong>Diritto di opposizione:</strong> potete opporvi in qualsiasi momento, per motivi legati alla vostra "
+      "basa sul consenso, puoi revocarlo in qualsiasi momento con effetto per il futuro.</p>"
+      "<p><strong>Diritto di opposizione:</strong> puoi opporti in qualsiasi momento, per motivi legati alla tua "
       "situazione particolare, ai trattamenti basati sull’art. 6, par. 1, lett. f) GDPR.</p>"
-    + f"<h2>9. Reclamo</h2><p>Avete il diritto di proporre reclamo a un’autorità di controllo, in particolare: "
+    + f"<h2>9. Reclamo</h2><p>Hai il diritto di proporre reclamo a un’autorità di controllo, in particolare: "
       f"{L['authority_privacy']}.</p>"
     + "<h2>10. Sicurezza</h2><p>Il sito utilizza una connessione cifrata (HTTPS/TLS).</p>"
-    + "<h2>11. Obbligo di fornire i dati</h2><p>Non siete obbligati a fornirci dati personali. Senza un indirizzo "
-      "e-mail, però, non possiamo rispondere alla vostra richiesta.</p>"
+    + "<h2>11. Obbligo di fornire i dati</h2><p>Non sei tenuto a fornirci dati personali. Senza un indirizzo "
+      "e-mail, però, non possiamo rispondere alla tua richiesta.</p>"
     + f"<p class='fineprint'>Aggiornamento: {LEGAL_DATE['it']}</p>"
     + "</div>", label=None)
 
@@ -394,11 +409,12 @@ PAGES = {
         "title": "Villa Belvedere – Olio extravergine d’oliva biologico del Monte Pisano",
         "description": "Villa Belvedere: antica casa colonica sul Monte Pisano dal 1536. Olio extravergine d’oliva "
                        "biologico ricco di polifenoli, storia, oliveto e olivicoltori.",
-        "h1": "Villa Belvedere", "kicker": "Monte Pisano · dal 1536",
-        "lead": "Olio extravergine d’oliva biologico, nato tra le terrazze di una casa colonica che guarda il tramonto.",
+        "h1": "2.320 olivi. Circa 450 si sono risvegliati.",
+        "lead": "Un podere del 1536 sul Monte Pisano e il suo olio extravergine d’oliva.",
+        "text": "Albero dopo albero riportiamo in vita il vecchio oliveto. Nel 2026 ci ha dato 380 litri: fruttati, con note di agrumi, erba appena tagliata e carciofo.",
         "hero": "villa-belvedere-crepuscolo-2026",
         "hero_alt": "Villa Belvedere all’ora blu: cipressi e olivi in controluce contro il cielo della sera, lanterne nel giardino e sotto il pergolato, all’orizzonte la pianura di Pisa",
-        "hero_cta": '<p class="hero-cta">' + btn("conte", "La storia della Villa") + btn("energia", "Il nostro olio", "btn btn--ghost") + "</p>",
+        "hero_cta": '<p class="hero-cta">' + btn("conte", "Scopri la storia") + cta("Avvisami quando c’è l’olio nuovo", "nuovo", "home-hero", "btn btn--ghost") + "</p>",
         "images": ["villa-belvedere-crepuscolo-2026", "vista-belvedere-sera", "tramonto-giardino-belvedere", "oliveto-sera-pianura",
                    "notte-pisa-oliveto", "crepuscolo-cipressi", "lanterna-belvedere", "pisa-durante-raccolta", "olive-controluce-sera", "olive-mature-rami"],
         "body": HOME,
@@ -439,10 +455,10 @@ PAGES = {
     },
     "contatti": {
         "title": "Contatti – Villa Belvedere",
-        "description": "Contattate Villa Belvedere sul Monte Pisano: domande sull’olio extravergine biologico, sulla "
+        "description": "Contatta Villa Belvedere sul Monte Pisano: domande sull’olio extravergine biologico, sulla "
                        "storia della Villa o sull’oliveto.",
-        "h1": "Contatti", "nav": "Contatti", "kicker": "Scriveteci",
-        "lead": "Siamo felici di rispondere alle vostre domande.",
+        "h1": "Contatti", "nav": "Contatti", "kicker": "Scrivici",
+        "lead": "Siamo felici di rispondere alle tue domande.",
         "hero": "tramonto-giardino-belvedere", "hero_alt": "Tramonto dal giardino di Villa Belvedere sulla pianura di Pisa",
         "schema": "ContactPage",
         "body": CONTATTI,

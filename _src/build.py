@@ -36,7 +36,7 @@ DEFAULT_LANG = "it"
 LOCALE = {"it": "it_IT", "de": "de_DE", "en": "en_GB"}
 LANG_NAME = {"it": "Italiano", "de": "Deutsch", "en": "English"}
 COUNTRY = {"it": "Italia", "de": "Italien", "en": "Italy"}
-FOLLOW = {"it": "Seguiteci", "de": "Folgen Sie uns", "en": "Follow us"}
+FOLLOW = {"it": "Seguici", "de": "Folge uns", "en": "Follow us"}
 
 # Seitenschlüssel -> URL-Pfad je Sprache (sprechende, sprachspezifische Slugs)
 SLUGS = {
@@ -186,15 +186,18 @@ def hero(lang, key, page):
     from lib import img
     home = key == "home"
     cls = "hero hero--home" if home else "hero"
+    h1 = page["h1"].replace(". ", ".<br>") if home else page["h1"]  # Startseite: ein Satz pro Zeile
     kicker = f'<p class="kicker">{page["kicker"]}</p>' if page.get("kicker") else ""
     if page.get("badge"):
         kicker = f'<p class="hero-badge">{page["badge"]}</p>' + kicker
     lead = f'<p class="lead">{page["lead"]}</p>' if page.get("lead") else ""
+    if page.get("text"):
+        lead += f'<p class="hero-copy">{page["text"]}</p>'
     cta = page.get("hero_cta", "")
     return f"""<section class="{cls}">
   {img(page['hero'], page.get('hero_alt', ''), '100vw', eager=True, cls='hero-img')}
   <div class="hero-shade" aria-hidden="true"></div>
-  <div class="wrap hero-text">{kicker}<h1>{page['h1']}</h1>{lead}{cta}</div>
+  <div class="wrap hero-text">{kicker}<h1>{h1}</h1>{lead}{cta}</div>
 </section>"""
 
 
@@ -229,7 +232,7 @@ def footer(lang):
   </div>
   <div class="wrap footer-bottom">
     <p>{ui['info_only']}</p>
-    <p>© {YEAR} {LEGAL['company']} · {ui['images_note']}</p>
+    <p>© {YEAR} {LEGAL['company']}</p>
   </div>
 </footer>"""
 

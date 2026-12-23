@@ -150,7 +150,7 @@ def btn(key, text, cls="btn"):
 
 def cta(text, tema, track, cls="btn"):
     """Einladung zum Kontakt (kein Kaufaufruf): öffnet das Kontaktformular mit vorgewähltem Thema.
-    tema: olio | storia | visita | stampa | altro; track = anonymer Klickname für GoatCounter."""
+    tema: olio | nuovo | storia | visita | stampa | altro; track = anonymer Klickname für GoatCounter."""
     return (f'<a class="{cls}" href="{{{{link:contatti}}}}?tema={tema}#scrivici" '
             f'data-goatcounter-click="cta-{track}">{text}</a>')
 
@@ -166,7 +166,7 @@ def cta_band(title, hid, text, button):
 
 def contact_form(F, lang):
     from config import FORM_ENDPOINT
-    keys = ["olio", "storia", "visita", "stampa", "altro"]
+    keys = ["olio", "nuovo", "storia", "visita", "stampa", "altro"]
     opts = "".join(f'<option data-k="{k}">{t}</option>' for k, t in zip(keys, F["topics"]))
     privacy = F["privacy"].replace("{link}", f'<a href="{{{{link:privacy}}}}">{F["privacy_link"]}</a>')
     return f"""<form class="form" action="{FORM_ENDPOINT}" method="POST" data-js-form
@@ -178,11 +178,13 @@ def contact_form(F, lang):
     <input id="f-email" name="email" type="email" autocomplete="email" required maxlength="200"></div>
   <div class="field"><label for="f-topic">{F['topic']}</label>
     <select id="f-topic" name="topic">{opts}</select></div>
-  <div class="field"><label for="f-msg">{F['message']} <span aria-hidden="true">*</span></label>
+  <div class="field"><label for="f-msg">{F['message']} <span aria-hidden="true" data-msg-star>*</span></label>
     <textarea id="f-msg" name="message" rows="7" required maxlength="5000"></textarea></div>
   <div class="hp" aria-hidden="true"><label for="f-hp">{F['hp']}</label>
     <input id="f-hp" name="_gotcha" type="text" tabindex="-1" autocomplete="off"></div>
   <input type="hidden" name="_language" value="{lang}">
+  <div class="field field--check" data-news><input id="f-news" name="new_oil_consent" type="checkbox" value="yes">
+    <label for="f-news">{F['news']} <span aria-hidden="true" data-news-star hidden>*</span></label></div>
   <div class="field field--check"><input id="f-privacy" name="privacy_consent" type="checkbox" value="yes" required>
     <label for="f-privacy">{privacy} <span aria-hidden="true">*</span></label></div>
   <button class="btn" type="submit">{F['send']}</button>
@@ -265,8 +267,9 @@ def maps(items, open_label):
     return f'<div class="maps">{"".join(out)}</div>'
 
 
-def gallery(items, open_label, credit_text, cls=""):
-    """Quadratische Bildergalerie (Stimmungsbilder); Klick öffnet die große Version. items: [(name, alt, caption)]"""
+def gallery(items, open_label, credit_text, cls="", more=None):
+    """Quadratische Bildergalerie (Stimmungsbilder); Klick öffnet die große Version. items: [(name, alt, caption)]
+    more: Beschriftung eines Knopfs; dann sind zunächst nur 6 Bilder sichtbar (ohne JavaScript alle)."""
     out = []
     for name, alt, caption in items:
         big = variants(name)[-1][2]
@@ -274,7 +277,8 @@ def gallery(items, open_label, credit_text, cls=""):
                    f'{img(name, alt, "(min-width: 960px) 33vw, 50vw")}</a><figcaption>{caption}</figcaption></figure>')
     c = f" {cls}" if cls else ""
     fine = f'<p class="fineprint">{credit_text}</p>' if credit_text else ""
-    return f'<div class="gallery{c}">{"".join(out)}</div>{fine}'
+    m = f' data-more="{escape(more)}"' if more else ""
+    return f'<div class="gallery{c}"{m}>{"".join(out)}</div>{fine}'
 
 
 def testimonials(items):

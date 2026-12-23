@@ -42,13 +42,54 @@
     });
   }
 
-  // Kontaktformular: Thema aus dem Link vorwählen (?tema=olio|storia|visita|stampa|altro)
+  // Kontaktformular: Thema aus dem Link vorwählen (?tema=olio|nuovo|storia|visita|stampa|altro)
   var topic = document.getElementById('f-topic');
   if (topic && window.URLSearchParams) {
     var t = new URLSearchParams(location.search).get('tema');
     var opt = t && topic.querySelector('option[data-k="' + t.replace(/[^a-z]/g, '') + '"]');
     if (opt) opt.selected = true;
   }
+
+  // Thema „neues Öl“: Einwilligung anzeigen und verlangen, Nachricht wird freiwillig
+  var news = document.querySelector('[data-news]');
+  if (topic && news) {
+    var newsBox = news.querySelector('input');
+    var msg = document.getElementById('f-msg');
+    var star = document.querySelector('[data-msg-star]');
+    var sync = function () {
+      var on = topic.options[topic.selectedIndex].getAttribute('data-k') === 'nuovo';
+      news.hidden = !on;
+      newsBox.required = on;
+      if (!on) newsBox.checked = false;
+      msg.required = !on;
+      star.hidden = on;
+      news.querySelector('[data-news-star]').hidden = !on;
+    };
+    topic.addEventListener('change', sync);
+    topic.form.addEventListener('reset', function () { setTimeout(sync, 0); });
+    window.addEventListener('pageshow', sync);
+    sync();
+  }
+
+  // Galerie: zunächst 6 Bilder, der Rest auf Knopfdruck (ohne JavaScript sind alle sichtbar)
+  Array.prototype.forEach.call(document.querySelectorAll('.gallery[data-more]'), function (g) {
+    var rest = Array.prototype.slice.call(g.children, 6);
+    if (!rest.length) return;
+    rest.forEach(function (f) { f.hidden = true; });
+    var p = document.createElement('p');
+    p.className = 'gallery-more';
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'btn btn--more';
+    b.textContent = g.getAttribute('data-more');
+    b.addEventListener('click', function () {
+      rest.forEach(function (f) { f.hidden = false; });
+      p.remove();
+      rest[0].querySelector('a').focus({ preventScroll: true });
+    });
+    p.appendChild(b);
+    g.parentNode.insertBefore(p, g.nextSibling);
+  });
 
   // Rezensionen: lange Texte als Auszug mit „Weiterlesen“
   var MORE = { it: ['Continua a leggere', 'Mostra meno'], de: ['Weiterlesen', 'Weniger anzeigen'], en: ['Read more', 'Show less'] };
