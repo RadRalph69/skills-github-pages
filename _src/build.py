@@ -259,7 +259,7 @@ def render(lang, key):
 {alts}
 <meta http-equiv="Content-Security-Policy" content="{csp()}">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<meta name="theme-color" content="#2b1f2e">
+<meta name="theme-color" content="#221a33">
 <meta name="color-scheme" content="light">
 <link rel="preload" href="{BASE}assets/fonts/cormorant-garamond-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{BASE}assets/css/style.css?v={_ver('assets/css/style.css')}">
@@ -398,7 +398,7 @@ def main():
     write("site.webmanifest", json.dumps({
         "name": f"{BRAND} – Olio extravergine del Monte Pisano", "short_name": BRAND,
         "lang": "it", "start_url": BASE, "scope": BASE, "display": "browser",
-        "background_color": "#f8efdf", "theme_color": "#2b1f2e",
+        "background_color": "#f5f3e8", "theme_color": "#221a33",
         "icons": [{"src": f"{BASE}assets/img/icon-192.png", "sizes": "192x192", "type": "image/png"},
                   {"src": f"{BASE}assets/img/icon-512.png", "sizes": "512x512", "type": "image/png"},
                   {"src": f"{BASE}favicon.svg", "sizes": "any", "type": "image/svg+xml"}],
