@@ -414,3 +414,16 @@ figcaption{font-size:1.05rem;line-height:1.4}
 .card .more{font-weight:600;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.22em}
 /* Knöpfe: etwas ruhiger gesetzt */
 .btn{letter-spacing:.01em}
+
+/* Startseite: Aussage im Titelbereich, Galerie mit „Mehr“-Knopf */
+.hero--home h1{font-size:clamp(1.6rem,8.2vw,2.4rem);max-width:15em}
+@media (min-width:700px){.hero--home h1{font-size:clamp(2.4rem,4.8vw,4rem)}}
+.hero-copy{max-width:36rem;margin:.6rem 0 0;color:var(--cream);text-shadow:0 1px 3px rgba(16,11,28,.7)}
+.gallery-more{text-align:center;margin:1.8rem 0 0}
+.gallery figure[hidden],.field[hidden]{display:none}
+@media (max-width:700px){
+  .hero--home .hero-text{padding-block:1.5rem 2rem}
+  .hero--home .lead{font-size:1.25rem}
+  .hero--home .hero-cta{margin-top:1.1rem;gap:.6rem}
+  .hero--home .btn{padding:.7rem 1.2rem}
+}

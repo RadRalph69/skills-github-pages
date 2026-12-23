@@ -19,7 +19,6 @@ UI = {
     "footer_legal": "Legal",
     "info_only": "This website is for information purposes only. No products are sold and no contracts are "
                  "concluded through this website.",
-    "images_note": "Illustrations: digitally created placeholder images",
     "og_alt": "Olive grove of Villa Belvedere on Monte Pisano at sunset",
     "nf_title": "Page not found",
     "nf_text": "The page you are looking for does not exist or has been moved.",
@@ -30,6 +29,14 @@ MORE = "Read more"
 
 HOME = (
     section(split(
+        h2("Why so little?", "perche", "Bringing back the old trees")
+        + "<p>Scrub grows between the old trunks. We are clearing the overgrown terraces, tree by tree.</p>"
+          "<p>In 2026 we could harvest only around 450 of the 2,320 trees: 380 litres, roughly one bottle per tree. "
+          "The others will follow, little by little.</p>"
+          f"<p>{link('olivicoltori', 'Meet the people bringing them back')}</p>",
+        fig("dicembre-2026-pulizia", "A person in a yellow beanie clearing scrub and shrubs in the olive grove", "Clearing the olive grove, December 2026")),
+        label="perche")
+    + section(split(
         h2("One farm, five centuries, one oil", "intro", "Welcome to Villa Belvedere")
         + "<p>On the slopes of Monte Pisano, between Pisa and Lucca, stands Villa Belvedere di Corliano: an old Tuscan stone farmhouse "
           "surrounded by olive terraces that look out over the plain and, on clear days, all "
@@ -50,8 +57,8 @@ HOME = (
     + section(
         h2("Three stories, one oil", "storie")
         + cards([
-            ("conte", "ki-mezzadri-frantoio", "Reconstruction in the style of an old sepia photograph: mezzadri at work in the old olive mill of Villa di Corliano, millstones and press", "The Count’s Oil",
-             "Almost five hundred years of history: the Counts della Seta, the mezzadri, the lunette and the Villa’s rebirth.", "AI-generated image"),
+            ("conte", "corliano-frantoio-1901", "Historic photograph of the Corliano olive mill, 1901", "The Count’s Oil",
+             "Almost five hundred years of history: the Counts della Seta, the mezzadri, the lunette and the Villa’s rebirth."),
             ("energia", "olio-versato-2026", "Green-gold olive oil pouring from a Villa Belvedere bottle onto a white plate", "Oil, Energy of Life",
              "What makes an organic, polyphenol-rich extra virgin olive oil special – explained simply."),
             ("olivicoltori", "ralph-christina-collina", "Ralph and Christina Striewski on a stone wall, with the olive-covered hill behind them", "The Olive Growers",
@@ -69,7 +76,7 @@ HOME = (
     + section(
         h2("Moods of Belvedere – Tuscan winter", "atmosfere", "Gallery")
         + '<p class="section-intro">Winter sun on the slope, lush grass between the stones, prickly pears among the olive trees: a few moments of winter on our hill.</p>'
-        + gallery([('inverno-olivo-secolare', 'An old olive tree with a gnarled trunk on the slope, the hills of Monte Pisano behind', 'Old olive tree on the slope'), ('inverno-sole-oliveto', 'The winter sun as a star above the olive grove, the plain in the background', 'Winter sun over the grove'), ('fico-india-1', 'Red prickly pear fruits on a cactus pad, the olive grove blurred behind', 'Fico d’India in winter'), ('inverno-roccia-muschio', 'A moss-covered rock in the green grass between old olive trees', 'Moss and rock among the trees'), ('inverno-sole-colline', 'Low winter sun against the light above the olive trees and the hills', 'Low sun over the hills'), ('inverno-olivo-pietre', 'An olive tree above stones and grasses against a deep blue sky', 'Olive tree against the blue sky'), ('inverno-controluce-olivi', 'Late-afternoon backlight between the olive trees, looking out over the plain', 'Afternoon against the light'), ('fico-india-3', 'Red prickly pears on the pads of a cactus among the olive trees', 'Prickly pears among the olives'), ('inverno-cartello-caccia', 'An old “Divieto di caccia” (no hunting) sign on an olive trunk in the light', 'Old sign on the trunk'), ('inverno-olivo-roccia', 'An olive tree behind a flat rock in bright green winter grass', 'Green winter grass'), ('inverno-olivo-pendio', 'An olive tree above a rock on the slope under a blue sky', 'Olive tree above the rock'), ('fico-india-4', 'Close-up of ripe red prickly pears in the sun', 'Prickly pears in the winter sun')], 'Open image', ""),
+        + gallery([('inverno-olivo-secolare', 'An old olive tree with a gnarled trunk on the slope, the hills of Monte Pisano behind', 'Old olive tree on the slope'), ('inverno-sole-oliveto', 'The winter sun as a star above the olive grove, the plain in the background', 'Winter sun over the grove'), ('fico-india-1', 'Red prickly pear fruits on a cactus pad, the olive grove blurred behind', 'Fico d’India in winter'), ('inverno-roccia-muschio', 'A moss-covered rock in the green grass between old olive trees', 'Moss and rock among the trees'), ('inverno-sole-colline', 'Low winter sun against the light above the olive trees and the hills', 'Low sun over the hills'), ('inverno-olivo-pietre', 'An olive tree above stones and grasses against a deep blue sky', 'Olive tree against the blue sky'), ('inverno-controluce-olivi', 'Late-afternoon backlight between the olive trees, looking out over the plain', 'Afternoon against the light'), ('fico-india-3', 'Red prickly pears on the pads of a cactus among the olive trees', 'Prickly pears among the olives'), ('inverno-cartello-caccia', 'An old “Divieto di caccia” (no hunting) sign on an olive trunk in the light', 'Old sign on the trunk'), ('inverno-olivo-roccia', 'An olive tree behind a flat rock in bright green winter grass', 'Green winter grass'), ('inverno-olivo-pendio', 'An olive tree above a rock on the slope under a blue sky', 'Olive tree above the rock'), ('fico-india-4', 'Close-up of ripe red prickly pears in the sun', 'Prickly pears in the winter sun')], 'Open image', "", more="See more pictures"),
         "section--cream", label="atmosfere")
     + section(
         '<div class="cta-box">' + h2("Get to know us", "visita")
@@ -274,7 +281,7 @@ OLIVICOLTORI = (
         "section--dark", label="anno")
     + section(split(
         h2("The olive trees of Belvedere", "olivi")
-        + f"<p>Our grove has around 2,300 trees on approx. 7.5 hectares of terraces, between 100 and "
+        + f"<p>Our grove has 2,320 trees on approx. 7.5 hectares of terraces, between 100 and "
           f"160 metres above sea level. Some trees are around 300 years old: the mezzadri planted them "
           "in their lunette, and they will bear fruit long after we are gone.</p>"
           "<p>When we bought Villa Belvedere and its grove in 2024, there was – and still is – a good deal of work to do before "
@@ -288,8 +295,10 @@ OLIVICOLTORI = (
 
 FORM = {
     "name": "Full name", "email": "Email", "topic": "Subject",
-    "topics": ["About the oil", "History of the Villa", "Visiting the olive grove", "Press and media", "Other"],
-    "message": "Message", "privacy": "I have read the {link}.",
+    "topics": ["About the oil", "News about the new oil", "History of the Villa", "Visiting the olive grove", "Press and media", "Other"],
+    "message": "Message",
+    "news": "Yes, please email me when there is news about the new oil. I can withdraw my consent at any time.",
+    "privacy": "I have read the {link}.",
     "privacy_link": "privacy policy", "send": "Send message", "required": "Required fields",
     "ok": "Thank you! Your message has been sent. We will get back to you as soon as possible.",
     "err": "Something went wrong. Please try again or write to us directly by email.",
@@ -362,6 +371,11 @@ PRIVACY_PAGE = section(
       f"clauses (Art. 46 GDPR). Provider’s privacy policy: <a href='{FP['privacy_url']}' rel='noopener'>{FP['privacy_url']}</a>.</p>"
       "<p>Legal basis: Art. 6(1)(f) GDPR (legitimate interest in answering enquiries); where your enquiry relates to entering into a contract, also Art. 6(1)(b) GDPR. The data is deleted once your enquiry has been dealt with, unless statutory retention "
       "obligations apply.</p>"
+      "<p><strong>News about the new oil:</strong> if you choose the subject “News about the new oil” in the form and tick the "
+      "corresponding box, we store your name, your email address and the time of your consent in order to email you about the new oil from "
+      "Belvedere. The legal basis is your consent (Art. 6(1)(a) GDPR). It is voluntary and you can withdraw it at any time: "
+      f"a short email to {L['email']} is enough. Withdrawal does not affect the lawfulness of processing before it. We keep "
+      "this data until you withdraw your consent and do not pass it on for advertising purposes.</p>"
     + "<h2>6. Contact by email or phone</h2><p>If you contact us by email or phone, we process your details only to "
       "handle your enquiry (Art. 6(1)(b) and (f) GDPR) and delete them when they are no longer needed.</p>"
     + "<h2>7. Cookies and local storage</h2><p>This website sets no cookies and stores no information on your device – the GoatCounter statistics work without them too. "
@@ -386,11 +400,12 @@ PAGES = {
         "title": "Villa Belvedere – Organic Extra Virgin Olive Oil from Monte Pisano",
         "description": "Villa Belvedere: an old farmhouse on Monte Pisano since 1536. Organic extra virgin olive oil rich "
                        "in polyphenols – history, olive grove and olive growers.",
-        "h1": "Villa Belvedere", "kicker": "Monte Pisano · since 1536",
-        "lead": "Organic extra virgin olive oil from the terraces of a farmhouse that faces the sunset.",
+        "h1": "2,320 olive trees. Around 450 are awake again.",
+        "lead": "A farm from 1536 on Monte Pisano and its extra virgin olive oil.",
+        "text": "Tree by tree, we are bringing the old grove back. In 2026 it gave us 380 litres: fruity, with citrus, freshly cut grass and artichoke.",
         "hero": "villa-belvedere-crepuscolo-2026",
         "hero_alt": "Villa Belvedere at the blue hour: cypresses and olive trees silhouetted against the evening sky, lanterns in the garden and the pergola, the plain of Pisa on the horizon",
-        "hero_cta": '<p class="hero-cta">' + btn("conte", "The story of the Villa") + btn("energia", "Our oil", "btn btn--ghost") + "</p>",
+        "hero_cta": '<p class="hero-cta">' + btn("conte", "Discover the story") + cta("Be the first to hear about the new oil", "nuovo", "home-hero", "btn btn--ghost") + "</p>",
         "images": ["villa-belvedere-crepuscolo-2026", "vista-belvedere-sera", "tramonto-giardino-belvedere", "oliveto-sera-pianura",
                    "notte-pisa-oliveto", "crepuscolo-cipressi", "lanterna-belvedere", "pisa-durante-raccolta", "olive-controluce-sera", "olive-mature-rami"],
         "body": HOME,
