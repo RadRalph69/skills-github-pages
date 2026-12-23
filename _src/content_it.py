@@ -39,12 +39,12 @@ HOME = (
           "1735 i mezzadri cominciarono a dissodare la collina spoglia e a piantare olivi, ognuno protetto da un muretto in "
           "pietra a mezzaluna, la «lunetta». Alcuni di quegli alberi hanno oggi circa trecento anni.</p>"
           "<p>Oggi curiamo l’oliveto con metodi biologici e frangiamo le olive nel nostro frantoio: dalla raccolta alla bottiglia, tutto avviene qui, con lo stesso rispetto per la collina.</p>"
-          f"<p>{link('conte', 'Leggi la storia della Villa →')}</p>",
+          f"<p>{link('conte', 'Leggi la storia della Villa')}</p>",
         fig("tramonto-giardino-belvedere", "Tramonto dal giardino di Villa Belvedere: pini, cipressi, un’amaca e il sole sopra la pianura di Pisa e il mare",
             "Il tramonto dal nostro giardino, sulla pianura di Pisa fino al mare")),
         "section--cream", label="intro")
     + '<section class="facts-band" aria-label="Villa Belvedere in cifre"><div class="wrap">'
-    + facts([("1536", "anno di fondazione del podere"), ("2.320 olivi", "su terrazze in pietra a secco"),
+    + facts([("1536", "anno di fondazione del podere"), ("2.320", "olivi su terrazze in pietra a secco"),
              ("135 m", "di altitudine sul Monte Pisano"), ("Bio", "agricoltura biologica certificata")])
     + "</div></section>"
     + section(
@@ -61,7 +61,7 @@ HOME = (
         h2("Voci sul nostro olio", "voci", "Recensioni")
         + '<p class="section-intro">Cosa dicono del nostro olio chi lo ha assaggiato: esperti, amici e ospiti.</p>'
         + testimonials([('<p>Per me l’olio Belvedere di Ralph e Christina Striewski è una vera sorpresa. Sapendo con quanta ambizione si sono messi all’opera, le mie aspettative anche per il primo raccolto, quello del 2026, erano già alte. Eppure sono state superate.</p><p>Dal punto di vista stilistico l’olio è decisamente fruttato, con note aromatiche tipiche che ricordano gli agrumi e l’erba appena tagliata. In bocca è sorprendentemente denso, con una piacevole persistenza e una delicata piccantezza nel finale. Al primo colpo i due hanno realizzato un olio d’oliva di altissimo livello. Complimenti!</p>', 'Toni Wallner', 'Sommelier diplomato e commerciante di vini · <a href="https://falstaff-weinhandel.de/" rel="noopener">falstaff-weinhandel.de</a>', 'Tradotto dal tedesco', None), ('<p>Ho avuto il piacere di degustare questo olio extravergine di oliva e l’ho trovato davvero eccellente. Si presenta con un fruttato intenso e avvolgente, caratterizzato da piacevoli note di carciofo, accompagnate da una piccantezza di media intensità, ben equilibrata e armoniosa.</p><p>Al palato risulta morbido, rotondo ed equilibrato, con una piacevole persistenza che ne esalta le caratteristiche organolettiche. È un olio che esprime pienamente la tipicità e l’identità del territorio toscano, rispecchiando fedelmente i tratti distintivi degli oli del Monte Pisano.</p><p>Un prodotto di grande qualità, autentica espressione del suo territorio, che racconta attraverso i suoi profumi e sapori la tradizione olivicola toscana.</p>', 'Nico Baroni', 'Agronomo, Tecnico ed Esperto degli oli di oliva vergini ed extravergini', None, None), ('<p>Belvedere ha duemila anni di storia romana e toscana. Quando nel 1986 abbiamo rilevato la proprietà dal conte Agostini, era un castello della Bella Addormentata, con 2500 olivi secolari nascosti sotto siepi di rovi alte dieci metri. Dopo il recupero dell’oliveto e la registrazione come azienda biologica, Belvedere è diventato un paradiso naturale, con vista sul mare e sulle isole dell’Arcipelago toscano.</p><p>Negli ultimi 160 anni il meraviglioso olio di Belvedere ha vinto molte medaglie d’oro e d’argento, da Palermo e Londra fino all’Esposizione universale di Parigi del 1867. La nostra famiglia e i tanti amici hanno trascorso qui quarant’anni bellissimi. Siamo felici di aver trovato in Christina e Ralph Striewski i successori ideali per portare avanti questa azienda storica.</p>', 'Simone e Rolf Freitag', 'Precedenti proprietari di Belvedere · dicembre 2026', 'Tradotto dal tedesco', 'rolf-freitag', 'Rolf Freitag')])
-        + cta_hint('Volete conoscere il nostro olio?', 'Scriveteci →', 'olio', 'home-stimmen'),
+        + cta_hint('Volete conoscere il nostro olio?', 'Scriveteci', 'olio', 'home-stimmen'),
         "section--dark", label="voci")
     + band("oliveto-sera-pianura", "L’oliveto di Villa Belvedere nella luce della sera, con vista sulla pianura di Pisa fino al mare",
            "Da quassù si vede la pianura che un tempo era palude, la torre di Pisa e, la sera, il mare che diventa d’oro.",
@@ -124,7 +124,7 @@ CONTE = (
           "acquistò la proprietà, la restaurò con cura e riportò l’oliveto alla produzione. Da lui abbiamo rilevato nel 2024 non solo Villa Belvedere e l’oliveto, ma anche l’Azienda Agricola Villa Belvedere di Corliano, con la "
           "certificazione biologica e un <strong>frantoio proprio</strong>.</p>"
           "<p>Per questo oggi tutto il percorso – dalla raccolta alla bottiglia – si svolge qui, sul nostro podere.</p>"
-          f"<p>{link('olivicoltori', 'Chi si prende cura degli olivi oggi →')}</p>",
+          f"<p>{link('olivicoltori', 'Chi si prende cura degli olivi oggi')}</p>",
         photo("corliano-frantoio-1901", "Fotografia storica del frantoio di Corliano nel 1901", "Il frantoio di Corliano nel 1901 – oggi visitabile"),
         rev=True), label="frantoio")
     + section(
@@ -179,7 +179,7 @@ ENERGIA = (
                  ["Mediana del fruttato", "> 0", "<span class=\"pending\">in attesa</span>"],
                  ["Polifenoli totali", "nessun limite di legge", "<strong>378 mg/kg</strong>"]],
                 "Rapporto di prova n. 2026-7563 del 23/10/2026, Enolab Service S.r.l., Capannoli (PI); campione della raccolta del 3 ottobre 2026. Polifenoli totali espressi come acido gallico. I valori mancanti seguiranno con le prossime analisi.")
-        + cta_hint('Il rapporto di laboratorio completo ve lo inviamo volentieri.', 'Richiedete il rapporto →', 'olio', 'energia-labor'),
+        + cta_hint('Il rapporto di laboratorio completo ve lo inviamo volentieri.', 'Richiedete il rapporto', 'olio', 'energia-labor'),
         "section--cream", label="parametri")
     + section(split(
         h2("Polifenoli: la forza dell’olio", "polifenoli", "Il cuore della qualità")
@@ -273,7 +273,7 @@ OLIVICOLTORI = (
             ("Dicembre", "Pulizia e olio nuovo", "Liberiamo le terrazze inselvatichite da arbusti e cespugli e rendiamo di nuovo visibili le lunette. La sera assaggiamo l’olio nuovo.", "dicembre-2026-pulizia", "Dicembre 2026: una persona con berretto giallo libera l’oliveto da sterpaglie e arbusti"),
         ])
         + gallery([('dicembre-2026-oliveto', 'Tra due vecchi tronchi d’olivo: più in alto sul pendio una persona taglia le sterpaglie', 'Il pendio inselvatichito'), ('dicembre-2026-sega', 'Una persona con la sega sgombera rami e arbusti tra gli olivi', 'Sega e pazienza'), ('dicembre-2026-macchia', 'Una persona in abbigliamento ad alta visibilità quasi scompare nella fitta boscaglia', 'Nel cuore della macchia'), ('dicembre-2026-motosega', 'Una persona in abbigliamento ad alta visibilità inginocchiata con la motosega nel sottobosco', 'Con la motosega'), ('dicembre-2026-insieme', 'Due persone tirano insieme un cespuglio fuori dal pendio sotto gli olivi', 'Insieme'), ('dicembre-2026-ramaglie', 'Una persona in abbigliamento ad alta visibilità inginocchiata tra giovani fusti raccoglie i rami tagliati', 'Raccogliere le ramaglie')], 'Apri l’immagine grande', 'Pulizia dell’oliveto, dicembre 2026')
-        + cta_hint('Vivete con noi la raccolta 2027: parlatecene.', 'Partecipare alla raccolta →', 'visita', 'olivicoltori-ernte'),
+        + cta_hint('Vivete con noi la raccolta 2027: parlatecene.', 'Partecipare alla raccolta', 'visita', 'olivicoltori-ernte'),
         "section--dark", label="anno")
     + section(split(
         h2("Gli olivi di Belvedere", "olivi")
@@ -283,7 +283,7 @@ OLIVICOLTORI = (
           "<p>Quando nel 2024 abbiamo acquistato Villa Belvedere e il suo oliveto, c’era – e c’è ancora – parecchio lavoro da fare "
           "perché tutti gli alberi tornino a dare raccolto. Con l’Azienda Agricola Villa Belvedere di Corliano abbiamo rilevato anche la certificazione biologica e il frantoio aziendale: così l’intero processo, dalla raccolta "
           "alla bottiglia, si svolge qui da noi.</p>"
-          f"<p>{link('energia', 'Scopri le caratteristiche del nostro olio →')}</p>",
+          f"<p>{link('energia', 'Scopri le caratteristiche del nostro olio')}</p>",
         photo("raccolta-2026-albero", "Una persona raccoglie le olive con un pettine sulle reti stese sotto un olivo", "Raccolta 2026 sotto un vecchio olivo"),
         rev=True), label="olivi")
     + cta_band('Venite a trovarci nell’oliveto', 'visita-oliveto', 'Su appuntamento vi mostriamo le lunette, gli alberi secolari e il nostro frantoio.', cta('Concordate una visita', 'visita', 'olivicoltori-ende'))

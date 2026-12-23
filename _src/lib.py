@@ -66,8 +66,13 @@ def section(inner, cls="", sid=None, label=None):
     return f'<section class="section {cls}"{i}{a}><div class="wrap">{inner}</div></section>'
 
 
+# Bilder, die neben Text nie beschnitten werden dürfen (historische Fotos, Gemälde)
+NOCROP = ("corliano-frantoio-1901", "venilia-corliano", "venilia-nettuno")
+
+
 def split(text, figure, rev=False):
-    return f'<div class="split{" split--rev" if rev else ""}"><div class="prose">{text}</div>{figure}</div>'
+    cls = "split" + (" split--rev" if rev else "") + (" split--whole" if any(n + "-" in figure for n in NOCROP) else "")
+    return f'<div class="{cls}"><div class="prose">{text}</div>{figure}</div>'
 
 
 def h2(text, hid=None, kicker=None):
@@ -85,7 +90,7 @@ def cards(items, more):
         out.append(
             f'<article class="card"><div class="card-img">{img(im, alt, "(min-width: 960px) 33vw, 100vw")}{badge}</div>'
             f'<div class="card-body"><h3><a class="card-link" href="{{{{link:{key}}}}}">{title}</a></h3>'
-            f'<p>{text}</p><p class="more" aria-hidden="true">{more} →</p></div></article>')
+            f'<p>{text}</p><p class="more" aria-hidden="true">{more}</p></div></article>')
     return f'<div class="cards">{"".join(out)}</div>'
 
 

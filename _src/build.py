@@ -162,11 +162,14 @@ def header(lang, key):
         langs.append(
             f'<li><a href="{url(key, l)}" hreflang="{l}" lang="{l}" title="{LANG_NAME[l]}"{cur}>'
             f'<span aria-hidden="true">{l.upper()}</span><span class="sr-only">{LANG_NAME[l]}</span></a></li>')
+    header_cta = ("" if key == "contatti" else
+                  f'<a class="header-cta" href="{url("contatti", lang)}?tema=olio#scrivici" '
+                  f'data-goatcounter-click="cta-kopfzeile">{ui["nav"]["contatti"]}</a>\n    ')
     return f"""<a class="skip" href="#main">{ui['skip']}</a>
 <header class="site-header">
   <div class="wrap header-inner">
     <a class="brand" href="{url('home', lang)}" aria-label="{BRAND} – {ui['nav']['home']}">{LOGO}<span>{BRAND}</span></a>
-    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+    {header_cta}<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
       <span class="nav-toggle-bar" aria-hidden="true"></span><span class="sr-only">{ui['menu']}</span>
     </button>
     <nav id="site-nav" class="site-nav" aria-label="{ui['nav_label']}">
@@ -256,7 +259,7 @@ def render(lang, key):
 {alts}
 <meta http-equiv="Content-Security-Policy" content="{csp()}">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<meta name="theme-color" content="#2b1f2e">
+<meta name="theme-color" content="#221a33">
 <meta name="color-scheme" content="light">
 <link rel="preload" href="{BASE}assets/fonts/cormorant-garamond-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{BASE}assets/css/style.css?v={_ver('assets/css/style.css')}">
@@ -287,7 +290,7 @@ def render(lang, key):
 {breadcrumb(lang, key, page)}
 {main}
 </main>
-{footer(lang)}{float_cta(lang, key)}
+{footer(lang)}
 </body>
 </html>
 """
@@ -395,7 +398,7 @@ def main():
     write("site.webmanifest", json.dumps({
         "name": f"{BRAND} – Olio extravergine del Monte Pisano", "short_name": BRAND,
         "lang": "it", "start_url": BASE, "scope": BASE, "display": "browser",
-        "background_color": "#f8efdf", "theme_color": "#2b1f2e",
+        "background_color": "#f5f3e8", "theme_color": "#221a33",
         "icons": [{"src": f"{BASE}assets/img/icon-192.png", "sizes": "192x192", "type": "image/png"},
                   {"src": f"{BASE}assets/img/icon-512.png", "sizes": "512x512", "type": "image/png"},
                   {"src": f"{BASE}favicon.svg", "sizes": "any", "type": "image/svg+xml"}],
