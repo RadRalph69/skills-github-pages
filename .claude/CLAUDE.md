@@ -20,7 +20,7 @@ Erwünschte Handlung: 1. Geschichte lesen, 2. Interesse am neuen Öl bekunden.
   - Primär: „Die Geschichte entdecken“
   - Sekundär: „Als Erster vom neuen Öl erfahren“ (führt zum Kontaktformular, solange es keine Warteliste gibt)
 - Eigene kurze Sektion „Warum so wenig?“: Erst rund 450 von 2.320 Bäumen wurden geerntet, die übrigen folgen nach und nach
-- Navigation bleibt: Home · Öl des Grafen · Öl, Energie des Lebens · Die Ölbauern · Kontakt (bewusst so gewählt, weil es neugierig macht)
+- Navigation: Geschichte · Das Öl · Die Menschen · Kontakt
 - Lange Geschichte, Fakten, Rezensionen und Galerie unterhalb des Heros
 
 ## Design
@@ -51,7 +51,7 @@ Erwünschte Handlung: 1. Geschichte lesen, 2. Interesse am neuen Öl bekunden.
 
 ## Sprachen
 Italienisch (Hauptsprache), Deutsch, Englisch. Jede Änderung in allen drei Sprachen umsetzen.
-Sinngemäß übertragen, nicht wörtlich übersetzen. Leser immer duzen: Deutsch „du“, Italienisch „tu“. Das gilt auch für Formular und Datenschutz.
+Sinngemäß übertragen, nicht wörtlich übersetzen. Die bestehende Anredeform beibehalten.
 
 ## Fakten
 Nur diese Angaben und bereits vorhandene Seiteninhalte verwenden:

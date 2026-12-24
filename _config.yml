@@ -4,6 +4,7 @@ exclude:
   - README.md
   - LICENSE
   - _src
+  - CLAUDE.md
 # .well-known (Nostr-Bestätigung NIP-05) muss mit veröffentlicht werden
 include:
   - .well-known
