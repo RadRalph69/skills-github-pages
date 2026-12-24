@@ -400,7 +400,7 @@ PAGES = {
         "title": "Villa Belvedere – Organic Extra Virgin Olive Oil from Monte Pisano",
         "description": "Villa Belvedere: an old farmhouse on Monte Pisano since 1536. Organic extra virgin olive oil rich "
                        "in polyphenols – history, olive grove and olive growers.",
-        "h1": "2,320 olive trees. Around 450 are awake again.",
+        "h1": "2,320 olive trees. Around 450 are already awake.",
         "lead": "A farm from 1536 on Monte Pisano and its extra virgin olive oil.",
         "text": "Tree by tree, we are bringing the old grove back. In 2026 it gave us 380 litres: fruity, with citrus, freshly cut grass and artichoke.",
         "hero": "christina-oliveto-bottiglia",

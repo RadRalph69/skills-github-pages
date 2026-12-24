@@ -409,7 +409,7 @@ PAGES = {
         "title": "Villa Belvedere – Olio extravergine d’oliva biologico del Monte Pisano",
         "description": "Villa Belvedere: antica casa colonica sul Monte Pisano dal 1536. Olio extravergine d’oliva "
                        "biologico ricco di polifenoli, storia, oliveto e olivicoltori.",
-        "h1": "2.320 olivi. Circa 450 si sono risvegliati.",
+        "h1": "2.320 olivi. Circa 450 si sono già risvegliati.",
         "lead": "Un podere del 1536 sul Monte Pisano e il suo olio extravergine d’oliva.",
         "text": "Albero dopo albero riportiamo in vita il vecchio oliveto. Nel 2026 ci ha dato 380 litri: fruttati, con note di agrumi, erba appena tagliata e carciofo.",
         "hero": "christina-oliveto-bottiglia",
