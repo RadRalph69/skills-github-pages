@@ -29,7 +29,7 @@ MORE = "Weiterlesen"
 
 # Kasten „Warum die harte Arbeit?“: steht auf der Startseite (erster Abschnitt unter dem Titelbild) und auf „Die Ölbauern“
 VALORI = split(
-        h2('Warum die harte Arbeit?', "valori")
+        h2('Warum die harte Arbeit?', "valori", "Unser Warum")
         + '<div class="values"><div class="value"><h3>Wir lieben unsere Bäume</h3><p>Die Bäume haben uns gesucht. Sie brauchen unsere Zuwendung, um zu produzieren. Wir geben sie ihnen. Es macht uns glücklich und zufrieden, die Bäume und die Natur auf dem Hügel zu beobachten und mit ihnen zu wachsen. Die Bäume geben uns die Energie zurück, die wir ihnen geben – eine Symbiose, die zutiefst befriedigt.</p></div><div class="value"><h3>Wir brennen für unser Öl</h3><p>Nur wer für sein Olivenöl brennt, nimmt die harte Arbeit dafür in Kauf. Die Toskaner bezeichnen den Olivenanbau auf den Hügeln als „heroischen Olivenanbau“. Jetzt wissen wir, warum, und wissen, wie viel Arbeit und Hingabe in jedem Tropfen unseres Öls steckt. Wir wollen alle Details verbessern und arbeiten mit den besten Spezialisten, um zu lernen, was wir noch nicht wissen. Du wirst die Liebe und Hingabe schmecken.</p></div><div class="value"><h3>Wir sind Teil einer langen Geschichte</h3><p>Wir begleiten die Bäume für eine gewisse Zeit. Sie waren vor uns auf dem Hügel und werden auch nach uns noch Öl produzieren – für diejenigen, die ihnen ihre kostbare Zeit widmen. Wir bewundern die heroische Arbeit der Mezzadri, der Bauern, die Stein für Stein die Mäuerchen um die gepflanzten Bäume gebaut haben. Wir stehen in ihrer Tradition und würdigen ihre Anstrengung jeden Tag.</p></div></div>',
         fig("ralph-christina-olivo", "Ralph und Christina Striewski stehen unter einem alten Olivenbaum im Nachmittagslicht", "Unter einem unserer jahrhundertealten Olivenbäume"), rev=True)
 
@@ -420,9 +420,9 @@ PAGES = {
         "title": "Villa Belvedere – Bio-Olivenöl extra vergine vom Monte Pisano",
         "description": "Villa Belvedere: altes Bauernhaus am Monte Pisano seit 1536. Biologisches Olivenöl extra "
                        "vergine mit vielen Polyphenolen – Geschichte, Olivenhain und Ölbauern.",
-        "h1": "2.320 Olivenbäume. Rund 450 sind wieder wach.",
-        "lead": "Ein Hof von 1536 am Monte Pisano und sein natives Olivenöl extra.",
-        "text": "Baum für Baum holen wir den alten Hain zurück. 2026 gab er 380 Liter: fruchtig, mit Zitrus, frischem Gras und Artischocke.",
+        "h1": "Sie waren vor uns da. Wir holen sie zurück.",
+        "lead": "2.320 Olivenbäume auf einem Hof von 1536 am Monte Pisano. Rund 450 sind wieder wach.",
+        "text": "Die ersten pflanzten Bauern um 1735. 2026 gaben uns die wachen Bäume 380 Liter Olivenöl extra vergine: fruchtig, mit Zitrus, frischem Gras und Artischocke.",
         "hero": "christina-oliveto-bottiglia",
         "hero_alt": "Christina Striewski lacht im Olivenhain der Villa Belvedere und hält eine Flasche Olivenöl in der Hand, dahinter alte Olivenbäume im Gegenlicht",
         "hero_cta": '<p class="hero-cta">' + btn("conte", "Die Geschichte entdecken") + cta("Als Erster vom neuen Öl erfahren", "nuovo", "home-hero", "btn btn--ghost") + "</p>",
