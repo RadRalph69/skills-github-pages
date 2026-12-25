@@ -479,3 +479,5 @@ figcaption,.gallery figcaption{font-size:1.0625rem}
   .hero--home .hero-text{padding-left:0;padding-right:max(0px,calc(var(--wrap)*.5))}
   .page-home .hero-img{object-position:60% 40%}
 }
+/* Sprungziel: Überzeile über der Überschrift bleibt unter der festen Kopfzeile sichtbar */
+.kicker + h2[id]{scroll-margin-top:3rem}
