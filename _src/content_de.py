@@ -420,8 +420,8 @@ PAGES = {
         "title": "Villa Belvedere – Bio-Olivenöl extra vergine vom Monte Pisano",
         "description": "Villa Belvedere: altes Bauernhaus am Monte Pisano seit 1536. Biologisches Olivenöl extra "
                        "vergine mit vielen Polyphenolen – Geschichte, Olivenhain und Ölbauern.",
-        "h1": "Sie waren vor uns da. Wir holen sie zurück.",
-        "lead": "2.320 Olivenbäume auf einem Hof von 1536 am Monte Pisano. Rund 450 sind wieder wach.",
+        "h1": "Diese uralten Bäume haben uns gesucht.",
+        "lead": "2.320 Olivenbäume am Monte Pisano, manche rund 300 Jahre alt. Rund 450 haben wir aus dem Tiefschlaf geweckt.",
         "text": "Die ersten pflanzten Bauern um 1735. 2026 gaben uns die wachen Bäume 380 Liter Olivenöl extra vergine: fruchtig, mit Zitrus, frischem Gras und Artischocke.",
         "hero": "ralph-christina-terrazza",
         "hero_alt": "Ralph und Christina Striewski sitzen lachend auf einer Trockenmauer unter einem alten Olivenbaum der Villa Belvedere, Christina hält eine Flasche Olivenöl",
