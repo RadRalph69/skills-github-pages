@@ -27,8 +27,16 @@ UI = {
 
 MORE = "Read more"
 
+# Kasten „Warum die harte Arbeit?“: steht auf der Startseite (erster Abschnitt unter dem Titelbild) und auf „Die Ölbauern“
+VALORI = split(
+        h2('Why all the hard work?', "valori")
+        + '<div class="values"><div class="value"><h3>We love our trees</h3><p>The trees came looking for us. They need our care to bear fruit. We give it to them. Watching the trees and the nature on the hill, and growing with them, makes us happy and content. The trees give back the energy we give them – a symbiosis that is deeply fulfilling.</p></div><div class="value"><h3>Our oil is our passion</h3><p>Only those who burn for their olive oil will take on the hard work it demands. Tuscans call olive growing on the hills “heroic olive farming”. Now we know why, and we know how much work and devotion goes into every drop of our oil. We want to improve every detail and work with the best specialists to learn what we do not yet know. You will taste the love and devotion.</p></div><div class="value"><h3>We are part of a long story</h3><p>We accompany the trees for a while. They were on the hill before us and will still give oil after us, for those who devote their precious time to them. We admire the heroic work of the mezzadri, the farmers who built the little walls around the newly planted trees, stone by stone. We stand in their tradition and honour their effort every day.</p></div></div>',
+        fig("ralph-christina-olivo", "Ralph and Christina Striewski standing beneath an old olive tree in the afternoon light", "Beneath one of our centuries-old olive trees"), rev=True)
+
 HOME = (
-    section(split(
+    section(VALORI + '<p class="cta-hint">' + btn("energia", "I’d like to know more about the oil") + "</p>",
+            "section--cream", label="valori")
+    + section(split(
         h2("Why so little?", "perche", "Bringing back the old trees")
         + "<p>Scrub grows between the old trunks. We are clearing the overgrown terraces, tree by tree.</p>"
           "<p>In 2026 we could harvest only around 450 of the 2,320 trees: 380 litres, roughly one bottle per tree. "
@@ -261,11 +269,7 @@ OLIVICOLTORI = (
           "hundred years ago, when the mezzadri planted the first olive trees.</p>",
         fig("ralph-christina-lunetta", "Ralph and Christina Striewski, smiling, sitting on a stone lunetta beneath an old olive tree", "Ralph and Christina in their olive grove")),
         label="noi")
-    + section(split(
-        h2('What matters to us', "valori")
-        + '<div class="values"><div class="value"><h3>We love our trees</h3><p>It seems the trees were looking for us. They need our care to bear fruit, and we give it to them. Watching the trees and the nature on the hill, and becoming part of it, makes us happy and content. The trees give back the energy we give them – a symbiosis that is deeply fulfilling.</p></div><div class="value"><h3>Our oil is our passion</h3><p>Only those who burn for their olive oil will take on the work it demands. Tuscans call olive growing on the hills “heroic olive farming”. Now we know why, and we know how much work and devotion goes into every drop of our oil. We want to improve every detail and work with the best specialists to learn what we do not yet know. You will taste the love and devotion.</p></div><div class="value"><h3>We are part of a long story</h3><p>We accompany the trees for a while. They were on the hill before us and will still give oil after us, for those who devote their precious time to them. We admire the heroic work of the mezzadri, the farmers who built the little walls around the newly planted trees, stone by stone. We stand in their tradition and honour their effort every day.</p></div></div>',
-        fig("ralph-christina-olivo", "Ralph and Christina Striewski standing beneath an old olive tree in the afternoon light", "Beneath one of our centuries-old olive trees"), rev=True),
-        "section--cream", label="valori")
+    + section(VALORI, "section--cream", label="valori")
     + section(
         h2("A year in the olive grove", "anno", "The calendar")
         + calendar([
