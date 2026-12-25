@@ -30,7 +30,7 @@ MORE = "Scopri di più"
 # --------------------------------------------------------------------------- #
 # Kasten „Warum die harte Arbeit?“: steht auf der Startseite (erster Abschnitt unter dem Titelbild) und auf „Die Ölbauern“
 VALORI = split(
-        h2('Perché tanta fatica?', "valori")
+        h2('Perché tanta fatica?', "valori", "Il nostro perché")
         + '<div class="values"><div class="value"><h3>Amiamo i nostri alberi</h3><p>Sono stati gli alberi a cercarci. Hanno bisogno delle nostre cure per dare frutto. Noi gliele diamo. Ci rende felici e sereni osservare gli alberi e la natura sulla collina e crescere insieme a loro. Gli alberi ci restituiscono l’energia che diamo loro: una simbiosi che appaga profondamente.</p></div><div class="value"><h3>La passione per il nostro olio</h3><p>Solo chi arde di passione per il proprio olio accetta il duro lavoro che richiede. I toscani chiamano la coltivazione dell’olivo sulle colline «olivicoltura eroica». Ora sappiamo perché, e sappiamo quanto lavoro e quanta dedizione ci sono in ogni goccia del nostro olio. Vogliamo migliorare ogni dettaglio e lavoriamo con i migliori specialisti per imparare ciò che ancora non sappiamo. Sentirai l’amore e la dedizione nel gusto.</p></div><div class="value"><h3>Siamo parte di una lunga storia</h3><p>Accompagniamo gli alberi per un certo tempo. Erano sulla collina prima di noi e daranno olio anche dopo di noi, a chi dedicherà loro il proprio tempo prezioso. Ammiriamo il lavoro eroico dei mezzadri, i contadini che, pietra su pietra, costruirono i muretti attorno agli olivi appena piantati. Siamo parte della loro tradizione e ne onoriamo la fatica ogni giorno.</p></div></div>',
         fig("ralph-christina-olivo", "Ralph e Christina Striewski in piedi sotto un vecchio olivo nella luce del pomeriggio", "Sotto uno dei nostri olivi secolari"), rev=True)
 
@@ -413,13 +413,13 @@ PAGES = {
         "title": "Villa Belvedere – Olio extravergine d’oliva biologico del Monte Pisano",
         "description": "Villa Belvedere: antica casa colonica sul Monte Pisano dal 1536. Olio extravergine d’oliva "
                        "biologico ricco di polifenoli, storia, oliveto e olivicoltori.",
-        "h1": "2.320 olivi. Circa 450 si sono risvegliati.",
-        "lead": "Un podere del 1536 sul Monte Pisano e il suo olio extravergine d’oliva.",
-        "text": "Albero dopo albero riportiamo in vita il vecchio oliveto. Nel 2026 ci ha dato 380 litri: fruttati, con note di agrumi, erba appena tagliata e carciofo.",
-        "hero": "christina-oliveto-bottiglia",
-        "hero_alt": "Christina Striewski sorride nell’oliveto di Villa Belvedere con una bottiglia d’olio in mano, sullo sfondo vecchi olivi in controluce",
+        "h1": "Questi alberi secolari ci hanno cercati.",
+        "lead": "2.320 olivi sul Monte Pisano, alcuni di circa 300 anni. Circa 450 li abbiamo risvegliati da un sonno profondo.",
+        "text": "I mezzadri piantarono i primi alberi intorno al 1735. Nel 2026 gli alberi risvegliati ci hanno dato 380 litri di olio extravergine: fruttato, con note di agrumi, erba appena tagliata e carciofo.",
+        "hero": "ralph-christina-terrazza",
+        "hero_alt": "Ralph e Christina Striewski seduti sorridenti su un muretto a secco sotto un vecchio olivo di Villa Belvedere; Christina tiene in mano una bottiglia d’olio",
         "hero_cta": '<p class="hero-cta">' + btn("conte", "Scopri la storia") + cta("Avvisami quando c’è l’olio nuovo", "nuovo", "home-hero", "btn btn--ghost") + "</p>",
-        "images": ["christina-oliveto-bottiglia", "vista-belvedere-sera", "tramonto-giardino-belvedere", "oliveto-sera-pianura",
+        "images": ["ralph-christina-terrazza", "vista-belvedere-sera", "tramonto-giardino-belvedere", "oliveto-sera-pianura",
                    "notte-pisa-oliveto", "crepuscolo-cipressi", "lanterna-belvedere", "pisa-durante-raccolta", "olive-controluce-sera", "olive-mature-rami"],
         "body": HOME,
     },

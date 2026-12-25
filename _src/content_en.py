@@ -29,7 +29,7 @@ MORE = "Read more"
 
 # Kasten „Warum die harte Arbeit?“: steht auf der Startseite (erster Abschnitt unter dem Titelbild) und auf „Die Ölbauern“
 VALORI = split(
-        h2('Why all the hard work?', "valori")
+        h2('Why all the hard work?', "valori", "Our why")
         + '<div class="values"><div class="value"><h3>We love our trees</h3><p>The trees came looking for us. They need our care to bear fruit. We give it to them. Watching the trees and the nature on the hill, and growing with them, makes us happy and content. The trees give back the energy we give them – a symbiosis that is deeply fulfilling.</p></div><div class="value"><h3>Our oil is our passion</h3><p>Only those who burn for their olive oil will take on the hard work it demands. Tuscans call olive growing on the hills “heroic olive farming”. Now we know why, and we know how much work and devotion goes into every drop of our oil. We want to improve every detail and work with the best specialists to learn what we do not yet know. You will taste the love and devotion.</p></div><div class="value"><h3>We are part of a long story</h3><p>We accompany the trees for a while. They were on the hill before us and will still give oil after us, for those who devote their precious time to them. We admire the heroic work of the mezzadri, the farmers who built the little walls around the newly planted trees, stone by stone. We stand in their tradition and honour their effort every day.</p></div></div>',
         fig("ralph-christina-olivo", "Ralph and Christina Striewski standing beneath an old olive tree in the afternoon light", "Beneath one of our centuries-old olive trees"), rev=True)
 
@@ -404,13 +404,13 @@ PAGES = {
         "title": "Villa Belvedere – Organic Extra Virgin Olive Oil from Monte Pisano",
         "description": "Villa Belvedere: an old farmhouse on Monte Pisano since 1536. Organic extra virgin olive oil rich "
                        "in polyphenols – history, olive grove and olive growers.",
-        "h1": "2,320 olive trees. Around 450 are awake again.",
-        "lead": "A farm from 1536 on Monte Pisano and its extra virgin olive oil.",
-        "text": "Tree by tree, we are bringing the old grove back. In 2026 it gave us 380 litres: fruity, with citrus, freshly cut grass and artichoke.",
-        "hero": "christina-oliveto-bottiglia",
-        "hero_alt": "Christina Striewski smiling in the olive grove of Villa Belvedere with a bottle of olive oil in her hand, old olive trees backlit behind her",
+        "h1": "These ancient trees found us.",
+        "lead": "2,320 olive trees on Monte Pisano, some around 300 years old. We have woken around 450 of them from a deep sleep.",
+        "text": "Mezzadri planted the first trees around 1735. In 2026 the awakened trees gave us 380 litres of extra virgin olive oil: fruity, with citrus, freshly cut grass and artichoke.",
+        "hero": "ralph-christina-terrazza",
+        "hero_alt": "Ralph and Christina Striewski sit smiling on a dry-stone wall beneath an old olive tree at Villa Belvedere; Christina holds a bottle of olive oil",
         "hero_cta": '<p class="hero-cta">' + btn("conte", "Discover the story") + cta("Be the first to hear about the new oil", "nuovo", "home-hero", "btn btn--ghost") + "</p>",
-        "images": ["christina-oliveto-bottiglia", "vista-belvedere-sera", "tramonto-giardino-belvedere", "oliveto-sera-pianura",
+        "images": ["ralph-christina-terrazza", "vista-belvedere-sera", "tramonto-giardino-belvedere", "oliveto-sera-pianura",
                    "notte-pisa-oliveto", "crepuscolo-cipressi", "lanterna-belvedere", "pisa-durante-raccolta", "olive-controluce-sera", "olive-mature-rami"],
         "body": HOME,
     },
