@@ -422,7 +422,7 @@ PAGES = {
                        "vergine mit vielen Polyphenolen – Geschichte, Olivenhain und Ölbauern.",
         "h1": "Diese uralten Bäume haben uns gesucht.",
         "lead": "2.320 Olivenbäume am Monte Pisano, manche rund 300 Jahre alt. Rund 450 haben wir aus dem Tiefschlaf geweckt.",
-        "text": "Die ersten pflanzten Bauern um 1735. 2026 gaben uns die wachen Bäume 380 Liter Olivenöl extra vergine: fruchtig, mit Zitrus, frischem Gras und Artischocke.",
+        "text": "Mezzadri haben die ersten Bäume um 1735 gepflanzt. 2026 gaben uns die wachen Bäume 380 Liter Olivenöl extra vergine: fruchtig, mit Zitrus, frischem Gras und Artischocke.",
         "hero": "ralph-christina-terrazza",
         "hero_alt": "Ralph und Christina Striewski sitzen lachend auf einer Trockenmauer unter einem alten Olivenbaum der Villa Belvedere, Christina hält eine Flasche Olivenöl",
         "hero_cta": '<p class="hero-cta">' + btn("conte", "Die Geschichte entdecken") + cta("Als Erster vom neuen Öl erfahren", "nuovo", "home-hero", "btn btn--ghost") + "</p>",

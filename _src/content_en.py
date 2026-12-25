@@ -406,7 +406,7 @@ PAGES = {
                        "in polyphenols – history, olive grove and olive growers.",
         "h1": "These ancient trees found us.",
         "lead": "2,320 olive trees on Monte Pisano, some around 300 years old. We have woken around 450 of them from a deep sleep.",
-        "text": "Farmers planted the first ones around 1735. In 2026 the awakened trees gave us 380 litres of extra virgin olive oil: fruity, with citrus, freshly cut grass and artichoke.",
+        "text": "Mezzadri planted the first trees around 1735. In 2026 the awakened trees gave us 380 litres of extra virgin olive oil: fruity, with citrus, freshly cut grass and artichoke.",
         "hero": "ralph-christina-terrazza",
         "hero_alt": "Ralph and Christina Striewski sit smiling on a dry-stone wall beneath an old olive tree at Villa Belvedere; Christina holds a bottle of olive oil",
         "hero_cta": '<p class="hero-cta">' + btn("conte", "Discover the story") + cta("Be the first to hear about the new oil", "nuovo", "home-hero", "btn btn--ghost") + "</p>",
