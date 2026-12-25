@@ -34,7 +34,7 @@ VALORI = split(
         fig("ralph-christina-olivo", "Ralph and Christina Striewski standing beneath an old olive tree in the afternoon light", "Beneath one of our centuries-old olive trees"), rev=True)
 
 HOME = (
-    section(VALORI + '<p class="cta-hint">' + btn("energia", "I’d like to know more about the oil") + "</p>",
+    section(VALORI + '<p class="cta-hint">' + '<a class="btn" href="#voci" data-goatcounter-click="cta-home-warum-stimmen">What others say about our oil</a>' + "</p>",
             "section--cream", label="valori")
     + section(split(
         h2("Why so little?", "perche", "Bringing back the old trees")
