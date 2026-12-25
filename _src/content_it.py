@@ -29,14 +29,14 @@ MORE = "Scopri di più"
 
 # --------------------------------------------------------------------------- #
 # Kasten „Warum die harte Arbeit?“: steht auf der Startseite (erster Abschnitt unter dem Titelbild) und auf „Die Ölbauern“
-VALORI = section(split(
+VALORI = split(
         h2('Perché tanta fatica?', "valori")
         + '<div class="values"><div class="value"><h3>Amiamo i nostri alberi</h3><p>Sono stati gli alberi a cercarci. Hanno bisogno delle nostre cure per dare frutto. Noi gliele diamo. Ci rende felici e sereni osservare gli alberi e la natura sulla collina e crescere insieme a loro. Gli alberi ci restituiscono l’energia che diamo loro: una simbiosi che appaga profondamente.</p></div><div class="value"><h3>La passione per il nostro olio</h3><p>Solo chi arde di passione per il proprio olio accetta il duro lavoro che richiede. I toscani chiamano la coltivazione dell’olivo sulle colline «olivicoltura eroica». Ora sappiamo perché, e sappiamo quanto lavoro e quanta dedizione ci sono in ogni goccia del nostro olio. Vogliamo migliorare ogni dettaglio e lavoriamo con i migliori specialisti per imparare ciò che ancora non sappiamo. Sentirai l’amore e la dedizione nel gusto.</p></div><div class="value"><h3>Siamo parte di una lunga storia</h3><p>Accompagniamo gli alberi per un certo tempo. Erano sulla collina prima di noi e daranno olio anche dopo di noi, a chi dedicherà loro il proprio tempo prezioso. Ammiriamo il lavoro eroico dei mezzadri, i contadini che, pietra su pietra, costruirono i muretti attorno agli olivi appena piantati. Siamo parte della loro tradizione e ne onoriamo la fatica ogni giorno.</p></div></div>',
-        fig("ralph-christina-olivo", "Ralph e Christina Striewski in piedi sotto un vecchio olivo nella luce del pomeriggio", "Sotto uno dei nostri olivi secolari"), rev=True),
-        "section--cream", label="valori")
+        fig("ralph-christina-olivo", "Ralph e Christina Striewski in piedi sotto un vecchio olivo nella luce del pomeriggio", "Sotto uno dei nostri olivi secolari"), rev=True)
 
 HOME = (
-    VALORI
+    section(VALORI + '<p class="cta-hint">' + btn("energia", "Voglio saperne di più sull’olio") + "</p>",
+            "section--cream", label="valori")
     + section(split(
         h2("Perché così poco?", "perche", "Il recupero dei vecchi olivi")
         + "<p>Tra i vecchi tronchi crescono le sterpaglie. Liberiamo le terrazze inselvatichite, albero dopo albero.</p>"
@@ -272,7 +272,7 @@ OLIVICOLTORI = (
           "quando i mezzadri piantarono i primi olivi.</p>",
         fig("ralph-christina-lunetta", "Ralph e Christina Striewski, sorridenti, seduti su una lunetta in pietra sotto un vecchio olivo", "Ralph e Christina nel loro oliveto")),
         label="noi")
-    + VALORI
+    + section(VALORI, "section--cream", label="valori")
     + section(
         h2("Un anno nell’oliveto", "anno", "Il calendario")
         + calendar([
