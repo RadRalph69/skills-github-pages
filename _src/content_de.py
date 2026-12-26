@@ -67,7 +67,7 @@ HOME = (
             ("conte", "corliano-frantoio-1901", "Historisches Foto der Ölmühle von Corliano aus dem Jahr 1901", "Öl des Grafen",
              "Fast 500 Jahre Geschichte: die Grafen della Seta, die Mezzadri, die Lunette und die Wiedergeburt der Villa."),
             ("energia", "olio-versato-2026", "Grüngoldenes Olivenöl fließt aus einer Flasche der Villa Belvedere auf einen weißen Teller", "Öl, Energie des Lebens",
-             "Was ein biologisches natives Olivenöl extra mit vielen Polyphenolen besonders macht – einfach erklärt."),
+             "Was ein biologisches natives Olivenöl extra mit 378 mg/kg Gesamtpolyphenolen (Ernte 2026) besonders macht – einfach erklärt."),
             ("olivicoltori", "ralph-christina-collina", "Ralph und Christina Striewski auf einer Steinmauer, im Hintergrund der Hügel mit den Olivenbäumen", "Die Ölbauern",
              "Ralph und Christina Striewski: seit 2024 in Belvedere, mit den Händen in der Erde und dem Blick auf die Bäume."),
         ], MORE), label="storie")
@@ -108,8 +108,8 @@ CONTE = (
             ('18.–20. Jh.', 'Die Zeit der Halbpacht', 'Die Ernte wird zur Hälfte zwischen Grundbesitzer und Bauernfamilie geteilt. Im Haus leben bis zu drei Generationen, die jeden Hof und jeden Baum beim Namen kennen.'),
             ('1865 – 1892', 'Prämiertes Öl', 'Das Öl der Tenuta Agostini Venerosi della Seta di Corliano wird auf Ausstellungen in Europa und Amerika ausgezeichnet – unter anderem in Wien, Philadelphia, Liverpool und Palermo.'),
             ("1964", "Das Ende einer Epoche", "Die Ländereien des Grafen Agostini Fantini Venerosi della Seta fallen an einen sardischen Bauunternehmer – ausgenommen die Villa di Corliano am Fuß des Monte Pisano, direkt unterhalb von Belvedere. Die Mezzadri verlassen Belvedere."),
-            ("1964 – 1987", "Unklare Jahre", "Es folgen Jahre mit ungeklärten Besitzverhältnissen, in denen der Olivenhain nicht mehr wie früher gepflegt wird."),
-            ("1987", "Die Wiedergeburt", "Der Münchner Unternehmer und Visionär Rolf Freitag erwirbt die Villa Belvedere und renoviert sie. Er bringt den Olivenhain auf Vordermann und setzt von Anfang an auf Bio: Nach drei Jahren Umstellung erhält er schon 2003 das Bio-Gütesiegel. 2013 schafft er eine moderne Mori-Ölmühle an, um Öl auf höchstem Niveau zu produzieren."),
+            ("1964 – 1986", "Unklare Jahre", "Es folgen Jahre mit ungeklärten Besitzverhältnissen, in denen der Olivenhain nicht mehr wie früher gepflegt wird."),
+            ("1986", "Die Wiedergeburt", "Der Münchner Unternehmer und Visionär Rolf Freitag erwirbt die Villa Belvedere und renoviert sie. Er bringt den Olivenhain auf Vordermann und setzt von Anfang an auf Bio: Nach drei Jahren Umstellung erhält er schon 2003 das Bio-Gütesiegel. 2013 schafft er eine moderne Mori-Ölmühle an, um Öl auf höchstem Niveau zu produzieren."),
             ("2024", "Ein neues Kapitel", "Ralph und Christina Striewski kaufen die Villa Belvedere und ihren Olivenhain – zusammen mit der Azienda Agricola Villa Belvedere di Corliano, der Bio-Zertifizierung und der eigenen Ölmühle."),
         ]),
         "section--cream", label="cronologia")
@@ -136,7 +136,7 @@ CONTE = (
           "gepresst wurde. Das Öl ruhte in Tonkrügen; ein Teil ging an den Grafen, der Rest blieb der Familie auf dem "
           "Hof – das ganze Jahr über Nahrung, Medizin und Licht.</p>"
           "<p>1964 endete die Halbpacht in Belvedere, und die Mezzadri verließen das Haus. Nach Jahren mit unklaren "
-          "Besitzverhältnissen kaufte Rolf Freitag 1987 das Anwesen, restaurierte es sorgfältig und machte den "
+          "Besitzverhältnissen kaufte Rolf Freitag 1986 das Anwesen, restaurierte es sorgfältig und machte den "
           "Olivenhain wieder produktiv. Von ihm haben wir 2024 nicht nur die Villa Belvedere und den Olivenhain übernommen, sondern auch "
           "die Azienda Agricola Villa Belvedere di Corliano mit Bio-Zertifizierung und <strong>eigener Ölmühle</strong>.</p>"
           "<p>Deshalb findet heute der gesamte Weg – von der Ernte bis in die Flasche – bei uns auf dem Grundstück statt.</p>"
@@ -309,7 +309,7 @@ FORM = {
     "name": "Vor- und Nachname", "email": "E-Mail", "topic": "Thema",
     "topics": ["Informationen zum Öl", "Vom neuen Öl erfahren", "Geschichte der Villa", "Besuch im Olivenhain", "Presse und Medien", "Sonstiges"],
     "message": "Nachricht",
-    "news": "Ja, schreibt mir eine E-Mail, wenn es Neuigkeiten zum neuen Öl gibt. Meine Einwilligung kann ich jederzeit widerrufen.",
+    "news": "Ja, schreibt mir einmalig eine E-Mail, sobald das Öl der nächsten Ernte abgefüllt ist. Meine Einwilligung kann ich jederzeit widerrufen.",
     "privacy": "Was mit deinen Angaben geschieht, steht in unserer {link}.", "newtab": "(öffnet in neuem Tab)",
     "privacy_link": "Datenschutzerklärung", "send": "Nachricht senden", "required": "Pflichtfelder",
     "ok": "Vielen Dank! Deine Nachricht wurde gesendet. Wir melden uns so bald wie möglich.",
@@ -388,11 +388,11 @@ PRIVACY_PAGE = section(
       "<p>Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an der Beantwortung von Anfragen); soweit deine Anfrage auf den Abschluss eines Vertrags gerichtet ist, zusätzlich Art. 6 Abs. 1 lit. b DSGVO. Die Daten werden gelöscht, sobald "
       "deine Anfrage erledigt ist, sofern keine gesetzlichen Aufbewahrungspflichten bestehen.</p>"
       "<p><strong>Nachricht zum neuen Öl:</strong> Wenn du im Formular das Thema „Vom neuen Öl erfahren“ wählst und das "
-      "Kästchen dafür ankreuzt, speichern wir deine E-Mail-Adresse, deinen Namen (falls angegeben) und den Zeitpunkt deiner Einwilligung, um dich per E-Mail "
-      "über das neue Öl von Belvedere zu informieren. Rechtsgrundlage ist deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO). "
+      "Kästchen dafür ankreuzt, speichern wir deine E-Mail-Adresse, deinen Namen (falls angegeben) und den Zeitpunkt deiner Einwilligung, um dir "
+      "einmalig per E-Mail mitzuteilen, dass das Öl der nächsten Ernte abgefüllt ist. Mehr schicken wir nicht. Rechtsgrundlage ist deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO). "
       "Sie ist freiwillig, und du kannst sie jederzeit widerrufen: Eine kurze E-Mail an "
-      f"{L['email']} genügt. Die Rechtmäßigkeit der Verarbeitung bis zum Widerruf bleibt davon unberührt. Wir speichern "
-      "diese Angaben bis zu deinem Widerruf und geben sie nicht zu Werbezwecken weiter.</p>"
+      f"{L['email']} genügt. Die Rechtmäßigkeit der Verarbeitung bis zum Widerruf bleibt davon unberührt. Nach dieser einen "
+      "Nachricht löschen wir die Angaben, bei einem Widerruf schon vorher. Wir geben sie nicht zu Werbezwecken weiter.</p>"
     + "<h2>6. Kontakt per E-Mail oder Telefon</h2><p>Wenn du uns per E-Mail oder Telefon kontaktierst, verarbeiten "
       "wir deine Angaben nur zur Bearbeitung deiner Anfrage (Art. 6 Abs. 1 lit. b und f DSGVO) und löschen sie, "
       "sobald sie nicht mehr erforderlich sind.</p>"
@@ -415,8 +415,8 @@ PAGES = {
     "home": {
         "badge": 'Olio nuovo · Ernte 2026',
         "title": "Villa Belvedere – natives Bio-Olivenöl extra vom Monte Pisano",
-        "description": "Villa Belvedere: altes Bauernhaus am Monte Pisano seit 1536. Biologisches Olivenöl extra "
-                       "vergine mit vielen Polyphenolen – Geschichte, Olivenhain und Ölbauern.",
+        "description": "Villa Belvedere: altes Bauernhaus am Monte Pisano seit 1536. Biologisches natives Olivenöl extra, "
+                       "378 mg/kg Gesamtpolyphenole (Ernte 2026) – Geschichte, Olivenhain und Ölbauern.",
         "h1": "Diese uralten Bäume haben uns gesucht.",
         "lead": "2.320 Olivenbäume am Monte Pisano, manche rund 300 Jahre alt. Rund 450 haben wir aus dem Tiefschlaf geweckt.",
         "text": "Mezzadri haben die ersten Bäume um 1735 gepflanzt. 2026 gaben uns die wachen Bäume 380 Liter natives Olivenöl extra: fruchtig, mit Zitrus, frischem Gras und Artischocke.",
@@ -441,10 +441,10 @@ PAGES = {
     "energia": {
         "badge": 'Olio nuovo · Ernte 2026',
         "title": "Öl, Energie des Lebens – Bio-Olivenöl und Polyphenole",
-        "description": "Was ein biologisches natives Olivenöl extra mit hohem Polyphenolgehalt ausmacht: Kennwerte, "
+        "description": "Was ein biologisches natives Olivenöl extra mit 378 mg/kg Gesamtpolyphenolen (Ernte 2026) ausmacht: Kennwerte, "
                        "Oleocanthal, Hydroxytyrosol, frühe Ernte, Verkostung und Lagerung.",
         "h1": "Öl, Energie des Lebens", "nav": "Öl, Energie des Lebens", "kicker": "Bio · nativ extra",
-        "lead": "Bitter, scharf, duftend: alles Wissenswerte über ein biologisches natives Olivenöl extra mit vielen Polyphenolen.",
+        "lead": "Bitter, scharf, duftend: alles Wissenswerte über ein biologisches natives Olivenöl extra mit 378 mg/kg Gesamtpolyphenolen (Ernte 2026).",
         "hero": "olio-versato-2026", "hero_alt": "Olivenöl der Villa Belvedere fließt auf einen weißen Teller",
         "schema": "Article",
         "images": ["olio-versato-2026", "ulivo-olive-mature-2026", "raccolta-2026-reti"],

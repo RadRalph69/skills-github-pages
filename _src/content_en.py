@@ -68,7 +68,7 @@ HOME = (
             ("conte", "corliano-frantoio-1901", "Historic photograph of the Corliano olive mill, 1901", "The Count’s Oil",
              "Almost five hundred years of history: the Counts della Seta, the mezzadri, the lunette and the Villa’s rebirth."),
             ("energia", "olio-versato-2026", "Green-gold olive oil pouring from a Villa Belvedere bottle onto a white plate", "Oil, Energy of Life",
-             "What makes an organic, polyphenol-rich extra virgin olive oil special – explained simply."),
+             "What makes an organic extra virgin olive oil with 378 mg/kg total polyphenols (2026 harvest) special – explained simply."),
             ("olivicoltori", "ralph-christina-collina", "Ralph and Christina Striewski on a stone wall, with the olive-covered hill behind them", "The Olive Growers",
              "Ralph and Christina Striewski: at Belvedere since 2024, with their hands in the soil and their eyes on the trees."),
         ], MORE), label="storie")
@@ -109,8 +109,8 @@ CONTE = (
             ('18th–20th c.', 'The age of sharecropping', 'The harvest is split in half between landowner and farming family. Up to three generations live in the house, knowing every farm and every tree by name.'),
             ('1865 – 1892', 'An award-winning oil', 'The oil of the Tenuta Agostini Venerosi della Seta di Corliano receives awards at exhibitions in Europe and America – among them Vienna, Philadelphia, Liverpool and Palermo.'),
             ("1964", "The end of an era", "The lands of Count Agostini Fantini Venerosi della Seta pass to a Sardinian building contractor – except for Villa di Corliano at the foot of Monte Pisano, directly below Belvedere. The mezzadri leave Belvedere."),
-            ("1964 – 1987", "Uncertain years", "Years of unclear ownership follow, during which the olive grove is no longer tended as it once was."),
-            ("1987", "Rebirth", "Munich entrepreneur and visionary Rolf Freitag acquires Villa Belvedere and renovates it. He restores the olive grove and commits to organic farming from the start: after a three-year conversion he is awarded organic certification as early as 2003. In 2013 he installs a modern Mori olive mill to produce oil of the very highest quality."),
+            ("1964 – 1986", "Uncertain years", "Years of unclear ownership follow, during which the olive grove is no longer tended as it once was."),
+            ("1986", "Rebirth", "Munich entrepreneur and visionary Rolf Freitag acquires Villa Belvedere and renovates it. He restores the olive grove and commits to organic farming from the start: after a three-year conversion he is awarded organic certification as early as 2003. In 2013 he installs a modern Mori olive mill to produce oil of the very highest quality."),
             ("2024", "A new chapter", "Ralph and Christina Striewski buy Villa Belvedere and its olive grove, together with the Azienda Agricola Villa Belvedere di Corliano, its organic certification and its own olive mill."),
         ]),
         "section--cream", label="cronologia")
@@ -136,7 +136,7 @@ CONTE = (
           "in terracotta jars; part of it went to the Count, the rest stayed with the farm family – all year round it "
           "was food, medicine and light.</p>"
           "<p>In 1964 sharecropping at Belvedere came to an end and the mezzadri left the house. After years of unclear ownership, Rolf "
-          "Freitag bought the estate in 1987, restored it carefully and brought the olive grove back into production. "
+          "Freitag bought the estate in 1986, restored it carefully and brought the olive grove back into production. "
           "In 2024 we took over from him not only Villa Belvedere and its grove, but also the Azienda Agricola Villa Belvedere "
           "di Corliano, with its organic certification and <strong>its own olive mill</strong>.</p>"
           "<p>That is why today the whole process – from harvest to bottle – takes place right here on our estate.</p>"
@@ -302,7 +302,7 @@ FORM = {
     "name": "Full name", "email": "Email", "topic": "Subject",
     "topics": ["About the oil", "News about the new oil", "History of the Villa", "Visiting the olive grove", "Press and media", "Other"],
     "message": "Message",
-    "news": "Yes, please email me when there is news about the new oil. I can withdraw my consent at any time.",
+    "news": "Yes, email me once when the oil from the next harvest has been bottled. I can withdraw my consent at any time.",
     "privacy": "What happens to your details is explained in our {link}.", "newtab": "(opens in a new tab)",
     "privacy_link": "privacy policy", "send": "Send message", "required": "Required fields",
     "ok": "Thank you! Your message has been sent. We will get back to you as soon as possible.",
@@ -375,10 +375,10 @@ PRIVACY_PAGE = section(
       "<p>Legal basis: Art. 6(1)(f) GDPR (legitimate interest in answering enquiries); where your enquiry relates to entering into a contract, also Art. 6(1)(b) GDPR. The data is deleted once your enquiry has been dealt with, unless statutory retention "
       "obligations apply.</p>"
       "<p><strong>News about the new oil:</strong> if you choose the subject “News about the new oil” in the form and tick the "
-      "corresponding box, we store your email address, your name (if given) and the time of your consent in order to email you about the new oil from "
-      "Belvedere. The legal basis is your consent (Art. 6(1)(a) GDPR). It is voluntary and you can withdraw it at any time: "
-      f"a short email to {L['email']} is enough. Withdrawal does not affect the lawfulness of processing before it. We keep "
-      "this data until you withdraw your consent and do not pass it on for advertising purposes.</p>"
+      "corresponding box, we store your email address, your name (if given) and the time of your consent in order to email you "
+      "once when the oil from the next harvest has been bottled. We send nothing else. The legal basis is your consent (Art. 6(1)(a) GDPR). It is voluntary and you can withdraw it at any time: "
+      f"a short email to {L['email']} is enough. Withdrawal does not affect the lawfulness of processing before it. After that one email "
+      "we delete the data, or earlier if you withdraw your consent. We do not pass it on for advertising purposes.</p>"
     + "<h2>6. Contact by email or phone</h2><p>If you contact us by email or phone, we process your details only to "
       "handle your enquiry (Art. 6(1)(b) and (f) GDPR) and delete them when they are no longer needed.</p>"
     + "<h2>7. Cookies and local storage</h2><p>This website sets no cookies and stores no information on your device – the GoatCounter statistics work without them too. "
@@ -401,8 +401,8 @@ PAGES = {
     "home": {
         "badge": 'Olio nuovo · 2026 harvest',
         "title": "Villa Belvedere – Organic Extra Virgin Olive Oil from Monte Pisano",
-        "description": "Villa Belvedere: an old farmhouse on Monte Pisano since 1536. Organic extra virgin olive oil rich "
-                       "in polyphenols – history, olive grove and olive growers.",
+        "description": "Villa Belvedere: an old farmhouse on Monte Pisano since 1536. Organic extra virgin olive oil, "
+                       "378 mg/kg total polyphenols (2026 harvest) – history, olive grove and olive growers.",
         "h1": "These ancient trees found us.",
         "lead": "2,320 olive trees on Monte Pisano, some around 300 years old. We have woken around 450 of them from a deep sleep.",
         "text": "Mezzadri planted the first trees around 1735. In 2026 the awakened trees gave us 380 litres of extra virgin olive oil: fruity, with citrus, freshly cut grass and artichoke.",
@@ -427,10 +427,10 @@ PAGES = {
     "energia": {
         "badge": 'Olio nuovo · 2026 harvest',
         "title": "Oil, Energy of Life – Organic Olive Oil and Polyphenols",
-        "description": "What makes an organic extra virgin olive oil rich in polyphenols: legal parameters, oleocanthal, "
+        "description": "What makes an organic extra virgin olive oil with 378 mg/kg total polyphenols (2026 harvest): legal parameters, oleocanthal, "
                        "hydroxytyrosol, early harvest, tasting and storage.",
         "h1": "Oil, Energy of Life", "nav": "Oil, Energy of Life", "kicker": "Organic extra virgin",
-        "lead": "Bitter, pungent, fragrant: everything worth knowing about an organic, polyphenol-rich extra virgin olive oil.",
+        "lead": "Bitter, pungent, fragrant: everything worth knowing about an organic extra virgin olive oil with 378 mg/kg total polyphenols (2026 harvest).",
         "hero": "olio-versato-2026", "hero_alt": "Villa Belvedere olive oil pouring onto a white plate",
         "schema": "Article",
         "images": ["olio-versato-2026", "ulivo-olive-mature-2026", "raccolta-2026-reti"],
