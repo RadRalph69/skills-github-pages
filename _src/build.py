@@ -125,6 +125,36 @@ def csp():
             "base-uri 'self'; object-src 'none'; upgrade-insecure-requests")
 
 
+def htaccess():
+    """Regeln für den Hostinger-Server (LiteSpeed/Apache). Hostinger kopiert das ganze Repository
+    nach public_html; interne Ordner werden deshalb hier gesperrt."""
+    host = urlparse(SITE_URL).netloc
+    return f"""# Villa Belvedere – Server-Regeln für Hostinger. Erzeugt von _src/build.py, nicht von Hand ändern.
+Options -Indexes
+ErrorDocument 404 /404.html
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+# Quelltext, Originalfotos und Projektnotizen gehören nicht auf die Website
+RewriteRule ^(?:_src|\\.claude|\\.git|\\.github)(?:/|$) - [F,L]
+RewriteRule ^(?:README\\.md|LICENSE|_config\\.yml|CNAME|\\.gitignore|\\.htaccess)$ - [F,L]
+# Immer die Adresse ohne www (https erzwingt Hostinger über „HTTPS erzwingen“ in hPanel)
+RewriteCond %{{HTTP_HOST}} ^www\\.(.+)$ [NC]
+RewriteRule ^ https://{host}%{{REQUEST_URI}} [R=301,L,NE]
+</IfModule>
+
+<IfModule mod_headers.c>
+# HSTS zunächst nur 5 Minuten; nach erfolgreichem Test verlängern
+Header always set Strict-Transport-Security "max-age=300"
+Header always set X-Content-Type-Options "nosniff"
+Header always set Referrer-Policy "strict-origin-when-cross-origin"
+Header always set X-Frame-Options "SAMEORIGIN"
+Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=(), usb=()"
+Header always set Content-Security-Policy "{csp()}; frame-ancestors 'self'"
+</IfModule>
+"""
+
+
 def json_ld(lang, key, page):
     ui = CONTENT[lang].UI
     org = {
@@ -422,6 +452,7 @@ def main():
             count += 1
     write("404.html", page_404())
     write("sitemap.xml", sitemap_xml())
+    write(".htaccess", htaccess())
     write("robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {SITE_URL}/sitemap.xml\n")
     write("site.webmanifest", json.dumps({
         "name": f"{BRAND} – Olio extravergine del Monte Pisano", "short_name": BRAND,

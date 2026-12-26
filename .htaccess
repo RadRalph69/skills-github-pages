@@ -1,0 +1,23 @@
+# Villa Belvedere – Server-Regeln für Hostinger. Erzeugt von _src/build.py, nicht von Hand ändern.
+Options -Indexes
+ErrorDocument 404 /404.html
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+# Quelltext, Originalfotos und Projektnotizen gehören nicht auf die Website
+RewriteRule ^(?:_src|\.claude|\.git|\.github)(?:/|$) - [F,L]
+RewriteRule ^(?:README\.md|LICENSE|_config\.yml|CNAME|\.gitignore|\.htaccess)$ - [F,L]
+# Immer die Adresse ohne www (https erzwingt Hostinger über „HTTPS erzwingen“ in hPanel)
+RewriteCond %{HTTP_HOST} ^www\.(.+)$ [NC]
+RewriteRule ^ https://belvedere-oliveoil.com%{REQUEST_URI} [R=301,L,NE]
+</IfModule>
+
+<IfModule mod_headers.c>
+# HSTS zunächst nur 5 Minuten; nach erfolgreichem Test verlängern
+Header always set Strict-Transport-Security "max-age=300"
+Header always set X-Content-Type-Options "nosniff"
+Header always set Referrer-Policy "strict-origin-when-cross-origin"
+Header always set X-Frame-Options "SAMEORIGIN"
+Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=(), usb=()"
+Header always set Content-Security-Policy "default-src 'self'; img-src 'self' data: https://belvedere-oliveoil.goatcounter.com; style-src 'self'; font-src 'self'; script-src 'self'; connect-src 'self' https://formspree.io https://belvedere-oliveoil.goatcounter.com; form-action 'self' https://formspree.io; base-uri 'self'; object-src 'none'; upgrade-insecure-requests; frame-ancestors 'self'"
+</IfModule>
