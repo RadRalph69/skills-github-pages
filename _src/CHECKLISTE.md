@@ -1,6 +1,6 @@
 # Checkliste: Website und Social Media – Villa Belvedere
 
-Stand: 29. November 2026 · Zuständig: Ralph (R), Christina (C), Claude (KI = Textvorschläge, Einbau in die Website)
+Stand: 26. Dezember 2026 · Zuständig: Ralph (R), Christina (C), Claude (KI = Textvorschläge, Einbau in die Website)
 
 Abhaken: `[ ]` durch `[x]` ersetzen. Diese Datei liegt unter `_src/CHECKLISTE.md` und erscheint nicht auf der Website.
 
@@ -130,6 +130,37 @@ Auf der Seite „Die Ölbauern“ gibt es sechs Kalenderabschnitte. Zu jedem kom
 2. Text: KI liefert Vorschlag in IT/DE/EN mit Hashtags
 3. Freigeben, posten (R/C)
 4. Beste Bilder zusätzlich in `_src/fotos/` hochladen, damit sie auf die Website kommen
+
+---
+
+## 7. Offene Punkte aus dem Website-Gutachten (Dezember 2026)
+
+### Treffen mit Nico Baroni (Anfang Januar 2027)
+Zur Vorbereitung. Nach dem Treffen trägt KI die Werte auf „Öl, Energie des Lebens“ ein; die Zeilen „folgt“ verschwinden.
+- [ ] **K232** für die Probe der Ernte 2026 (Grenzwert nativ extra ≤ 2,50)
+- [ ] **K270** (Grenzwert ≤ 0,22)
+- [ ] **Panelverkostung:** Median der Fehler (muss 0 sein) und Median der Fruchtigkeit (muss über 0 liegen)
+- [ ] **Hydroxytyrosol und Derivate** (mg je 20 g Öl): entscheidet, ob wir die zugelassene Gesundheitsangabe nach VO (EU) 432/2012 verwenden dürfen (ab 5 mg je 20 g)
+- [ ] **Vollständiger Prüfbericht als PDF**, damit wir ihn auf Anfrage verschicken können
+- [ ] Danach (KI): Werte eintragen, Gesundheitsangabe neu bewerten und Ralph zur Freigabe vorlegen
+
+### Bio-Zertifikat (zusammen mit dem Bescheid vom QC-Panel)
+- [ ] (R) Klären, ob das Zertifikat von Q Certificazioni (IT-BIO-014) für die Ernte 2026 auf unseren Betrieb läuft und Pressung und Abfüllung abdeckt
+- [ ] (R) Sobald der Bescheid vom QC-Panel da ist: beide Dokumente an KI geben
+- [ ] (KI) Urkunde als PDF auf der Website veröffentlichen (Impressum bei „Öko-Kontrollstelle“ und Seite „Öl, Energie des Lebens“)
+
+### Marken sichern
+- [ ] (R) Vor dem Etikettendruck prüfen lassen, ob „Villa Belvedere“, „Öl des Grafen“ / „Olio del Conte“ als Marke frei sind (DPMA, EUIPO, UIBM; Klasse 29 Speiseöle)
+- [ ] (R) Mit Anwalt oder Patentanwalt entscheiden, ob wir eine Marke anmelden (z. B. Unionsmarke beim EUIPO)
+- [ ] (KI) Nach einer Eintragung: Markenhinweis ins Impressum
+
+### Datenschutz
+- [ ] (R) **Formspree-Support fragen:** Gibt es einen Auftragsverarbeitungsvertrag (Data Processing Agreement, DPA) nach Art. 28 DSGVO, wie schließen wir ihn ab, auf welcher Grundlage gehen die Daten in die USA (Standardvertragsklauseln oder Data Privacy Framework) und wie lange speichert Formspree die Einsendungen? Antwort an KI geben, dann wird Punkt 5 der Datenschutzerklärung angepasst.
+- [ ] (R) **Auftragsverarbeitungsvertrag mit Hostinger** bestätigen (in hPanel oder in den AGB) und die Adresse der Hostinger-Datenschutzerklärung prüfen; danach ergänzt KI Punkt 3.
+- [ ] (R) **Nachricht zum neuen Öl:** Wenn das Öl der nächsten Ernte abgefüllt ist, allen mit Haken die eine E-Mail schicken. Danach die Adressen löschen, auch die Einsendungen bei Formspree und im Postfach. So steht es in der Datenschutzerklärung.
+
+### Technik
+- [ ] (KI) HSTS in der `.htaccess` von 5 Minuten auf ein Jahr verlängern, wenn die Seite ein paar Tage ohne Probleme läuft
 
 ---
 

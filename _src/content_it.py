@@ -68,7 +68,7 @@ HOME = (
             ("conte", "corliano-frantoio-1901", "Fotografia storica del frantoio di Corliano, 1901", "L’Olio del Conte",
              "Quasi cinquecento anni di storia: i conti della Seta, i mezzadri, le lunette e la rinascita della Villa."),
             ("energia", "olio-versato-2026", "Olio extravergine verde-oro versato da una bottiglia di Villa Belvedere su un piatto bianco", "Olio, Energia della Vita",
-             "Che cosa rende speciale un extravergine biologico ricco di polifenoli – spiegato con semplicità."),
+             "Che cosa rende speciale un extravergine biologico con 378 mg/kg di polifenoli totali (raccolto 2026) – spiegato con semplicità."),
             ("olivicoltori", "ralph-christina-collina", "Ralph e Christina Striewski seduti su un muretto, sullo sfondo la collina con gli olivi", "Gli Olivicoltori",
              "Ralph e Christina Striewski: dal 2024 a Belvedere, con le mani nella terra e lo sguardo sugli olivi."),
         ], MORE), label="storie")
@@ -110,8 +110,8 @@ CONTE = (
             ('XVIII–XX sec.', 'Il tempo della mezzadria', 'Il raccolto si divide a metà tra il proprietario e la famiglia colonica. In casa vivono fino a tre generazioni, che conoscono ogni podere e albero per nome.'),
             ('1865 – 1892', 'Un olio premiato', 'L’olio della Tenuta Agostini Venerosi della Seta di Corliano viene premiato a esposizioni in Europa e in America – tra le altre a Vienna, Filadelfia, Liverpool e Palermo.'),
             ("1964", "La fine di un’epoca", "I terreni del conte Agostini Fantini Venerosi della Seta passano a un imprenditore edile sardo – a eccezione della Villa di Corliano, ai piedi del Monte Pisano, proprio sotto Belvedere. I mezzadri lasciano Belvedere."),
-            ("1964 – 1987", "Anni incerti", "Seguono anni di proprietà poco chiare, in cui l’oliveto non viene più curato come un tempo."),
-            ("1987", "La rinascita", "L’imprenditore e visionario monacense Rolf Freitag acquista Villa Belvedere e la ristruttura. Rimette in sesto l’oliveto e punta fin dall’inizio sul biologico: dopo tre anni di conversione ottiene già nel 2003 la certificazione biologica. Nel 2013 acquista un moderno frantoio Mori per produrre olio di altissima qualità."),
+            ("1964 – 1986", "Anni incerti", "Seguono anni di proprietà poco chiare, in cui l’oliveto non viene più curato come un tempo."),
+            ("1986", "La rinascita", "L’imprenditore e visionario monacense Rolf Freitag acquista Villa Belvedere e la ristruttura. Rimette in sesto l’oliveto e punta fin dall’inizio sul biologico: dopo tre anni di conversione ottiene già nel 2003 la certificazione biologica. Nel 2013 acquista un moderno frantoio Mori per produrre olio di altissima qualità."),
             ("2024", "Una nuova stagione", "Ralph e Christina Striewski acquistano Villa Belvedere e il suo oliveto, insieme all’Azienda Agricola Villa Belvedere di Corliano, alla certificazione biologica e al frantoio aziendale."),
         ]),
         "section--cream", label="cronologia")
@@ -135,7 +135,7 @@ CONTE = (
           "ambiente in pietra dove una macina di granito riduceva i frutti in pasta, che veniva pressata nei fiscoli. "
           "L’olio riposava negli orci di terracotta; una parte andava al conte, il resto restava alla famiglia del "
           "podere – per tutto l’anno era cibo, medicina e luce.</p>"
-          "<p>Nel 1964 la mezzadria a Belvedere finì e i mezzadri lasciarono la casa. Dopo anni incerti, nel 1987 Rolf Freitag "
+          "<p>Nel 1964 la mezzadria a Belvedere finì e i mezzadri lasciarono la casa. Dopo anni incerti, nel 1986 Rolf Freitag "
           "acquistò la proprietà, la restaurò con cura e riportò l’oliveto alla produzione. Da lui abbiamo rilevato nel 2024 non solo Villa Belvedere e l’oliveto, ma anche l’Azienda Agricola Villa Belvedere di Corliano, con la "
           "certificazione biologica e un <strong>frantoio proprio</strong>.</p>"
           "<p>Per questo oggi tutto il percorso – dalla raccolta alla bottiglia – si svolge qui, sul nostro podere.</p>"
@@ -306,7 +306,7 @@ FORM = {
     "name": "Nome e cognome", "email": "E-mail", "topic": "Argomento",
     "topics": ["Informazioni sull’olio", "Notizie sull’olio nuovo", "Storia della Villa", "Visita all’oliveto", "Stampa e media", "Altro"],
     "message": "Messaggio",
-    "news": "Sì, scrivetemi un’e-mail quando ci sono novità sull’olio nuovo. Posso revocare il consenso in qualsiasi momento.",
+    "news": "Sì, scrivetemi una sola e-mail quando l’olio del prossimo raccolto sarà imbottigliato. Posso revocare il consenso in qualsiasi momento.",
     "privacy": "Cosa succede ai tuoi dati lo trovi nella nostra {link}.", "newtab": "(si apre in una nuova scheda)",
     "privacy_link": "informativa sulla privacy", "send": "Invia messaggio", "required": "Campi obbligatori",
     "ok": "Grazie! Il tuo messaggio è stato inviato. Ti risponderemo al più presto.",
@@ -382,10 +382,10 @@ PRIVACY_PAGE = section(
       "<p>Base giuridica: art. 6, par. 1, lett. f) GDPR (legittimo interesse a rispondere alle richieste); se la richiesta riguarda la conclusione di un contratto, anche art. 6, par. 1, lett. b) GDPR. I dati vengono cancellati quando la richiesta è "
       "evasa, salvo obblighi di conservazione previsti dalla legge.</p>"
       "<p><strong>Notizie sull’olio nuovo:</strong> se nel modulo scegli l’argomento «Notizie sull’olio nuovo» e spunti la "
-      "relativa casella, conserviamo il tuo indirizzo e-mail, il tuo nome (se indicato) e il momento del consenso per informarti via e-mail "
-      "sull’olio nuovo di Belvedere. La base giuridica è il tuo consenso (art. 6, par. 1, lett. a) GDPR). Il consenso è "
+      "relativa casella, conserviamo il tuo indirizzo e-mail, il tuo nome (se indicato) e il momento del consenso per scriverti "
+      "una sola e-mail quando l’olio del prossimo raccolto sarà imbottigliato. Non ti mandiamo altro. La base giuridica è il tuo consenso (art. 6, par. 1, lett. a) GDPR). Il consenso è "
       f"facoltativo e puoi revocarlo in qualsiasi momento: basta una breve e-mail a {L['email']}. La revoca non pregiudica "
-      "la liceità del trattamento effettuato in precedenza. Conserviamo questi dati fino alla revoca e non li cediamo a terzi "
+      "la liceità del trattamento effettuato in precedenza. Dopo quell’unica e-mail cancelliamo i dati, in caso di revoca anche prima. Non li cediamo a terzi "
       "per scopi pubblicitari.</p>"
     + "<h2>6. Contatto via e-mail o telefono</h2><p>Se ci contatti via e-mail o telefono, trattiamo i tuoi dati "
       "solo per rispondere alla richiesta (art. 6, par. 1, lett. b) e f) GDPR) e li cancelliamo quando non sono "
@@ -411,7 +411,7 @@ PAGES = {
         "badge": 'Olio nuovo · Raccolta 2026',
         "title": "Villa Belvedere – Olio extravergine d’oliva biologico del Monte Pisano",
         "description": "Villa Belvedere: antica casa colonica sul Monte Pisano dal 1536. Olio extravergine d’oliva "
-                       "biologico ricco di polifenoli, storia, oliveto e olivicoltori.",
+                       "biologico, 378 mg/kg di polifenoli totali (raccolto 2026), storia, oliveto e olivicoltori.",
         "h1": "Questi alberi secolari ci hanno cercati.",
         "lead": "2.320 olivi sul Monte Pisano, alcuni di circa 300 anni. Circa 450 li abbiamo risvegliati da un sonno profondo.",
         "text": "I mezzadri piantarono i primi alberi intorno al 1735. Nel 2026 gli alberi risvegliati ci hanno dato 380 litri di olio extravergine: fruttato, con note di agrumi, erba appena tagliata e carciofo.",
@@ -436,10 +436,10 @@ PAGES = {
     "energia": {
         "badge": 'Olio nuovo · Raccolta 2026',
         "title": "Olio, Energia della Vita – extravergine bio e polifenoli",
-        "description": "Cosa rende speciale un extravergine biologico ricco di polifenoli: parametri, oleocantale, "
+        "description": "Cosa rende speciale un extravergine biologico con 378 mg/kg di polifenoli totali (raccolto 2026): parametri, oleocantale, "
                        "idrossitirosolo, raccolta precoce, assaggio e conservazione.",
         "h1": "Olio, Energia della Vita", "nav": "Olio, Energia della Vita", "kicker": "Extravergine biologico",
-        "lead": "Amaro, piccante, profumato: tutto quello che c’è da sapere su un extravergine biologico ricco di polifenoli.",
+        "lead": "Amaro, piccante, profumato: tutto quello che c’è da sapere su un extravergine biologico con 378 mg/kg di polifenoli totali (raccolto 2026).",
         "hero": "olio-versato-2026", "hero_alt": "Olio extravergine di Villa Belvedere versato su un piatto bianco",
         "schema": "Article",
         "images": ["olio-versato-2026", "ulivo-olive-mature-2026", "raccolta-2026-reti"],

@@ -23,7 +23,7 @@ FORM_PROVIDER = {
 # Angaben für Impressum / Note legali / Datenschutz
 LEGAL = {
     "company": "Azienda Agricola Villa Belvedere di Corliano",
-    "owner": "Ralph Striewski",
+    "owner": "Ralph Martin Striewski",
     "legal_form": "Impresa individuale",
     "street": "Via Statale Abetone 56A",
     "zip_city": "56017 San Giuliano Terme (PI)",
@@ -35,7 +35,7 @@ LEGAL = {
     "tax_code": "STRRPH58M25Z401Y",
     "rea": "REA PI-265308",
     "register": "Registro delle Imprese – CCIAA Toscana Nord-Ovest / Pisa",
-    "content_responsible": "Ralph Striewski",
+    "content_responsible": "Ralph Martin Striewski",
     "bio_body": "Q Certificazioni S.r.l.",
     "bio_code": "IT-BIO-014",
     "bio_origin": "Agricoltura Italia",
