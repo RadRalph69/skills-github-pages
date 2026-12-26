@@ -13,7 +13,7 @@ UI = {
     "nav": {"home": "Home", "conte": "Öl des Grafen", "energia": "Öl, Energie des Lebens",
             "olivicoltori": "Die Ölbauern", "contatti": "Kontakt", "legal": "Impressum",
             "privacy": "Datenschutz", "sitemap": "Sitemap"},
-    "footer_claim": "Biologisches Olivenöl extra vergine aus den Olivenhainen des Monte Pisano, wo die Mezzadri um 1735 begannen, Olivenbäume zu pflanzen. Von der Ernte bis in die Flasche – alles auf unserem Hof.",
+    "footer_claim": "Biologisches natives Olivenöl extra aus den Olivenhainen des Monte Pisano, wo die Mezzadri um 1735 begannen, Olivenbäume zu pflanzen. Von der Ernte bis in die Flasche – alles auf unserem Hof.",
     "vat": "USt-IdNr. (P. IVA)",
     "footer_nav": "Seiten",
     "footer_legal": "Rechtliches",
@@ -58,7 +58,7 @@ HOME = (
             "Sonnenuntergang in unserem Garten, mit Blick über die Ebene von Pisa bis zum Meer")),
         "section--cream", label="intro")
     + '<section class="facts-band" aria-label="Villa Belvedere in Zahlen"><div class="wrap">'
-    + facts([("1536", "Gründungsjahr des Hofes"), ("2.320", "Olivenbäume auf Trockenmauer-Terrassen"),
+    + facts([("1536", "Ursprung des Anwesens"), ("2.320", "Olivenbäume auf Trockenmauer-Terrassen"),
              ("135 m", "Höhe am Monte Pisano"), ("Bio", "zertifizierter ökologischer Anbau")])
     + "</div></section>"
     + section(
@@ -67,14 +67,14 @@ HOME = (
             ("conte", "corliano-frantoio-1901", "Historisches Foto der Ölmühle von Corliano aus dem Jahr 1901", "Öl des Grafen",
              "Fast 500 Jahre Geschichte: die Grafen della Seta, die Mezzadri, die Lunette und die Wiedergeburt der Villa."),
             ("energia", "olio-versato-2026", "Grüngoldenes Olivenöl fließt aus einer Flasche der Villa Belvedere auf einen weißen Teller", "Öl, Energie des Lebens",
-             "Was ein biologisches Olivenöl extra vergine mit vielen Polyphenolen besonders macht – einfach erklärt."),
+             "Was ein biologisches natives Olivenöl extra mit vielen Polyphenolen besonders macht – einfach erklärt."),
             ("olivicoltori", "ralph-christina-collina", "Ralph und Christina Striewski auf einer Steinmauer, im Hintergrund der Hügel mit den Olivenbäumen", "Die Ölbauern",
              "Ralph und Christina Striewski: seit 2024 in Belvedere, mit den Händen in der Erde und dem Blick auf die Bäume."),
         ], MORE), label="storie")
     + section(
         h2("Stimmen zu unserem Öl", "voci", "Bewertungen")
         + '<p class="section-intro">Was Kenner, Freunde und Gäste über unser Öl sagen.</p>'
-        + testimonials([('<p>Eine echte Überraschung ist für mich das Belvedere-Olivenöl von Ralph und Christina Striewski. Da ich mitbekommen habe, mit wieviel Ehrgeiz man hier zur Tat geschritten ist, war meine Erwartung auch an die erste 2026er Ernte schon hoch. Doch sie wurde übertroffen.</p><p>Das Öl ist in Bezug zur Stilistik grundsätzlich fruchtbetont und weist typische Aromanoten auf, die an Zitrus und frisch geschnittenes Gras erinnern. Im Geschmack ist es erstaunlich dicht, mit angenehmer Länge und einer delikaten Schärfe im Nachhall. Auf Anhieb ist den beiden hier ein Top-Olivenöl gelungen. Kompliment!</p>', 'Toni Wallner', 'Dipl.-Sommelier und Weinhändler · <a href="https://falstaff-weinhandel.de/" rel="noopener">falstaff-weinhandel.de</a>', None, None), ('<p>Ich hatte das Vergnügen, dieses native Olivenöl extra zu verkosten, und fand es wirklich ausgezeichnet. Es zeigt eine intensive, umhüllende Fruchtigkeit, geprägt von angenehmen Noten von Artischocke, begleitet von einer mittelstarken Schärfe, gut ausgewogen und harmonisch.</p><p>Am Gaumen ist es weich, rund und ausgewogen, mit einer angenehmen Länge, die seine sensorischen Eigenschaften unterstreicht. Es ist ein Öl, das die Typizität und Identität der toskanischen Landschaft voll zum Ausdruck bringt und die charakteristischen Merkmale der Öle vom Monte Pisano getreu widerspiegelt.</p><p>Ein Erzeugnis von großer Qualität, authentischer Ausdruck seiner Herkunft, das mit seinen Düften und Aromen von der toskanischen Tradition des Olivenanbaus erzählt.</p>', 'Nico Baroni', 'Agronom, Techniker und Experte für native und native extra Olivenöle', 'Aus dem Italienischen übersetzt', None), ('<p>Belvedere hat 2000 Jahre römisch-toskanische Geschichte. Als wir das Anwesen 1986 vom Grafen Agostini übernommen haben, war es ein Dornröschenschloss mit 2500 uralten Olivenbäumen, versteckt unter 10 Meter hohen Brombeerhecken. Nach Wiederherstellung des Olivenhains und Registrierung als Biobetrieb hat sich Belvedere zum Naturparadies entwickelt, mit Blick aufs Meer und auf die Inseln im toskanischen Archipel.</p><p>Das wunderbare Olivenöl von Belvedere hat in den letzten 160 Jahren von Palermo und London bis zur Weltausstellung in Paris 1867 viele Gold- und Silbermedaillen gewonnen. Unsere Familie und die vielen Freunde haben hier vierzig wunderschöne Jahre verbracht. Wir sind glücklich, mit Christina und Ralph Striewski die idealen Nachfolger zur Weiterführung der historischen Azienda gefunden zu haben.</p>', 'Simone und Rolf Freitag', 'Vorbesitzer von Belvedere · Dezember 2026', None, 'rolf-freitag', 'Rolf Freitag')])
+        + testimonials([('<p>Eine echte Überraschung ist für mich das Belvedere-Olivenöl von Ralph und Christina Striewski. Da ich mitbekommen habe, mit wieviel Ehrgeiz man hier zur Tat geschritten ist, war meine Erwartung auch an die erste 2026er Ernte schon hoch. Doch sie wurde übertroffen.</p><p>Das Öl ist in Bezug zur Stilistik grundsätzlich fruchtbetont und weist typische Aromanoten auf, die an Zitrus und frisch geschnittenes Gras erinnern. Im Geschmack ist es erstaunlich dicht, mit angenehmer Länge und einer delikaten Schärfe im Nachhall. Auf Anhieb ist den beiden hier ein Top-Olivenöl gelungen. Kompliment!</p>', 'Toni Wallner', 'Dipl.-Sommelier und Weinhändler · <a href="https://falstaff-weinhandel.de/" rel="noopener">falstaff-weinhandel.de</a>', None, None), ('<p>Ich hatte das Vergnügen, dieses native Olivenöl extra zu verkosten, und fand es wirklich ausgezeichnet. Es zeigt eine intensive, umhüllende Fruchtigkeit, geprägt von angenehmen Noten von Artischocke, begleitet von einer mittelstarken Schärfe, gut ausgewogen und harmonisch.</p><p>Am Gaumen ist es weich, rund und ausgewogen, mit einer angenehmen Länge, die seine sensorischen Eigenschaften unterstreicht. Es ist ein Öl, das die Typizität und Identität der toskanischen Landschaft voll zum Ausdruck bringt und die charakteristischen Merkmale der Öle vom Monte Pisano getreu widerspiegelt.</p><p>Ein Erzeugnis von großer Qualität, authentischer Ausdruck seiner Herkunft, das mit seinen Düften und Aromen von der toskanischen Tradition des Olivenanbaus erzählt.</p>', 'Nico Baroni', 'Agronom, Techniker und Experte für native und native extra Olivenöle', 'Aus dem Italienischen übersetzt', None), ('<p>Belvedere hat 2000 Jahre römisch-toskanische Geschichte. Als wir das Anwesen 1986 vom Grafen Agostini übernommen haben, war es ein Dornröschenschloss mit 2500 uralten Olivenbäumen, versteckt unter 10 Meter hohen Brombeerhecken. Nach Wiederherstellung des Olivenhains und Registrierung als Biobetrieb hat sich Belvedere zum Naturparadies entwickelt, mit Blick aufs Meer und auf die Inseln im toskanischen Archipel.</p><p>Das wunderbare Olivenöl von Belvedere hat in den letzten 160 Jahren von Palermo und London bis zur Weltausstellung in Paris 1867 viele Gold- und Silbermedaillen gewonnen. Unsere Familie und die vielen Freunde haben hier vierzig wunderschöne Jahre verbracht. Wir sind glücklich, mit Christina und Ralph Striewski die idealen Nachfolger zur Weiterführung der historischen Azienda gefunden zu haben.</p>', 'Simone und Rolf Freitag', 'Vorbesitzer von Belvedere · Dezember 2026', 'Die Medaillen erhielt im 19. Jahrhundert das Öl der Tenuta, nicht unser heutiges Öl.', 'rolf-freitag', 'Rolf Freitag')])
         + cta_hint('Möchtest du unser Öl kennenlernen?', 'Schreib uns', 'olio', 'home-stimmen'),
         "section--dark", label="voci")
     + band("oliveto-sera-pianura", "Der Olivenhain der Villa Belvedere im Abendlicht, mit Blick über die Ebene von Pisa bis zum Meer",
@@ -175,19 +175,19 @@ CONTE = (
 
 ENERGIA = (
     section(split(
-        h2("Was ist ein Olivenöl extra vergine?", "evo", "Die Grundlagen")
-        + "<p>Olivenöl extra vergine – auf Deutsch „nativ extra“ – ist der Saft der Olive, gewonnen <strong>ausschließlich "
+        h2("Was ist ein natives Olivenöl extra?", "evo", "Die Grundlagen")
+        + "<p>Natives Olivenöl extra – auf Italienisch „olio extravergine“ – ist der Saft der Olive, gewonnen <strong>ausschließlich "
           "mit mechanischen Verfahren</strong>: Die Oliven werden gewaschen, gemahlen, gerührt und getrennt – ohne "
-          "Lösungsmittel und ohne Raffination. Es ist die höchste Güteklasse, die das EU-Recht kennt.</p>"
-          "<p>Um „extra vergine“ heißen zu dürfen, muss ein Öl genaue chemische Grenzwerte einhalten und die Prüfung "
-          "durch ein Verkostungspanel bestehen: Es braucht eine wahrnehmbare Fruchtigkeit und <strong>keinerlei "
-          "Fehler</strong>.</p>",
+          "Lösungsmittel und ohne Raffination. Das EU-Recht unterscheidet mehrere Güteklassen für Olivenöl; „nativ extra“ ist die oberste.</p>"
+          "<p>Das gilt für jedes Öl dieser Kategorie: Um „nativ extra“ heißen zu dürfen, muss es genaue chemische Grenzwerte einhalten und die Prüfung "
+          "durch ein Verkostungspanel bestehen. Vorgeschrieben sind eine wahrnehmbare Fruchtigkeit und <strong>keine "
+          "sensorischen Fehler</strong>.</p>",
         fig("olio-versato-2026", "Grüngoldenes Olivenöl fließt aus einer Flasche auf einen weißen Teller", "Die grüngoldene Farbe unseres neuen Öls 2026")),
         label="evo")
     + section(
         h2("Die gesetzlichen Kennwerte", "parametri")
-        + table("Grenzwerte für die Kategorie extra vergine (Delegierte Verordnung (EU) 2022/2104) und Werte unseres Öls",
-                ["Parameter", "Grenzwert extra vergine", "Unser Öl 2026"],
+        + table("Ausgewählte Analysewerte der Probe Ernte 2026 und Grenzwerte für die Kategorie „nativ extra“ (Delegierte Verordnung (EU) 2022/2104)",
+                ["Parameter", "Grenzwert nativ extra", "Probe Ernte 2026"],
                 [["Freie Säure (Ölsäure)", "≤ 0,80 %", "0,35 %"],
                  ["Peroxidzahl", "≤ 20 mEq O₂/kg", "7,6 mEq O₂/kg"],
                  ["K232", "≤ 2,50", "<span class=\"pending\">folgt</span>"],
@@ -195,13 +195,13 @@ ENERGIA = (
                  ["Median der Fehler", "= 0", "<span class=\"pending\">folgt</span>"],
                  ["Median der Fruchtigkeit", "> 0", "<span class=\"pending\">folgt</span>"],
                  ["Polyphenole gesamt", "kein gesetzlicher Grenzwert", "<strong>378 mg/kg</strong>"]],
-                "Prüfbericht Nr. 2026-7563 vom 23.10.2026, Enolab Service S.r.l., Capannoli (PI); Probe aus der Ernte vom 3. Oktober 2026. Gesamtpolyphenole berechnet als Gallussäure. Die fehlenden Werte folgen mit den nächsten Analysen.")
+                "Prüfbericht Nr. 2026-7563 vom 23.10.2026, Enolab Service S.r.l., Capannoli (PI); Probe aus der Ernte vom 3. Oktober 2026. Gesamtpolyphenole berechnet als Gallussäure. Für die vollständige Einstufung fehlen noch K232, K270 und die Panelverkostung; diese Werte stehen noch aus. Die Tabelle lässt sich auf schmalen Bildschirmen seitlich scrollen.")
         + cta_hint('Den vollständigen Laborbericht senden wir dir gern zu.', 'Laborbericht anfragen', 'olio', 'energia-labor'),
         "section--cream", label="parametri")
     + section(split(
         h2("Polyphenole: die Kraft des Öls", "polifenoli", "Das Herz der Qualität")
-        + "<p>Polyphenole sind natürliche Stoffe, die der Olivenbaum bildet, um seine Früchte zu schützen. Im Olivenöl "
-          "extra vergine finden sich Dutzende davon; die bekanntesten sind <strong>Hydroxytyrosol</strong>, "
+        + "<p>Polyphenole sind natürliche Stoffe, die der Olivenbaum bildet, um seine Früchte zu schützen. Im nativen "
+          "Olivenöl extra finden sich Dutzende davon; die bekanntesten sind <strong>Hydroxytyrosol</strong>, "
           "<strong>Tyrosol</strong>, <strong>Oleuropein</strong> (in seinen Abbauformen), <strong>Oleocanthal</strong> "
           "und <strong>Oleacein</strong>.</p>"
           "<p>Sie geben dem Öl seine <strong>bitteren</strong> und <strong>scharfen</strong> Noten: Das Kratzen im Hals "
@@ -213,14 +213,15 @@ ENERGIA = (
         rev=True), label="polifenoli")
     + section(
         h2("Was die Wissenschaft sagt – und was das Gesetz erlaubt", "claim")
-        + note("<p><strong>Zugelassene gesundheitsbezogene Angabe (Verordnung (EU) Nr. 432/2012):</strong> „Olivenöl-"
+        + note("<p class='claim-flag'><strong>Allgemeine Information.</strong> Für die Ernte 2026 verwenden wir die folgende Angabe nicht.</p>"
+               "<p><strong>Zugelassene gesundheitsbezogene Angabe (Verordnung (EU) Nr. 432/2012):</strong> „Olivenöl-"
                "Polyphenole tragen dazu bei, die Blutfette vor oxidativem Stress zu schützen.“ Die positive Wirkung "
                "stellt sich bei einer täglichen Aufnahme von 20 g Olivenöl ein.</p>"
                "<p>Die Angabe darf nur für Olivenöl verwendet werden, das <strong>mindestens 5 mg Hydroxytyrosol und "
                "dessen Derivate je 20 g</strong> Öl enthält (entspricht 250 mg/kg). "
                f"Unser Öl enthält 378 mg/kg Polyphenole gesamt. Maßgeblich für diese Angabe ist jedoch der Gehalt an Hydroxytyrosol und dessen Derivaten, der eine eigene Analyse erfordert. Sie ist in Arbeit – bis das Ergebnis vorliegt, nehmen wir diese Angabe für unser Öl nicht in Anspruch.</p>",
                "note note--claim")
-        + "<p>Olivenöl extra vergine ist ein zentraler Bestandteil der Mittelmeerküche. Es besteht zum größten Teil aus "
+        + "<p>Natives Olivenöl extra ist ein zentraler Bestandteil der Mittelmeerküche. Es besteht zum größten Teil aus "
           "<strong>Ölsäure</strong>, einer einfach ungesättigten Fettsäure, und enthält von Natur aus <strong>Vitamin E</strong> "
           "(Tocopherole), <strong>Squalen</strong> sowie <strong>Farbstoffe</strong> wie Chlorophylle und Carotinoide.</p>"
           + '<p class="fineprint">Die Informationen auf dieser Seite sind allgemeiner Natur und ersetzen keine ärztliche '
@@ -255,7 +256,7 @@ ENERGIA = (
           "<p><strong>Aufbewahrung:</strong> dunkel, kühl (14–18 °C) und gut verschlossen. Olivenöl wird mit der Zeit "
           "nicht besser: Am besten genießt man es innerhalb von 12–18 Monaten nach der Pressung.</p>"
           "<p><strong>In der Küche:</strong> roh auf geröstetem Brot, Hülsenfrüchten, Gemüse und toskanischen Suppen – "
-          "aber auch zum Kochen, denn dank seiner Antioxidantien verträgt Olivenöl extra vergine Hitze gut.</p>",
+          "aber auch zum Kochen, denn dank seiner Antioxidantien verträgt natives Olivenöl extra Hitze gut.</p>",
         "section--dark", label="assaggio")
     + cta_band('Fragen zu unserem Öl?', 'domande', 'Zu Ernte, Sorten, Verkostung oder Laborwerten – wir antworten gern und erzählen dir mehr über das Öl von Belvedere.', cta('Frage stellen', 'olio', 'energia-ende'))
 )
@@ -309,7 +310,7 @@ FORM = {
     "topics": ["Informationen zum Öl", "Vom neuen Öl erfahren", "Geschichte der Villa", "Besuch im Olivenhain", "Presse und Medien", "Sonstiges"],
     "message": "Nachricht",
     "news": "Ja, schreibt mir eine E-Mail, wenn es Neuigkeiten zum neuen Öl gibt. Meine Einwilligung kann ich jederzeit widerrufen.",
-    "privacy": "Ich habe die {link} zur Kenntnis genommen.",
+    "privacy": "Was mit deinen Angaben geschieht, steht in unserer {link}.", "newtab": "(öffnet in neuem Tab)",
     "privacy_link": "Datenschutzerklärung", "send": "Nachricht senden", "required": "Pflichtfelder",
     "ok": "Vielen Dank! Deine Nachricht wurde gesendet. Wir melden uns so bald wie möglich.",
     "err": "Leider ist ein Fehler aufgetreten. Bitte versuch es erneut oder schreib uns direkt per E-Mail.",
@@ -324,7 +325,7 @@ CONTATTI = section(
     + note("Das Formular ist ausschließlich für Fragen und Informationen gedacht. Über diese Website werden keine "
            "Bestellungen angenommen und keine Verträge geschlossen.")
     + f"<h3>Direkter Kontakt</h3><address>{L['company']}<br>{L['street']}<br>{L['zip_city']}<br>Italien<br>"
-      f"Tel.: {L['phone']}<br>E-Mail: {L['email']}</address>"
+      f"Tel.: <a href=\"tel:{L['phone'].replace(' ', '')}\">{L['phone']}</a><br>E-Mail: <a href=\"mailto:{L['email']}\">{L['email']}</a></address>"
     + "<h3>Anfahrt</h3><p>Die Villa Belvedere liegt an den Hängen des Monte Pisano bei San Giuliano Terme, "
       "unweit von Pisa. Eine Wegbeschreibung schicken wir dir gern auf Anfrage. Bitte melde dich vor einem "
       "Besuch bei uns: Der Olivenhain ist ein Arbeitsort.</p>"
@@ -336,8 +337,8 @@ LEGAL_PAGE = section(
     '<div class="prose legal">'
     + "<h2>Angaben gemäß § 5 DDG</h2>"
     + f"<p><strong>{L['company']}</strong><br>Inhaber: {L['owner']}<br>Rechtsform: {L['legal_form']} (Einzelunternehmen)<br>{L['street']}<br>{L['zip_city']}<br>Italien</p>"
-    + f"<h3>Kontakt</h3><p>Telefon: {L['phone']}<br>E-Mail: {L['email']}<br>PEC (zertifizierte E-Mail): {L['pec']}</p>"
-    + f"<h3>Steuer- und Registerangaben</h3><p>Umsatzsteuer-Identifikationsnummer (Partita IVA): {L['vat']}<br>"
+    + f"<h3>Kontakt</h3><p>Telefon: <a href='tel:{L['phone'].replace(' ', '')}'>{L['phone']}</a><br>E-Mail: <a href='mailto:{L['email']}'>{L['email']}</a><br>PEC (zertifizierte E-Mail): <a href='mailto:{L['pec']}'>{L['pec']}</a></p>"
+    + f"<h3>Steuer- und Registerangaben</h3><p>Umsatzsteuer-Identifikationsnummer (Partita IVA): IT {L['vat']}<br>"
       f"Steuernummer (Codice fiscale): {L['tax_code']}<br>Registereintrag: {L['register']}, {L['rea']}</p>"
     + f"<h3>Öko-Kontrollstelle</h3><p>{L['bio_body']}<br>Code: {L['bio_code']}<br>Herkunftsangabe: {L['bio_origin']}</p>"
     + f"<h3>Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</h3><p>{L['content_responsible']}, {L['street']}, {L['zip_city']}, Italien</p>"
@@ -346,15 +347,7 @@ LEGAL_PAGE = section(
       "geschlossen.</p>"
     + "<h3>Verbraucherstreitbeilegung</h3><p>Wir sind nicht bereit und nicht verpflichtet, an Streitbeilegungsverfahren "
       "vor einer Verbraucherschlichtungsstelle teilzunehmen.</p>"
-    + "<h3>Haftung für Inhalte</h3><p>Die Inhalte dieser Website wurden mit größter Sorgfalt erstellt. Für die "
-      "Richtigkeit, Vollständigkeit und Aktualität können wir jedoch keine Gewähr übernehmen. Als Diensteanbieter "
-      "sind wir gemäß § 7 Abs. 1 DDG für eigene Inhalte nach den allgemeinen Gesetzen verantwortlich. Die "
-      "Informationen zu den Eigenschaften von Olivenöl sind allgemeiner Natur und stellen keine medizinische "
-      "Beratung dar.</p>"
-    + "<h3>Haftung für Links</h3><p>Diese Website enthält Links zu externen Websites Dritter, auf deren Inhalte "
-      "wir keinen Einfluss haben. Für diese fremden Inhalte ist stets der jeweilige Anbieter verantwortlich. Zum "
-      "Zeitpunkt der Verlinkung waren keine Rechtsverstöße erkennbar. Bei Bekanntwerden von Rechtsverletzungen "
-      "entfernen wir derartige Links umgehend.</p>"
+    + "<h3>Hinweis</h3><p>Die Informationen zu den Eigenschaften von Olivenöl sind allgemeiner Natur und stellen keine medizinische Beratung dar.</p>"
     + "<h3>Fotonachweise</h3>" + credits_list("de") + "<h3>Urheberrecht</h3><p>Die Texte, Bilder und Grafiken dieser Website unterliegen dem "
       "Urheberrecht. Jede Verwertung außerhalb der Grenzen des Urheberrechts bedarf unserer schriftlichen "
       "Zustimmung.</p>"
@@ -369,10 +362,10 @@ PRIVACY_PAGE = section(
     + "<h2>1. Verantwortlicher</h2>"
     + f"<p>{L['company']}, {L['owner']}, {L['street']}, {L['zip_city']}, Italien – E-Mail: {L['email']}, "
       f"Telefon: {L['phone']}.</p>"
-    + "<h2>2. Auf einen Blick</h2><p>Diese Website verwendet keine Cookies, keine Tracking-Werkzeuge, "
+    + "<h2>2. Auf einen Blick</h2><p>Diese Website verwendet keine Cookies, "
       "keine Werbung, keine Social-Media-Plugins, keine Karten und keine Schriftarten von Drittanbietern. Die "
       "Schriften werden von unserem eigenen Server geladen. Personenbezogene Daten verarbeiten wir nur, soweit "
-      "dies für die Bereitstellung der Website technisch nötig ist oder wenn du uns kontaktierst. Für eine anonyme Besucherstatistik nutzen wir GoatCounter, ohne Cookies und ohne Speicherung von IP-Adressen (siehe Punkt 4).</p>"
+      "dies für die Bereitstellung der Website technisch nötig ist oder wenn du uns kontaktierst. Für eine Besucherstatistik ohne Cookies nutzen wir GoatCounter; IP-Adressen werden dabei nicht gespeichert (siehe Punkt 4).</p>"
     + "<h2>3. Hosting und Server-Logfiles</h2><p>Diese Website wird bei GitHub Pages gehostet, einem Dienst der "
       "GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Beim Aufruf der Website "
       "werden automatisch technische Daten erfasst (IP-Adresse, Datum und Uhrzeit, aufgerufene Seite, Browser, "
@@ -381,17 +374,22 @@ PRIVACY_PAGE = section(
       "effizienten Bereitstellung). GitHub kann Daten in den USA verarbeiten; GitHub ist nach dem EU-U.S. Data "
       "Privacy Framework zertifiziert (Angemessenheitsbeschluss, Art. 45 DSGVO). Weitere Informationen: "
       "<a href='https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement' rel='noopener'>Datenschutzerklärung von GitHub</a>.</p>"
-    + "<h2>4. Reichweitenmessung mit GoatCounter</h2><p>Um zu erfahren, wie viele Menschen unsere Website besuchen und welche Seiten gelesen werden, nutzen wir den Webanalyse-Dienst GoatCounter (betrieben von Martin Tournoij, Irland; Server bei der Hetzner Online GmbH in Deutschland und Finnland). Beim Aufruf einer Seite sendet dein Browser eine Anfrage an GoatCounter mit: aufgerufener Seite, Seitentitel, Referrer-URL (von welcher Seite du kommst), Bildschirmbreite sowie den technischen Angaben, die jeder Browser mitsendet (IP-Adresse, Browser-Kennung, Sprache). GoatCounter wertet diese Angaben nur zusammengefasst aus (z. B. Browser, Betriebssystem, Land, Sprache) und speichert weder IP-Adressen noch die vollständige Browser-Kennung oder eine Besucher-ID. Außerdem zählt GoatCounter anonym, wie oft unsere Kontakt-Schaltflächen angeklickt werden. Es werden keine Cookies gesetzt und keine Informationen auf deinem Endgerät gespeichert; ein Rückschluss auf einzelne Personen ist uns nicht möglich.</p><p>Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einer anonymen Auswertung der Nutzung unserer Website). Das Zählskript liegt auf unserem eigenen Server; die Daten werden ausschließlich in der EU verarbeitet. Du kannst der Zählung widersprechen, indem du in deinem Browser JavaScript deaktivierst oder einen Inhaltsblocker verwendest. Weitere Informationen: <a href='https://www.goatcounter.com/help/privacy' rel='noopener'>Datenschutzhinweise von GoatCounter</a>.</p>"
+    + "<h2>4. Reichweitenmessung mit GoatCounter</h2><p>Um zu erfahren, wie viele Menschen unsere Website besuchen und welche Seiten gelesen werden, nutzen wir den Webanalyse-Dienst GoatCounter (betrieben von Martin Tournoij, Irland; Server bei der Hetzner Online GmbH in Deutschland und Finnland).</p>"
+      "<p><strong>Was übertragen wird:</strong> Beim Aufruf einer Seite sendet dein Browser an GoatCounter die aufgerufene Adresse ohne Parameter (z. B. /de/kontakt/, nicht aber ?tema=…), den Seitentitel, die Referrer-URL (von welcher Seite du kommst), die Bildschirmbreite sowie die Angaben, die jeder Browser mitsendet (IP-Adresse, Browser-Kennung, Sprache). Außerdem zählt GoatCounter Klicks auf die Schaltflächen, die zum Kontaktformular führen: in der Kopfzeile, im Menü, die schwebende Schaltfläche und die Schaltflächen in den einzelnen Seiten. Übertragen wird dabei nur der Name der Schaltfläche (z. B. „cta-kopfzeile“).</p>"
+      "<p><strong>Was gespeichert wird:</strong> Um Mehrfachaufrufe zu erkennen, bildet GoatCounter aus IP-Adresse und Browser-Kennung einen Prüfwert. IP-Adresse, Browser-Kennung und dieser Prüfwert werden nur im Arbeitsspeicher gehalten und nach höchstens 8 Stunden gelöscht. Dauerhaft gespeichert werden nur zusammengefasste Zahlen (z. B. Aufrufe je Seite, Browser, Betriebssystem, Land, Bildschirmgröße), ohne IP-Adresse und ohne Besucher-ID. Es werden keine Cookies gesetzt; ein Rückschluss auf einzelne Personen ist uns nicht möglich.</p>"
+      "<p>Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einer datensparsamen Auswertung der Nutzung unserer Website). Das Zählskript liegt auf unserem eigenen Server; die Daten werden in der EU verarbeitet. Weitere Informationen: <a href='https://www.goatcounter.com/help/privacy' rel='noopener'>Datenschutzhinweise von GoatCounter</a>.</p>"
+      "<p><strong>Widerspruch:</strong> Du kannst die Zählung in diesem Browser mit einem Klick abschalten. Dein Browser merkt sich das mit dem Eintrag „skipgc“ im lokalen Speicher; mehr wird nicht gespeichert. Auch ein Inhaltsblocker oder abgeschaltetes JavaScript verhindert die Zählung.</p>"
+      '<p class="gc-optout"><button type="button" class="btn btn--quiet" data-gc-toggle hidden data-label-off="Reichweitenmessung deaktivieren" data-label-on="Reichweitenmessung wieder aktivieren">Reichweitenmessung deaktivieren</button> <span data-gc-state data-on="Die Zählung ist in diesem Browser aktiv." data-off="Die Zählung ist in diesem Browser abgeschaltet." role="status"></span></p>'
     + "<h2>5. Kontaktformular</h2>"
-    + f"<p>Wenn du uns über das Kontaktformular schreibst, werden deine Angaben (Name, E-Mail-Adresse, Thema, "
-      f"Nachricht) über den Dienst {FP['name']} (USA) an uns per E-Mail weitergeleitet. Der Anbieter "
+    + f"<p>Wenn du uns über das Kontaktformular schreibst, werden deine Angaben (E-Mail-Adresse, Thema, Nachricht "
+      f"und, falls angegeben, Name) über den Dienst {FP['name']} (USA) an uns per E-Mail weitergeleitet. Der Anbieter "
       f"kann Daten in den {FP['country']} verarbeiten; die Übermittlung erfolgt auf Grundlage des EU-U.S. Data "
       f"Privacy Framework bzw. von EU-Standardvertragsklauseln (Art. 46 DSGVO). Datenschutzhinweise des Anbieters: "
-      f"<a href='{FP['privacy_url']}' rel='noopener'>{FP['privacy_url']}</a>.</p>"
+      f"<a href='{FP['privacy_url']}' rel='noopener'>Datenschutzerklärung von Formspree</a>.</p>"
       "<p>Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an der Beantwortung von Anfragen); soweit deine Anfrage auf den Abschluss eines Vertrags gerichtet ist, zusätzlich Art. 6 Abs. 1 lit. b DSGVO. Die Daten werden gelöscht, sobald "
       "deine Anfrage erledigt ist, sofern keine gesetzlichen Aufbewahrungspflichten bestehen.</p>"
       "<p><strong>Nachricht zum neuen Öl:</strong> Wenn du im Formular das Thema „Vom neuen Öl erfahren“ wählst und das "
-      "Kästchen dafür ankreuzt, speichern wir deinen Namen, deine E-Mail-Adresse und den Zeitpunkt deiner Einwilligung, um dich per E-Mail "
+      "Kästchen dafür ankreuzt, speichern wir deine E-Mail-Adresse, deinen Namen (falls angegeben) und den Zeitpunkt deiner Einwilligung, um dich per E-Mail "
       "über das neue Öl von Belvedere zu informieren. Rechtsgrundlage ist deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO). "
       "Sie ist freiwillig, und du kannst sie jederzeit widerrufen: Eine kurze E-Mail an "
       f"{L['email']} genügt. Die Rechtmäßigkeit der Verarbeitung bis zum Widerruf bleibt davon unberührt. Wir speichern "
@@ -400,7 +398,7 @@ PRIVACY_PAGE = section(
       "wir deine Angaben nur zur Bearbeitung deiner Anfrage (Art. 6 Abs. 1 lit. b und f DSGVO) und löschen sie, "
       "sobald sie nicht mehr erforderlich sind.</p>"
     + "<h2>7. Cookies und lokale Speicherung</h2><p>Diese Website setzt keine Cookies und speichert keine "
-      "Informationen auf deinem Endgerät (§ 25 TDDDG) – auch die Reichweitenmessung mit GoatCounter kommt ohne aus. Ein Cookie-Banner ist daher nicht erforderlich.</p>"
+      "Informationen auf deinem Endgerät (§ 25 TDDDG) – auch die Reichweitenmessung mit GoatCounter kommt ohne aus. Einzige Ausnahme: Wenn du die Reichweitenmessung abschaltest (Punkt 4), speichert dein Browser auf deinen Wunsch den Eintrag „skipgc“. Ein Cookie-Banner ist nicht erforderlich.</p>"
     + "<h2>8. Deine Rechte</h2><p>Du hast das Recht auf Auskunft (Art. 15), Berichtigung (Art. 16), Löschung "
       "(Art. 17), Einschränkung der Verarbeitung (Art. 18), Datenübertragbarkeit (Art. 20) und Widerspruch "
       "(Art. 21 DSGVO). Eine erteilte Einwilligung kannst du jederzeit mit Wirkung für die Zukunft widerrufen.</p>"
@@ -410,19 +408,19 @@ PRIVACY_PAGE = section(
       f"insbesondere in dem Mitgliedstaat deines Aufenthaltsorts. Für uns zuständig ist: {L['authority_privacy']}.</p>"
     + "<h2>10. Sicherheit</h2><p>Diese Website nutzt aus Sicherheitsgründen eine SSL-/TLS-Verschlüsselung (HTTPS).</p>"
     + "<h2>11. Pflicht zur Bereitstellung</h2><p>Du bist nicht verpflichtet, uns personenbezogene Daten zu "
-      "überlassen. Ohne E-Mail-Adresse können wir deine Anfrage jedoch nicht beantworten.</p>"
+      "überlassen. Im Kontaktformular sind nur deine E-Mail-Adresse und deine Nachricht Pflichtfelder; beim Thema „Vom neuen Öl erfahren“ nur die E-Mail-Adresse. Dein Name ist freiwillig. Ohne E-Mail-Adresse können wir dir nicht antworten.</p>"
     + f"<p class='fineprint'>Stand: {LEGAL_DATE['de']}</p>"
     + "</div>")
 
 PAGES = {
     "home": {
         "badge": 'Olio nuovo · Ernte 2026',
-        "title": "Villa Belvedere – Bio-Olivenöl extra vergine vom Monte Pisano",
+        "title": "Villa Belvedere – natives Bio-Olivenöl extra vom Monte Pisano",
         "description": "Villa Belvedere: altes Bauernhaus am Monte Pisano seit 1536. Biologisches Olivenöl extra "
                        "vergine mit vielen Polyphenolen – Geschichte, Olivenhain und Ölbauern.",
         "h1": "Diese uralten Bäume haben uns gesucht.",
         "lead": "2.320 Olivenbäume am Monte Pisano, manche rund 300 Jahre alt. Rund 450 haben wir aus dem Tiefschlaf geweckt.",
-        "text": "Mezzadri haben die ersten Bäume um 1735 gepflanzt. 2026 gaben uns die wachen Bäume 380 Liter Olivenöl extra vergine: fruchtig, mit Zitrus, frischem Gras und Artischocke.",
+        "text": "Mezzadri haben die ersten Bäume um 1735 gepflanzt. 2026 gaben uns die wachen Bäume 380 Liter natives Olivenöl extra: fruchtig, mit Zitrus, frischem Gras und Artischocke.",
         "hero": "ralph-christina-terrazza",
         "hero_alt": "Ralph und Christina Striewski sitzen lachend auf einer Trockenmauer unter einem alten Olivenbaum der Villa Belvedere, Christina hält eine Flasche Olivenöl",
         "hero_cta": '<p class="hero-cta">' + btn("conte", "Die Geschichte entdecken") + cta("Als Erster vom neuen Öl erfahren", "nuovo", "home-hero", "btn btn--ghost") + "</p>",
@@ -444,10 +442,10 @@ PAGES = {
     "energia": {
         "badge": 'Olio nuovo · Ernte 2026',
         "title": "Öl, Energie des Lebens – Bio-Olivenöl und Polyphenole",
-        "description": "Was ein biologisches Olivenöl extra vergine mit hohem Polyphenolgehalt ausmacht: Kennwerte, "
+        "description": "Was ein biologisches natives Olivenöl extra mit hohem Polyphenolgehalt ausmacht: Kennwerte, "
                        "Oleocanthal, Hydroxytyrosol, frühe Ernte, Verkostung und Lagerung.",
-        "h1": "Öl, Energie des Lebens", "nav": "Öl, Energie des Lebens", "kicker": "Bio extra vergine",
-        "lead": "Bitter, scharf, duftend: alles Wissenswerte über ein biologisches Olivenöl extra vergine mit vielen Polyphenolen.",
+        "h1": "Öl, Energie des Lebens", "nav": "Öl, Energie des Lebens", "kicker": "Bio · nativ extra",
+        "lead": "Bitter, scharf, duftend: alles Wissenswerte über ein biologisches natives Olivenöl extra mit vielen Polyphenolen.",
         "hero": "olio-versato-2026", "hero_alt": "Olivenöl der Villa Belvedere fließt auf einen weißen Teller",
         "schema": "Article",
         "images": ["olio-versato-2026", "ulivo-olive-mature-2026", "raccolta-2026-reti"],
@@ -466,7 +464,7 @@ PAGES = {
     },
     "contatti": {
         "title": "Kontakt – Villa Belvedere",
-        "description": "Kontakt zur Villa Belvedere am Monte Pisano: Fragen zum biologischen Olivenöl extra vergine, "
+        "description": "Kontakt zur Villa Belvedere am Monte Pisano: Fragen zum biologischen nativen Olivenöl extra, "
                        "zur Geschichte der Villa oder zum Olivenhain.",
         "h1": "Kontakt", "nav": "Kontakt", "kicker": "Schreib uns",
         "lead": "Wir freuen uns auf deine Fragen.",

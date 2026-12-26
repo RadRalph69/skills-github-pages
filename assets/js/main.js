@@ -46,29 +46,48 @@
   var topic = document.getElementById('f-topic');
   if (topic && window.URLSearchParams) {
     var t = new URLSearchParams(location.search).get('tema');
-    var opt = t && topic.querySelector('option[data-k="' + t.replace(/[^a-z]/g, '') + '"]');
+    var opt = t && topic.querySelector('option[value="' + t.replace(/[^a-z]/g, '') + '"]');
     if (opt) opt.selected = true;
   }
 
-  // Thema „neues Öl“: Einwilligung anzeigen und verlangen, Nachricht wird freiwillig
+  // Thema „neues Öl“: Kästchen für die E-Mail-Nachricht zeigen (immer freiwillig), Nachricht wird freiwillig
   var news = document.querySelector('[data-news]');
   if (topic && news) {
     var newsBox = news.querySelector('input');
     var msg = document.getElementById('f-msg');
     var star = document.querySelector('[data-msg-star]');
     var sync = function () {
-      var on = topic.options[topic.selectedIndex].getAttribute('data-k') === 'nuovo';
+      var on = topic.value === 'nuovo';
       news.hidden = !on;
-      newsBox.required = on;
       if (!on) newsBox.checked = false;
       msg.required = !on;
       star.hidden = on;
-      news.querySelector('[data-news-star]').hidden = !on;
     };
     topic.addEventListener('change', sync);
     topic.form.addEventListener('reset', function () { setTimeout(sync, 0); });
     window.addEventListener('pageshow', sync);
     sync();
+  }
+
+  // Datenschutz: Reichweitenmessung in diesem Browser ab- oder wieder einschalten (Eintrag „skipgc“ im localStorage)
+  var gc = document.querySelector('[data-gc-toggle]');
+  if (gc) {
+    var gcState = document.querySelector('[data-gc-state]');
+    var store = null;
+    try { store = window.localStorage; } catch (e) { store = null; }
+    if (store) {
+      var gcSync = function () {
+        var off = store.getItem('skipgc') === 't';
+        gc.textContent = off ? gc.getAttribute('data-label-on') : gc.getAttribute('data-label-off');
+        gcState.textContent = off ? gcState.getAttribute('data-off') : gcState.getAttribute('data-on');
+      };
+      gc.addEventListener('click', function () {
+        if (store.getItem('skipgc') === 't') store.removeItem('skipgc'); else store.setItem('skipgc', 't');
+        gcSync();
+      });
+      gc.hidden = false;
+      gcSync();
+    }
   }
 
   // Galerie: zunächst 6 Bilder, der Rest auf Knopfdruck (ohne JavaScript sind alle sichtbar)
@@ -135,6 +154,12 @@
     document.body.appendChild(box);
     var imgEl = box.querySelector('.lb-img'), capEl = box.querySelector('.lb-cap');
     var group = [], idx = 0, lastFocus = null, startX = null;
+    var setInert = function (on) {
+      Array.prototype.forEach.call(document.querySelectorAll('body > header, body > main, body > footer, body > .skip'), function (el) {
+        if (on) { el.setAttribute('inert', ''); el.setAttribute('aria-hidden', 'true'); }
+        else { el.removeAttribute('inert'); el.removeAttribute('aria-hidden'); }
+      });
+    };
     var show = function (i) {
       idx = (i + group.length) % group.length;
       var a = group[idx], thumb = a.querySelector('img'), fig = a.closest('figure');
@@ -150,11 +175,13 @@
       lastFocus = a;
       show(group.indexOf(a));
       box.hidden = false;
+      setInert(true);
       document.documentElement.classList.add('lb-open');
       box.querySelector('.lb-close').focus();
     };
     var close = function () {
       box.hidden = true;
+      setInert(false);
       imgEl.removeAttribute('src');
       document.documentElement.classList.remove('lb-open');
       if (lastFocus) lastFocus.focus();

@@ -59,7 +59,7 @@ HOME = (
             "Sunset in our garden, looking out over the plain of Pisa to the sea")),
         "section--cream", label="intro")
     + '<section class="facts-band" aria-label="Villa Belvedere in numbers"><div class="wrap">'
-    + facts([("1536", "year the farm was founded"), ("2,320", "olive trees on dry-stone terraces"),
+    + facts([("1536", "origin of the estate"), ("2,320", "olive trees on dry-stone terraces"),
              ("135 m", "above sea level on Monte Pisano"), ("Organic", "certified organic farming")])
     + "</div></section>"
     + section(
@@ -75,7 +75,7 @@ HOME = (
     + section(
         h2("What people say about our oil", "voci", "Reviews")
         + '<p class="section-intro">What experts, friends and guests say about our oil.</p>'
-        + testimonials([('<p>For me, the Belvedere olive oil from Ralph and Christina Striewski is a genuine surprise. Having seen how ambitiously they set to work, my expectations of their first harvest, in 2026, were already high. Yet they were exceeded.</p><p>Stylistically the oil is clearly fruit-forward, with typical aromatic notes reminiscent of citrus and freshly cut grass. On the palate it is remarkably dense, with a pleasant length and a delicate pungency on the finish. At the very first attempt, the two have produced a top-class olive oil. Compliments!</p>', 'Toni Wallner', 'Certified sommelier and wine merchant · <a href="https://falstaff-weinhandel.de/" rel="noopener">falstaff-weinhandel.de</a>', 'Translated from German', None), ('<p>I had the pleasure of tasting this extra virgin olive oil and found it truly excellent. It presents an intense, enveloping fruitiness, marked by pleasant notes of artichoke and accompanied by a medium-intensity pungency that is well balanced and harmonious.</p><p>On the palate it is smooth, round and balanced, with a pleasant persistence that brings out its organoleptic qualities. It is an oil that fully expresses the typicity and identity of the Tuscan territory, faithfully reflecting the distinctive traits of the oils of Monte Pisano.</p><p>A product of great quality, an authentic expression of its territory, which tells the story of the Tuscan olive-growing tradition through its aromas and flavours.</p>', 'Nico Baroni', 'Agronomist, technician and expert in virgin and extra virgin olive oils', 'Translated from Italian', None), ('<p>Belvedere has 2,000 years of Roman and Tuscan history. When we took over the estate from Count Agostini in 1986, it was a Sleeping Beauty’s castle, with 2,500 ancient olive trees hidden beneath bramble hedges ten metres high. After the olive grove was restored and registered as an organic farm, Belvedere became a natural paradise, with views of the sea and the islands of the Tuscan Archipelago.</p><p>Over the last 160 years, the wonderful olive oil of Belvedere has won many gold and silver medals, from Palermo and London to the 1867 World’s Fair in Paris. Our family and our many friends spent forty wonderful years here. We are happy to have found in Christina and Ralph Striewski the ideal successors to carry on this historic estate.</p>', 'Simone and Rolf Freitag', 'Former owners of Belvedere · December 2026', 'Translated from German', 'rolf-freitag', 'Rolf Freitag')])
+        + testimonials([('<p>For me, the Belvedere olive oil from Ralph and Christina Striewski is a genuine surprise. Having seen how ambitiously they set to work, my expectations of their first harvest, in 2026, were already high. Yet they were exceeded.</p><p>Stylistically the oil is clearly fruit-forward, with typical aromatic notes reminiscent of citrus and freshly cut grass. On the palate it is remarkably dense, with a pleasant length and a delicate pungency on the finish. At the very first attempt, the two have produced a top-class olive oil. Compliments!</p>', 'Toni Wallner', 'Certified sommelier and wine merchant · <a href="https://falstaff-weinhandel.de/" rel="noopener">falstaff-weinhandel.de</a>', 'Translated from German', None), ('<p>I had the pleasure of tasting this extra virgin olive oil and found it truly excellent. It presents an intense, enveloping fruitiness, marked by pleasant notes of artichoke and accompanied by a medium-intensity pungency that is well balanced and harmonious.</p><p>On the palate it is smooth, round and balanced, with a pleasant persistence that brings out its organoleptic qualities. It is an oil that fully expresses the typicity and identity of the Tuscan territory, faithfully reflecting the distinctive traits of the oils of Monte Pisano.</p><p>A product of great quality, an authentic expression of its territory, which tells the story of the Tuscan olive-growing tradition through its aromas and flavours.</p>', 'Nico Baroni', 'Agronomist, technician and expert in virgin and extra virgin olive oils', 'Translated from Italian', None), ('<p>Belvedere has 2,000 years of Roman and Tuscan history. When we took over the estate from Count Agostini in 1986, it was a Sleeping Beauty’s castle, with 2,500 ancient olive trees hidden beneath bramble hedges ten metres high. After the olive grove was restored and registered as an organic farm, Belvedere became a natural paradise, with views of the sea and the islands of the Tuscan Archipelago.</p><p>Over the last 160 years, the wonderful olive oil of Belvedere has won many gold and silver medals, from Palermo and London to the 1867 World’s Fair in Paris. Our family and our many friends spent forty wonderful years here. We are happy to have found in Christina and Ralph Striewski the ideal successors to carry on this historic estate.</p>', 'Simone and Rolf Freitag', 'Former owners of Belvedere · December 2026', 'Translated from German · The medals went to the Tenuta’s oil in the 19th century, not to our oil of today.', 'rolf-freitag', 'Rolf Freitag')])
         + cta_hint('Would you like to get to know our oil?', 'Write to us', 'olio', 'home-stimmen'),
         "section--dark", label="voci")
     + band("oliveto-sera-pianura", "The Villa Belvedere olive grove in the evening light, looking out over the plain of Pisa to the sea",
@@ -177,16 +177,16 @@ ENERGIA = (
     section(split(
         h2("What is extra virgin olive oil?", "evo", "The basics")
         + "<p>Extra virgin olive oil is the juice of the olive, obtained <strong>solely by mechanical means</strong>: "
-          "the olives are washed, crushed, malaxed and separated – without solvents and without refining. It is the "
-          "highest grade defined by EU law.</p>"
-          "<p>To be called “extra virgin”, an oil must meet precise chemical limits and pass the judgement of a "
-          "tasting panel: it needs a perceptible fruitiness and <strong>no defects at all</strong>.</p>",
+          "the olives are washed, crushed, malaxed and separated – without solvents and without refining. EU law defines "
+          "several grades of olive oil; extra virgin is the top one.</p>"
+          "<p>This applies to every oil in the category: to be called “extra virgin”, it must meet precise chemical limits and pass the judgement of a "
+          "tasting panel. It must show a perceptible fruitiness and <strong>no sensory defects</strong>.</p>",
         fig("olio-versato-2026", "Green-gold olive oil pouring from a bottle onto a white plate", "The green-gold colour of our new 2026 oil")),
         label="evo")
     + section(
         h2("The legal parameters", "parametri")
-        + table("Limits for the extra virgin category (Delegated Regulation (EU) 2022/2104) and values of our oil",
-                ["Parameter", "Extra virgin limit", "Our oil 2026"],
+        + table("Selected analysis values of the 2026 harvest sample and limits for the extra virgin category (Delegated Regulation (EU) 2022/2104)",
+                ["Parameter", "Extra virgin limit", "Sample, 2026 harvest"],
                 [["Free acidity (oleic acid)", "≤ 0.80 %", "0.35 %"],
                  ["Peroxide value", "≤ 20 mEq O₂/kg", "7.6 mEq O₂/kg"],
                  ["K232", "≤ 2.50", "<span class=\"pending\">to follow</span>"],
@@ -194,7 +194,7 @@ ENERGIA = (
                  ["Median of defects", "= 0", "<span class=\"pending\">to follow</span>"],
                  ["Median of fruitiness", "> 0", "<span class=\"pending\">to follow</span>"],
                  ["Total polyphenols", "no legal limit", "<strong>378 mg/kg</strong>"]],
-                "Test report no. 2026-7563 of 23 October 2026, Enolab Service S.r.l., Capannoli (PI); sample from the harvest of 3 October 2026. Total polyphenols expressed as gallic acid. The missing values will follow with the next analyses.")
+                "Test report no. 2026-7563 of 23 October 2026, Enolab Service S.r.l., Capannoli (PI); sample from the harvest of 3 October 2026. Total polyphenols expressed as gallic acid. For the full classification, K232, K270 and the panel tasting are still missing; these values are pending. On narrow screens the table scrolls sideways.")
         + cta_hint('We will gladly send you the full laboratory report.', 'Request the report', 'olio', 'energia-labor'),
         "section--cream", label="parametri")
     + section(split(
@@ -211,7 +211,8 @@ ENERGIA = (
         rev=True), label="polifenoli")
     + section(
         h2("What science says – and what the law allows", "claim")
-        + note("<p><strong>Authorised health claim (Regulation (EU) No 432/2012):</strong> “Olive oil polyphenols "
+        + note("<p class='claim-flag'><strong>General information.</strong> We do not use the following claim for the 2026 harvest.</p>"
+               "<p><strong>Authorised health claim (Regulation (EU) No 432/2012):</strong> “Olive oil polyphenols "
                "contribute to the protection of blood lipids from oxidative stress.” The beneficial effect is obtained "
                "with a daily intake of 20 g of olive oil.</p>"
                "<p>The claim may only be used for olive oil containing <strong>at least 5 mg of hydroxytyrosol and its "
@@ -302,7 +303,7 @@ FORM = {
     "topics": ["About the oil", "News about the new oil", "History of the Villa", "Visiting the olive grove", "Press and media", "Other"],
     "message": "Message",
     "news": "Yes, please email me when there is news about the new oil. I can withdraw my consent at any time.",
-    "privacy": "I have read the {link}.",
+    "privacy": "What happens to your details is explained in our {link}.", "newtab": "(opens in a new tab)",
     "privacy_link": "privacy policy", "send": "Send message", "required": "Required fields",
     "ok": "Thank you! Your message has been sent. We will get back to you as soon as possible.",
     "err": "Something went wrong. Please try again or write to us directly by email.",
@@ -317,7 +318,7 @@ CONTATTI = section(
     + note("This form is for questions and information only. No orders are accepted and no contracts are "
            "concluded through this website.")
     + f"<h3>Direct contact</h3><address>{L['company']}<br>{L['street']}<br>{L['zip_city']}<br>Italy<br>"
-      f"Phone: {L['phone']}<br>Email: {L['email']}</address>"
+      f"Phone: <a href=\"tel:{L['phone'].replace(' ', '')}\">{L['phone']}</a><br>Email: <a href=\"mailto:{L['email']}\">{L['email']}</a></address>"
     + "<h3>How to find us</h3><p>Villa Belvedere lies on the slopes of Monte Pisano near San Giuliano Terme, "
       "not far from Pisa. We will gladly send you directions on request. If you would like to visit, please get in "
       "touch first: the olive grove is a working farm.</p>"
@@ -329,8 +330,8 @@ LEGAL_PAGE = section(
     '<div class="prose legal">'
     + "<h2>Information pursuant to § 5 DDG (Germany) and Italian law</h2>"
     + f"<p><strong>{L['company']}</strong><br>Owner: {L['owner']}<br>Legal form: {L['legal_form']} (sole proprietorship)<br>{L['street']}<br>{L['zip_city']}<br>Italy</p>"
-    + f"<h3>Contact</h3><p>Phone: {L['phone']}<br>Email: {L['email']}<br>PEC (certified email): {L['pec']}</p>"
-    + f"<h3>Tax and registration</h3><p>VAT number (Partita IVA): {L['vat']}<br>Tax code (Codice fiscale): {L['tax_code']}<br>"
+    + f"<h3>Contact</h3><p>Phone: <a href='tel:{L['phone'].replace(' ', '')}'>{L['phone']}</a><br>Email: <a href='mailto:{L['email']}'>{L['email']}</a><br>PEC (certified email): <a href='mailto:{L['pec']}'>{L['pec']}</a></p>"
+    + f"<h3>Tax and registration</h3><p>VAT number (Partita IVA): IT {L['vat']}<br>Tax code (Codice fiscale): {L['tax_code']}<br>"
       f"Registered with: {L['register']}, {L['rea']}</p>"
     + f"<h3>Organic control body</h3><p>{L['bio_body']}<br>Code: {L['bio_code']}<br>Origin: {L['bio_origin']}</p>"
     + f"<h3>Responsible for content</h3><p>{L['content_responsible']}, {L['street']}, {L['zip_city']}, Italy</p>"
@@ -338,12 +339,7 @@ LEGAL_PAGE = section(
       "offered for sale, no prices are shown and no distance contracts are concluded.</p>"
     + "<h3>Consumer dispute resolution</h3><p>We are neither willing nor obliged to take part in dispute resolution "
       "proceedings before a consumer arbitration board.</p>"
-    + "<h3>Liability for content</h3><p>The content of this website has been prepared with great care. However, we "
-      "cannot guarantee that it is complete, accurate or up to date. Information on the properties of olive oil is "
-      "general in nature and does not constitute medical advice.</p>"
-    + "<h3>Liability for links</h3><p>This website contains links to external third-party websites over whose content "
-      "we have no control. No legal violations were apparent at the time of linking. If we become aware of any, we "
-      "will remove such links immediately.</p>"
+    + "<h3>Note</h3><p>Information on the properties of olive oil is general in nature and does not constitute medical advice.</p>"
     + "<h3>Photo credits</h3>" + credits_list("en") + "<h3>Copyright</h3><p>The texts, images and graphics on this website are protected by "
       "copyright. Any use beyond the limits of copyright law requires our written consent.</p>"
       "<p>The illustrations of people and landscapes are digitally created and partly generated with artificial "
@@ -356,9 +352,9 @@ PRIVACY_PAGE = section(
     '<div class="prose legal">'
     + "<h2>1. Controller</h2>"
     + f"<p>{L['company']}, {L['owner']}, {L['street']}, {L['zip_city']}, Italy – Email: {L['email']}, Phone: {L['phone']}.</p>"
-    + "<h2>2. At a glance</h2><p>This website uses no cookies, no tracking tools, no advertising, no "
+    + "<h2>2. At a glance</h2><p>This website uses no cookies, no advertising, no "
       "social media plugins, no maps and no third-party fonts. Fonts are served from our own server. We only process "
-      "personal data where technically necessary to provide the website, or when you contact us. For anonymous visitor statistics we use GoatCounter, without cookies and without storing IP addresses (see section 4).</p>"
+      "personal data where technically necessary to provide the website, or when you contact us. For cookie-free visitor statistics we use GoatCounter; IP addresses are not stored (see section 4).</p>"
     + "<h2>3. Hosting and server log files</h2><p>This website is hosted on GitHub Pages, a service of GitHub, Inc., "
       "88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. When you visit the website, technical data is "
       "recorded automatically (IP address, date and time, page requested, browser, operating system, referrer URL). "
@@ -367,23 +363,28 @@ PRIVACY_PAGE = section(
       "data in the USA; GitHub is certified under the EU-U.S. Data Privacy Framework (adequacy decision, Art. 45 "
       "GDPR). More information: "
       "<a href='https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement' rel='noopener'>GitHub privacy statement</a>.</p>"
-    + "<h2>4. Visitor statistics with GoatCounter</h2><p>To find out how many people visit our website and which pages are read, we use the web analytics service GoatCounter (operated by Martin Tournoij, Ireland; servers at Hetzner Online GmbH in Germany and Finland). When you open a page, your browser sends GoatCounter a request containing: the page visited, its title, the referrer URL (the page you came from), the screen width and the technical data every browser sends (IP address, browser identifier, language). GoatCounter only evaluates this data in aggregate form (e.g. browser, operating system, country, language) and stores neither IP addresses nor the full browser identifier nor a visitor ID. GoatCounter also counts anonymously how often our contact buttons are clicked. No cookies are set and no information is stored on your device; we cannot identify individual persons.</p><p>The legal basis is Art. 6(1)(f) GDPR (legitimate interest in an anonymous evaluation of the use of our website). The counting script is hosted on our own server; the data is processed exclusively in the EU. You can object to the counting by disabling JavaScript in your browser or using a content blocker. Further information: <a href='https://www.goatcounter.com/help/privacy' rel='noopener'>GoatCounter privacy policy</a>.</p>"
+    + "<h2>4. Visitor statistics with GoatCounter</h2><p>To find out how many people visit our website and which pages are read, we use the web analytics service GoatCounter (operated by Martin Tournoij, Ireland; servers at Hetzner Online GmbH in Germany and Finland).</p>"
+      "<p><strong>What is sent:</strong> when you open a page, your browser sends GoatCounter the page address without parameters (e.g. /en/contact/, but not ?tema=…), the page title, the referrer URL (the page you came from), the screen width and the data every browser sends (IP address, browser identifier, language). GoatCounter also counts clicks on the buttons that lead to the contact form: in the header, in the menu, the floating button and the buttons within the pages. Only the button’s name is sent (e.g. “cta-kopfzeile”).</p>"
+      "<p><strong>What is stored:</strong> to recognise repeat views, GoatCounter derives a check value from the IP address and browser identifier. The IP address, browser identifier and this value are held only in working memory and deleted after 8 hours at the latest. Only aggregated figures are stored permanently (e.g. views per page, browser, operating system, country, screen size), without IP address and without visitor ID. No cookies are set; we cannot identify individual persons.</p>"
+      "<p>The legal basis is Art. 6(1)(f) GDPR (legitimate interest in evaluating the use of our website with as little data as possible). The counting script is hosted on our own server; the data is processed in the EU. Further information: <a href='https://www.goatcounter.com/help/privacy' rel='noopener'>GoatCounter privacy policy</a>.</p>"
+      "<p><strong>Objection:</strong> you can switch off the counting in this browser with one click. Your browser remembers this with the entry “skipgc” in local storage; nothing else is stored. A content blocker or disabled JavaScript also prevents counting.</p>"
+      '<p class="gc-optout"><button type="button" class="btn btn--quiet" data-gc-toggle hidden data-label-off="Switch off visitor statistics" data-label-on="Switch visitor statistics back on">Switch off visitor statistics</button> <span data-gc-state data-on="Counting is active in this browser." data-off="Counting is switched off in this browser." role="status"></span></p>'
     + "<h2>5. Contact form</h2>"
-    + f"<p>If you write to us using the contact form, your details (name, email address, subject, message) are "
+    + f"<p>If you write to us using the contact form, your details (email address, subject, message and, if given, name) are "
       f"forwarded to us by email via the service {FP['name']} (USA). The provider may process data in "
       f"the {FP['country']}; transfers are based on the EU-U.S. Data Privacy Framework or EU standard contractual "
-      f"clauses (Art. 46 GDPR). Provider’s privacy policy: <a href='{FP['privacy_url']}' rel='noopener'>{FP['privacy_url']}</a>.</p>"
+      f"clauses (Art. 46 GDPR). Provider’s privacy policy: <a href='{FP['privacy_url']}' rel='noopener'>Formspree privacy policy</a>.</p>"
       "<p>Legal basis: Art. 6(1)(f) GDPR (legitimate interest in answering enquiries); where your enquiry relates to entering into a contract, also Art. 6(1)(b) GDPR. The data is deleted once your enquiry has been dealt with, unless statutory retention "
       "obligations apply.</p>"
       "<p><strong>News about the new oil:</strong> if you choose the subject “News about the new oil” in the form and tick the "
-      "corresponding box, we store your name, your email address and the time of your consent in order to email you about the new oil from "
+      "corresponding box, we store your email address, your name (if given) and the time of your consent in order to email you about the new oil from "
       "Belvedere. The legal basis is your consent (Art. 6(1)(a) GDPR). It is voluntary and you can withdraw it at any time: "
       f"a short email to {L['email']} is enough. Withdrawal does not affect the lawfulness of processing before it. We keep "
       "this data until you withdraw your consent and do not pass it on for advertising purposes.</p>"
     + "<h2>6. Contact by email or phone</h2><p>If you contact us by email or phone, we process your details only to "
       "handle your enquiry (Art. 6(1)(b) and (f) GDPR) and delete them when they are no longer needed.</p>"
     + "<h2>7. Cookies and local storage</h2><p>This website sets no cookies and stores no information on your device – the GoatCounter statistics work without them too. "
-      "A cookie banner is therefore not required.</p>"
+      "The only exception: if you switch off the statistics (section 4), your browser stores the entry “skipgc” at your request. A cookie banner is not required.</p>"
     + "<h2>8. Your rights</h2><p>You have the right of access (Art. 15), rectification (Art. 16), erasure (Art. 17), "
       "restriction of processing (Art. 18), data portability (Art. 20) and to object (Art. 21 GDPR). You may withdraw "
       "any consent at any time with effect for the future.</p>"
@@ -393,8 +394,8 @@ PRIVACY_PAGE = section(
       f"supervisory authority, in particular in the member state of your residence. Our competent authority is: "
       f"{L['authority_privacy']}.</p>"
     + "<h2>10. Security</h2><p>This website uses SSL/TLS encryption (HTTPS).</p>"
-    + "<h2>11. Obligation to provide data</h2><p>You are not obliged to provide us with personal data. Without an email "
-      "address, however, we cannot reply to your enquiry.</p>"
+    + "<h2>11. Obligation to provide data</h2><p>You are not obliged to provide us with personal data. In the contact form only your email address and your message are required; for the subject “News about the new oil” only your email address. Your name is optional. Without an email "
+      "address we cannot reply to you.</p>"
     + f"<p class='fineprint'>Last updated: {LEGAL_DATE['en']}</p>"
     + "</div>")
 

@@ -481,3 +481,12 @@ figcaption,.gallery figcaption{font-size:1.0625rem}
 }
 /* Sprungziel: Überzeile über der Überschrift bleibt unter der festen Kopfzeile sichtbar */
 .kicker + h2[id]{scroll-margin-top:3rem}
+/* Paket A: Formular-Hinweis, Abschalten der Reichweitenmessung, Kennzeichnung allgemeiner Informationen */
+.form-privacy{font-size:.875rem;color:var(--ink-soft);margin:.8rem 0 0}
+.newtab{white-space:nowrap}
+.btn--quiet{background:transparent;color:var(--night);border-color:var(--olive)}
+.btn--quiet:hover{background:rgba(79,106,28,.1);color:var(--night);border-color:var(--olive)}
+.gc-optout{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1rem}
+.gc-optout [data-gc-state]{font-size:.875rem;color:var(--ink-soft)}
+.claim-flag{font-size:.9375rem}
+.table-wrap:focus-visible{outline:2px solid var(--olive);outline-offset:3px}

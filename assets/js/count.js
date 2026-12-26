@@ -27,7 +27,7 @@
 			e: !!(vars.event || goatcounter.event),
 			s: window.screen.width,
 			b: is_bot(),
-			q: location.search,
+			q: '',  // Villa Belvedere: keine URL-Parameter (z. B. ?tema=…) an GoatCounter übertragen
 		}
 
 		var rcb, pcb, tcb  // Save callbacks to apply later.
@@ -96,7 +96,7 @@
 			if (a.hostname.replace(/^www\./, '') === location.hostname.replace(/^www\./, ''))
 				loc = a
 		}
-		return (loc.pathname + loc.search) || '/'
+		return loc.pathname || '/'  // Villa Belvedere: ohne URL-Parameter
 	}
 
 	// Run function after DOM is loaded.
