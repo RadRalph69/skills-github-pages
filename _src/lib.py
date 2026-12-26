@@ -1,4 +1,5 @@
 """Hilfsfunktionen für die Inhaltsdateien (content_*.py)."""
+import re
 import os
 from functools import lru_cache
 from html import escape
@@ -120,11 +121,12 @@ def band(image, alt, quote, cite):
             f'<div class="wrap band-text"><blockquote><p>{quote}</p><footer>{cite}</footer></blockquote></div></section>')
 
 
-def table(caption, head, rows, note=None):
+def table(caption, head, rows, note=None, label=None):
     th = "".join(f'<th scope="col">{h}</th>' for h in head)
     tr = "".join("<tr>" + f'<th scope="row">{r[0]}</th>' + "".join(f"<td>{c}</td>" for c in r[1:]) + "</tr>" for r in rows)
     n = f'<p class="table-note">{note}</p>' if note else ""
-    return f'<div class="table-wrap"><table class="data"><caption>{caption}</caption><thead><tr>{th}</tr></thead><tbody>{tr}</tbody></table></div>{n}'
+    lab = re.sub(r"<[^>]+>", "", label or caption).replace('"', "&quot;")
+    return f'<div class="table-wrap" tabindex="0" role="region" aria-label="{lab}"><table class="data"><caption>{caption}</caption><thead><tr>{th}</tr></thead><tbody>{tr}</tbody></table></div>{n}'
 
 
 def note(text, cls="note"):
@@ -167,13 +169,15 @@ def cta_band(title, hid, text, button):
 def contact_form(F, lang):
     from config import FORM_ENDPOINT
     keys = ["olio", "nuovo", "storia", "visita", "stampa", "altro"]
-    opts = "".join(f'<option data-k="{k}">{t}</option>' for k, t in zip(keys, F["topics"]))
-    privacy = F["privacy"].replace("{link}", f'<a href="{{{{link:privacy}}}}">{F["privacy_link"]}</a>')
+    opts = "".join(f'<option value="{k}">{t}</option>' for k, t in zip(keys, F["topics"]))
+    privacy = F["privacy"].replace(
+        "{link}", f'<a href="{{{{link:privacy}}}}" target="_blank" rel="noopener">{F["privacy_link"]}</a>'
+                  f' <span class="newtab">{F["newtab"]}</span>')
     return f"""<form class="form" action="{FORM_ENDPOINT}" method="POST" data-js-form
       data-ok="{F['ok']}" data-err="{F['err']}" data-sending="{F['sending']}">
   <p class="form-req"><span aria-hidden="true">*</span> {F['required']}</p>
-  <div class="field"><label for="f-name">{F['name']} <span aria-hidden="true">*</span></label>
-    <input id="f-name" name="name" type="text" autocomplete="name" required maxlength="120"></div>
+  <div class="field"><label for="f-name">{F['name']}</label>
+    <input id="f-name" name="name" type="text" autocomplete="name" maxlength="120"></div>
   <div class="field"><label for="f-email">{F['email']} <span aria-hidden="true">*</span></label>
     <input id="f-email" name="email" type="email" autocomplete="email" required maxlength="200"></div>
   <div class="field"><label for="f-topic">{F['topic']}</label>
@@ -184,10 +188,9 @@ def contact_form(F, lang):
     <input id="f-hp" name="_gotcha" type="text" tabindex="-1" autocomplete="off"></div>
   <input type="hidden" name="_language" value="{lang}">
   <div class="field field--check" data-news><input id="f-news" name="new_oil_consent" type="checkbox" value="yes">
-    <label for="f-news">{F['news']} <span aria-hidden="true" data-news-star hidden>*</span></label></div>
-  <div class="field field--check"><input id="f-privacy" name="privacy_consent" type="checkbox" value="yes" required>
-    <label for="f-privacy">{privacy} <span aria-hidden="true">*</span></label></div>
+    <label for="f-news">{F['news']}</label></div>
   <button class="btn" type="submit">{F['send']}</button>
+  <p class="form-privacy">{privacy}</p>
   <p class="form-status" role="status" aria-live="polite"></p>
 </form>"""
 

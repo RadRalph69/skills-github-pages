@@ -22,6 +22,30 @@ from config import SITE_URL, FORM_ENDPOINT, LEGAL, BRAND, SOCIAL, GOATCOUNTER  #
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = (urlparse(SITE_URL).path.rstrip("/") + "/") or "/"
 TODAY = datetime.date.today().isoformat()
+# Änderungsdatum je Seite: Bleibt der Inhalt einer Seite gleich, bleibt auch ihr bisheriges Datum stehen
+# (dateModified / lastmod). Nur Seiten, deren Inhalt sich wirklich ändert, bekommen das heutige Datum.
+DATE_MARK = "__DATE_MODIFIED__"
+MODIFIED = {}
+
+
+def _normalize(html):
+    html = re.sub(r'"dateModified":"\d{4}-\d{2}-\d{2}"', '"dateModified":""', html)
+    html = html.replace(f'"dateModified":"{DATE_MARK}"', '"dateModified":""')
+    return re.sub(r"\?v=[0-9a-f]{8}", "", html)
+
+
+def stamp(rel, html, lang, key):
+    """Setzt das Änderungsdatum: das alte, wenn sich die Seite nicht geändert hat, sonst heute."""
+    path = os.path.join(ROOT, rel)
+    date = TODAY
+    if os.path.exists(path):
+        with open(path, encoding="utf-8") as f:
+            old = f.read()
+        m = re.search(r'"dateModified":"(\d{4}-\d{2}-\d{2})"', old)
+        if m and _normalize(old) == _normalize(external_new_tab(html)):
+            date = m.group(1)
+    MODIFIED[(lang, key)] = date
+    return html.replace(DATE_MARK, date)
 
 
 def _ver(rel):
@@ -113,8 +137,6 @@ def json_ld(lang, key, page):
         "description": CONTENT[lang].PAGES["home"]["description"],
         "foundingLocation": {"@type": "Place", "name": "Monte Pisano, Toscana, Italia"},
         "sameAs": [u for _, u in SOCIAL],
-        "founder": [{"@type": "Person", "name": "Ralph Striewski"},
-                    {"@type": "Person", "name": "Christina Striewski"}],
     }
     site = {
         "@type": "WebSite", "@id": SITE_URL + "/#website", "url": SITE_URL + "/",
@@ -125,7 +147,7 @@ def json_ld(lang, key, page):
         "@type": ptype, "@id": url(key, lang, True) + "#webpage", "url": url(key, lang, True),
         "name": page["title"], "description": page["description"], "inLanguage": lang,
         "isPartOf": {"@id": SITE_URL + "/#website"}, "about": {"@id": SITE_URL + "/#org"},
-        "dateModified": TODAY,
+        "dateModified": DATE_MARK,
     }
     if page.get("hero"):
         web["primaryImageOfPage"] = SITE_URL + "/assets/img/" + __import__("lib").fallback_jpg(page["hero"])
@@ -144,7 +166,7 @@ def json_ld(lang, key, page):
             "mainEntityOfPage": {"@id": url(key, lang, True) + "#webpage"},
             "author": {"@id": SITE_URL + "/#org"}, "publisher": {"@id": SITE_URL + "/#org"},
             "image": SITE_URL + "/assets/img/" + __import__("lib").fallback_jpg(page["hero"]),
-            "datePublished": "2026-11-23", "dateModified": TODAY,
+            "datePublished": "2026-11-23", "dateModified": DATE_MARK,
         })
     return json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False, separators=(",", ":"))
 
@@ -210,11 +232,11 @@ def breadcrumb(lang, key, page):
             f'<li><span aria-current="page">{page.get("nav", page["h1"])}</span></li></ol></nav>')
 
 
-def footer(lang):
+def footer(lang, key="home"):
     ui = CONTENT[lang].UI
     nav = "".join(f'<li><a href="{url(k, lang)}">{ui["nav"][k]}</a></li>' for k in NAV)
     legal = "".join(f'<li><a href="{url(k, lang)}">{ui["nav"][k]}</a></li>' for k in ("legal", "privacy", "sitemap"))
-    langs = " · ".join(f'<a href="{url("home", l)}" hreflang="{l}" lang="{l}">{LANG_NAME[l]}</a>' for l in LANGS)
+    langs = " · ".join(f'<a href="{url(key, l)}" hreflang="{l}" lang="{l}">{LANG_NAME[l]}</a>' for l in LANGS)
     social = " · ".join(f'<a href="{u}" rel="me noopener">{n}</a>' for n, u in SOCIAL)
     return f"""<footer class="site-footer">
   <div class="wrap footer-grid">
@@ -222,7 +244,7 @@ def footer(lang):
       <p class="footer-brand">{LOGO}<span>{BRAND}</span></p>
       <p>{ui['footer_claim']}</p>
       <address>{LEGAL['company']}<br>{LEGAL['street']}<br>{LEGAL['zip_city']} – {COUNTRY[lang]}<br>
-      {ui['vat']}: {LEGAL['vat']}</address>
+      {ui['vat']}: IT {LEGAL['vat']}</address>
       <p class="footer-h">{FOLLOW[lang]}</p>
       <p>{social}</p>
     </div>
@@ -267,6 +289,7 @@ def render(lang, key):
 <link rel="preload" href="{BASE}assets/fonts/cormorant-garamond-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{BASE}assets/css/style.css?v={_ver('assets/css/style.css')}">
 <noscript><link rel="stylesheet" href="{BASE}assets/css/nojs.css?v={_ver('assets/css/nojs.css')}"></noscript>
+<link rel="icon" href="{BASE}favicon.ico" sizes="32x32">
 <link rel="icon" href="{BASE}favicon.svg" type="image/svg+xml">
 <link rel="icon" href="{BASE}assets/img/icon-192.png" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="{BASE}assets/img/apple-touch-icon.png">
@@ -293,7 +316,7 @@ def render(lang, key):
 {breadcrumb(lang, key, page)}
 {main}
 </main>
-{footer(lang)}
+{footer(lang, key)}
 </body>
 </html>
 """
@@ -327,6 +350,7 @@ def page_404():
 <title>404 | {BRAND}</title>
 <meta name="robots" content="noindex">
 <link rel="stylesheet" href="{BASE}assets/css/style.css?v={_ver('assets/css/style.css')}">
+<link rel="icon" href="{BASE}favicon.ico" sizes="32x32">
 <link rel="icon" href="{BASE}favicon.svg" type="image/svg+xml">
 </head>
 <body class="page-404">
@@ -353,7 +377,7 @@ def sitemap_xml():
             page = CONTENT[lang].PAGES[key]
             out.append("  <url>")
             out.append(f"    <loc>{url(key, lang, True)}</loc>")
-            out.append(f"    <lastmod>{TODAY}</lastmod>")
+            out.append(f"    <lastmod>{MODIFIED.get((lang, key), TODAY)}</lastmod>")
             out.append(f"    <priority>{PRIORITY.get(key, '0.5')}</priority>")
             for l in LANGS:
                 out.append(f'    <xhtml:link rel="alternate" hreflang="{l}" href="{url(key, l, True)}"/>')
@@ -393,7 +417,8 @@ def main():
     for lang in LANGS:
         CONTENT[lang].PAGES["sitemap"]["body"] = sitemap_page_body(lang)
         for key in SLUGS:
-            write(SLUGS[key][lang] + "index.html", render(lang, key))
+            rel = SLUGS[key][lang] + "index.html"
+            write(rel, stamp(rel, render(lang, key), lang, key))
             count += 1
     write("404.html", page_404())
     write("sitemap.xml", sitemap_xml())

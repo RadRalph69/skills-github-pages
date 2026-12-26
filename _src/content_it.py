@@ -59,7 +59,7 @@ HOME = (
             "Il tramonto dal nostro giardino, sulla pianura di Pisa fino al mare")),
         "section--cream", label="intro")
     + '<section class="facts-band" aria-label="Villa Belvedere in cifre"><div class="wrap">'
-    + facts([("1536", "anno di fondazione del podere"), ("2.320", "olivi su terrazze in pietra a secco"),
+    + facts([("1536", "origine del podere"), ("2.320", "olivi su terrazze in pietra a secco"),
              ("135 m", "di altitudine sul Monte Pisano"), ("Bio", "agricoltura biologica certificata")])
     + "</div></section>"
     + section(
@@ -75,7 +75,7 @@ HOME = (
     + section(
         h2("Voci sul nostro olio", "voci", "Recensioni")
         + '<p class="section-intro">Cosa dicono del nostro olio chi lo ha assaggiato: esperti, amici e ospiti.</p>'
-        + testimonials([('<p>Per me l’olio Belvedere di Ralph e Christina Striewski è una vera sorpresa. Sapendo con quanta ambizione si sono messi all’opera, le mie aspettative anche per il primo raccolto, quello del 2026, erano già alte. Eppure sono state superate.</p><p>Dal punto di vista stilistico l’olio è decisamente fruttato, con note aromatiche tipiche che ricordano gli agrumi e l’erba appena tagliata. In bocca è sorprendentemente denso, con una piacevole persistenza e una delicata piccantezza nel finale. Al primo colpo i due hanno realizzato un olio d’oliva di altissimo livello. Complimenti!</p>', 'Toni Wallner', 'Sommelier diplomato e commerciante di vini · <a href="https://falstaff-weinhandel.de/" rel="noopener">falstaff-weinhandel.de</a>', 'Tradotto dal tedesco', None), ('<p>Ho avuto il piacere di degustare questo olio extravergine di oliva e l’ho trovato davvero eccellente. Si presenta con un fruttato intenso e avvolgente, caratterizzato da piacevoli note di carciofo, accompagnate da una piccantezza di media intensità, ben equilibrata e armoniosa.</p><p>Al palato risulta morbido, rotondo ed equilibrato, con una piacevole persistenza che ne esalta le caratteristiche organolettiche. È un olio che esprime pienamente la tipicità e l’identità del territorio toscano, rispecchiando fedelmente i tratti distintivi degli oli del Monte Pisano.</p><p>Un prodotto di grande qualità, autentica espressione del suo territorio, che racconta attraverso i suoi profumi e sapori la tradizione olivicola toscana.</p>', 'Nico Baroni', 'Agronomo, Tecnico ed Esperto degli oli di oliva vergini ed extravergini', None, None), ('<p>Belvedere ha duemila anni di storia romana e toscana. Quando nel 1986 abbiamo rilevato la proprietà dal conte Agostini, era un castello della Bella Addormentata, con 2500 olivi secolari nascosti sotto siepi di rovi alte dieci metri. Dopo il recupero dell’oliveto e la registrazione come azienda biologica, Belvedere è diventato un paradiso naturale, con vista sul mare e sulle isole dell’Arcipelago toscano.</p><p>Negli ultimi 160 anni il meraviglioso olio di Belvedere ha vinto molte medaglie d’oro e d’argento, da Palermo e Londra fino all’Esposizione universale di Parigi del 1867. La nostra famiglia e i tanti amici hanno trascorso qui quarant’anni bellissimi. Siamo felici di aver trovato in Christina e Ralph Striewski i successori ideali per portare avanti questa azienda storica.</p>', 'Simone e Rolf Freitag', 'Precedenti proprietari di Belvedere · dicembre 2026', 'Tradotto dal tedesco', 'rolf-freitag', 'Rolf Freitag')])
+        + testimonials([('<p>Per me l’olio Belvedere di Ralph e Christina Striewski è una vera sorpresa. Sapendo con quanta ambizione si sono messi all’opera, le mie aspettative anche per il primo raccolto, quello del 2026, erano già alte. Eppure sono state superate.</p><p>Dal punto di vista stilistico l’olio è decisamente fruttato, con note aromatiche tipiche che ricordano gli agrumi e l’erba appena tagliata. In bocca è sorprendentemente denso, con una piacevole persistenza e una delicata piccantezza nel finale. Al primo colpo i due hanno realizzato un olio d’oliva di altissimo livello. Complimenti!</p>', 'Toni Wallner', 'Sommelier diplomato e commerciante di vini · <a href="https://falstaff-weinhandel.de/" rel="noopener">falstaff-weinhandel.de</a>', 'Tradotto dal tedesco', None), ('<p>Ho avuto il piacere di degustare questo olio extravergine di oliva e l’ho trovato davvero eccellente. Si presenta con un fruttato intenso e avvolgente, caratterizzato da piacevoli note di carciofo, accompagnate da una piccantezza di media intensità, ben equilibrata e armoniosa.</p><p>Al palato risulta morbido, rotondo ed equilibrato, con una piacevole persistenza che ne esalta le caratteristiche organolettiche. È un olio che esprime pienamente la tipicità e l’identità del territorio toscano, rispecchiando fedelmente i tratti distintivi degli oli del Monte Pisano.</p><p>Un prodotto di grande qualità, autentica espressione del suo territorio, che racconta attraverso i suoi profumi e sapori la tradizione olivicola toscana.</p>', 'Nico Baroni', 'Agronomo, Tecnico ed Esperto degli oli di oliva vergini ed extravergini', None, None), ('<p>Belvedere ha duemila anni di storia romana e toscana. Quando nel 1986 abbiamo rilevato la proprietà dal conte Agostini, era un castello della Bella Addormentata, con 2500 olivi secolari nascosti sotto siepi di rovi alte dieci metri. Dopo il recupero dell’oliveto e la registrazione come azienda biologica, Belvedere è diventato un paradiso naturale, con vista sul mare e sulle isole dell’Arcipelago toscano.</p><p>Negli ultimi 160 anni il meraviglioso olio di Belvedere ha vinto molte medaglie d’oro e d’argento, da Palermo e Londra fino all’Esposizione universale di Parigi del 1867. La nostra famiglia e i tanti amici hanno trascorso qui quarant’anni bellissimi. Siamo felici di aver trovato in Christina e Ralph Striewski i successori ideali per portare avanti questa azienda storica.</p>', 'Simone e Rolf Freitag', 'Precedenti proprietari di Belvedere · dicembre 2026', 'Tradotto dal tedesco · Le medaglie le ricevette nell’Ottocento l’olio della Tenuta, non il nostro olio di oggi.', 'rolf-freitag', 'Rolf Freitag')])
         + cta_hint('Vuoi conoscere il nostro olio?', 'Scrivici', 'olio', 'home-stimmen'),
         "section--dark", label="voci")
     + band("oliveto-sera-pianura", "L’oliveto di Villa Belvedere nella luce della sera, con vista sulla pianura di Pisa fino al mare",
@@ -176,16 +176,16 @@ ENERGIA = (
     section(split(
         h2("Che cos’è un olio extravergine d’oliva?", "evo", "Le basi")
         + "<p>L’olio extravergine d’oliva è il succo dell’oliva, ottenuto <strong>solo con mezzi meccanici</strong>: "
-          "le olive vengono lavate, frante, gramolate e separate, senza solventi e senza raffinazione. È la "
-          "categoria più alta prevista dalla normativa europea.</p>"
-          "<p>Per potersi chiamare «extravergine», un olio deve rispettare parametri chimici precisi e superare "
-          "l’esame di un panel di assaggiatori: deve avere un fruttato percepibile e <strong>nessun difetto</strong>.</p>",
+          "le olive vengono lavate, frante, gramolate e separate, senza solventi e senza raffinazione. La normativa europea "
+          "distingue più categorie di olio d’oliva; l’extravergine è la prima.</p>"
+          "<p>Vale per ogni olio di questa categoria: per potersi chiamare «extravergine» deve rispettare parametri chimici precisi e superare "
+          "l’esame di un panel di assaggiatori. Sono richiesti un fruttato percepibile e <strong>nessun difetto sensoriale</strong>.</p>",
         fig("olio-versato-2026", "Olio extravergine verde-oro versato da una bottiglia su un piatto bianco", "Il colore verde-oro del nostro olio nuovo 2026")),
         label="evo")
     + section(
         h2("I parametri di legge", "parametri")
-        + table("Limiti per la categoria extravergine (Reg. delegato (UE) 2022/2104) e valori del nostro olio",
-                ["Parametro", "Limite extravergine", "Il nostro olio 2026"],
+        + table("Valori scelti dall’analisi del campione del raccolto 2026 e limiti per la categoria extravergine (Reg. delegato (UE) 2022/2104)",
+                ["Parametro", "Limite extravergine", "Campione raccolto 2026"],
                 [["Acidità libera (acido oleico)", "≤ 0,80 %", "0,35 %"],
                  ["Numero di perossidi", "≤ 20 mEq O₂/kg", "7,6 mEq O₂/kg"],
                  ["K232", "≤ 2,50", "<span class=\"pending\">in attesa</span>"],
@@ -193,7 +193,7 @@ ENERGIA = (
                  ["Mediana dei difetti", "= 0", "<span class=\"pending\">in attesa</span>"],
                  ["Mediana del fruttato", "> 0", "<span class=\"pending\">in attesa</span>"],
                  ["Polifenoli totali", "nessun limite di legge", "<strong>378 mg/kg</strong>"]],
-                "Rapporto di prova n. 2026-7563 del 23/10/2026, Enolab Service S.r.l., Capannoli (PI); campione della raccolta del 3 ottobre 2026. Polifenoli totali espressi come acido gallico. I valori mancanti seguiranno con le prossime analisi.")
+                "Rapporto di prova n. 2026-7563 del 23/10/2026, Enolab Service S.r.l., Capannoli (PI); campione della raccolta del 3 ottobre 2026. Polifenoli totali espressi come acido gallico. Per la classificazione completa mancano ancora K232, K270 e l’assaggio del panel: questi valori sono in attesa. Sugli schermi stretti la tabella scorre di lato.")
         + cta_hint('Il rapporto di laboratorio completo te lo inviamo volentieri.', 'Richiedi il rapporto', 'olio', 'energia-labor'),
         "section--cream", label="parametri")
     + section(split(
@@ -210,7 +210,8 @@ ENERGIA = (
         rev=True), label="polifenoli")
     + section(
         h2("Cosa dice la scienza – e cosa dice la legge", "claim")
-        + note("<p><strong>Indicazione sulla salute autorizzata (Reg. (UE) n. 432/2012):</strong> «I polifenoli dell’olio "
+        + note("<p class='claim-flag'><strong>Informazione generale.</strong> Per il raccolto 2026 non utilizziamo l’indicazione che segue.</p>"
+               "<p><strong>Indicazione sulla salute autorizzata (Reg. (UE) n. 432/2012):</strong> «I polifenoli dell’olio "
                "d’oliva contribuiscono alla protezione dei lipidi ematici dallo stress ossidativo.» L’effetto benefico "
                "si ottiene con l’assunzione giornaliera di 20 g di olio d’oliva.</p>"
                "<p>L’indicazione può essere utilizzata solo per oli che contengono <strong>almeno 5 mg di idrossitirosolo "
@@ -306,7 +307,7 @@ FORM = {
     "topics": ["Informazioni sull’olio", "Notizie sull’olio nuovo", "Storia della Villa", "Visita all’oliveto", "Stampa e media", "Altro"],
     "message": "Messaggio",
     "news": "Sì, scrivetemi un’e-mail quando ci sono novità sull’olio nuovo. Posso revocare il consenso in qualsiasi momento.",
-    "privacy": "Ho preso visione dell’{link}.",
+    "privacy": "Cosa succede ai tuoi dati lo trovi nella nostra {link}.", "newtab": "(si apre in una nuova scheda)",
     "privacy_link": "informativa sulla privacy", "send": "Invia messaggio", "required": "Campi obbligatori",
     "ok": "Grazie! Il tuo messaggio è stato inviato. Ti risponderemo al più presto.",
     "err": "Si è verificato un errore. Riprova oppure scrivici direttamente via e-mail.",
@@ -321,7 +322,7 @@ CONTATTI = section(
     + note("Il modulo serve esclusivamente per domande e informazioni. Tramite questo sito non si accettano "
            "ordini e non si concludono contratti.")
     + f"<h3>Contatto diretto</h3><address>{L['company']}<br>{L['street']}<br>{L['zip_city']}<br>{L['country']}<br>"
-      f"Tel.: {L['phone']}<br>E-mail: {L['email']}</address>"
+      f"Tel.: <a href=\"tel:{L['phone'].replace(' ', '')}\">{L['phone']}</a><br>E-mail: <a href=\"mailto:{L['email']}\">{L['email']}</a></address>"
     + "<h3>Come raggiungerci</h3><p>Villa Belvedere si trova sulle pendici del Monte Pisano, a San Giuliano Terme, "
       "a pochi chilometri da Pisa. Le indicazioni stradali sono disponibili su richiesta. Per una visita ti preghiamo "
       "di contattarci prima: l’oliveto è un luogo di lavoro.</p>"
@@ -334,8 +335,8 @@ LEGAL_PAGE = section(
     '<div class="prose legal">'
     + "<h2>Informazioni ai sensi del § 5 DDG (Germania) e dell’art. 2250 c.c. / art. 35 DPR 633/1972 (Italia)</h2>"
     + f"<p><strong>{L['company']}</strong><br>di {L['owner']}<br>{L['legal_form']}<br>{L['street']}<br>{L['zip_city']}<br>{L['country']}</p>"
-    + f"<h3>Contatti</h3><p>Telefono: {L['phone']}<br>E-mail: {L['email']}<br>PEC: {L['pec']}</p>"
-    + f"<h3>Dati fiscali e registro</h3><p>Partita IVA: {L['vat']}<br>Codice fiscale: {L['tax_code']}<br>"
+    + f"<h3>Contatti</h3><p>Telefono: <a href='tel:{L['phone'].replace(' ', '')}'>{L['phone']}</a><br>E-mail: <a href='mailto:{L['email']}'>{L['email']}</a><br>PEC: <a href='mailto:{L['pec']}'>{L['pec']}</a></p>"
+    + f"<h3>Dati fiscali e registro</h3><p>Partita IVA: IT {L['vat']}<br>Codice fiscale: {L['tax_code']}<br>"
       f"Iscrizione: {L['register']}, {L['rea']}</p>"
     + f"<h3>Controllo biologico</h3><p>Organismo di controllo: {L['bio_body']}<br>Codice: {L['bio_code']}<br>Origine: {L['bio_origin']}</p>"
     + f"<h3>Responsabile dei contenuti</h3><p>{L['content_responsible']}, {L['street']}, {L['zip_city']} (§ 18 c. 2 MStV)</p>"
@@ -343,12 +344,7 @@ LEGAL_PAGE = section(
       "Non offre prodotti in vendita, non indica prezzi e non consente di concludere contratti a distanza.</p>"
     + "<h3>Risoluzione delle controversie</h3><p>Non siamo obbligati né disponibili a partecipare a procedure di "
       "risoluzione delle controversie dinanzi a un organismo di conciliazione per i consumatori.</p>"
-    + "<h3>Responsabilità per i contenuti</h3><p>I contenuti di questo sito sono stati redatti con la massima cura. "
-      "Non possiamo tuttavia garantirne la completezza, l’esattezza e l’attualità. Le informazioni sulle "
-      "proprietà dell’olio hanno carattere generale e non costituiscono consiglio medico.</p>"
-    + "<h3>Responsabilità per i link</h3><p>Il sito contiene link a siti esterni, sui cui contenuti non abbiamo "
-      "alcuna influenza. Al momento del collegamento non erano riconoscibili contenuti illeciti. In caso di "
-      "segnalazione di violazioni, rimuoveremo immediatamente tali link.</p>"
+    + "<h3>Avvertenza</h3><p>Le informazioni sulle proprietà dell’olio hanno carattere generale e non costituiscono consiglio medico.</p>"
     + "<h3>Crediti fotografici</h3>" + credits_list("it") + "<h3>Diritto d’autore e immagini</h3><p>Testi, immagini e grafiche di questo sito sono protetti dal diritto "
       "d’autore. Ogni utilizzo al di fuori dei limiti di legge richiede il nostro consenso scritto.</p>"
       "<p>Le illustrazioni di persone e paesaggi sono immagini create digitalmente e, in parte, generate con "
@@ -362,9 +358,9 @@ PRIVACY_PAGE = section(
     + "<h2>1. Titolare del trattamento</h2>"
     + f"<p>{L['company']}, {L['owner']}, {L['street']}, {L['zip_city']}, {L['country']} – E-mail: {L['email']}, "
       f"Tel.: {L['phone']}.</p>"
-    + "<h2>2. In sintesi</h2><p>Questo sito non utilizza cookie, strumenti di tracciamento, pubblicità, social plugin, "
+    + "<h2>2. In sintesi</h2><p>Questo sito non utilizza cookie, pubblicità, social plugin, "
       "mappe o caratteri tipografici di terzi. I font sono ospitati sul nostro server. Trattiamo dati personali "
-      "soltanto quando ciò è tecnicamente necessario per mostrare il sito o quando ci contatti. Per una statistica anonima delle visite utilizziamo GoatCounter, senza cookie e senza memorizzare indirizzi IP (vedi punto 4).</p>"
+      "soltanto quando ciò è tecnicamente necessario per mostrare il sito o quando ci contatti. Per una statistica delle visite senza cookie utilizziamo GoatCounter; gli indirizzi IP non vengono memorizzati (vedi punto 4).</p>"
     + "<h2>3. Hosting e file di log</h2><p>Il sito è ospitato da GitHub Pages, un servizio di GitHub, Inc., "
       "88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Quando visiti il sito, il server registra "
       "automaticamente dati tecnici (indirizzo IP, data e ora, pagina richiesta, browser, sistema operativo, "
@@ -373,17 +369,22 @@ PRIVACY_PAGE = section(
       "efficiente). GitHub può trattare dati negli USA; GitHub è certificata ai sensi dell’EU-U.S. Data Privacy "
       "Framework (art. 45 GDPR). Ulteriori informazioni: "
       "<a href='https://docs.github.com/it/site-policy/privacy-policies/github-general-privacy-statement' rel='noopener'>informativa privacy di GitHub</a>.</p>"
-    + "<h2>4. Statistiche delle visite con GoatCounter</h2><p>Per sapere quante persone visitano il nostro sito e quali pagine vengono lette utilizziamo il servizio di analisi web GoatCounter (gestito da Martin Tournoij, Irlanda; server presso Hetzner Online GmbH in Germania e Finlandia). Quando apri una pagina, il tuo browser invia a GoatCounter una richiesta con: pagina visitata, titolo della pagina, URL di provenienza (referrer), larghezza dello schermo e i dati tecnici che ogni browser trasmette (indirizzo IP, identificativo del browser, lingua). GoatCounter elabora questi dati solo in forma aggregata (ad es. browser, sistema operativo, paese, lingua) e non memorizza né indirizzi IP né l’identificativo completo del browser né un ID del visitatore. GoatCounter conta inoltre in forma anonima quante volte vengono cliccati i nostri pulsanti di contatto. Non vengono impostati cookie né salvate informazioni sul tuo dispositivo; non ci è possibile risalire a singole persone.</p><p>La base giuridica è l’art. 6, par. 1, lett. f GDPR (legittimo interesse a una valutazione anonima dell’utilizzo del nostro sito). Lo script di conteggio si trova sul nostro server; i dati sono trattati esclusivamente nell’UE. Puoi opporti al conteggio disattivando JavaScript nel browser o utilizzando un blocco dei contenuti. Ulteriori informazioni: <a href='https://www.goatcounter.com/help/privacy' rel='noopener'>informativa privacy di GoatCounter</a>.</p>"
+    + "<h2>4. Statistiche delle visite con GoatCounter</h2><p>Per sapere quante persone visitano il nostro sito e quali pagine vengono lette utilizziamo il servizio di analisi web GoatCounter (gestito da Martin Tournoij, Irlanda; server presso Hetzner Online GmbH in Germania e Finlandia).</p>"
+      "<p><strong>Cosa viene trasmesso:</strong> quando apri una pagina, il tuo browser invia a GoatCounter l’indirizzo della pagina senza parametri (ad es. /contatti/, ma non ?tema=…), il titolo della pagina, l’URL di provenienza (referrer), la larghezza dello schermo e i dati che ogni browser trasmette (indirizzo IP, identificativo del browser, lingua). GoatCounter conta inoltre i clic sui pulsanti che portano al modulo di contatto: nell’intestazione, nel menu, il pulsante fluttuante e i pulsanti all’interno delle pagine. Viene trasmesso solo il nome del pulsante (ad es. «cta-kopfzeile»).</p>"
+      "<p><strong>Cosa viene conservato:</strong> per riconoscere le visite ripetute, GoatCounter calcola un valore di controllo da indirizzo IP e identificativo del browser. Indirizzo IP, identificativo del browser e questo valore restano solo nella memoria di lavoro e vengono cancellati al più tardi dopo 8 ore. In modo permanente vengono conservati solo dati aggregati (ad es. visite per pagina, browser, sistema operativo, paese, dimensione dello schermo), senza indirizzo IP e senza ID del visitatore. Non vengono impostati cookie; non ci è possibile risalire a singole persone.</p>"
+      "<p>La base giuridica è l’art. 6, par. 1, lett. f GDPR (legittimo interesse a una valutazione dell’utilizzo del sito con il minimo di dati). Lo script di conteggio si trova sul nostro server; i dati sono trattati nell’UE. Ulteriori informazioni: <a href='https://www.goatcounter.com/help/privacy' rel='noopener'>informativa privacy di GoatCounter</a>.</p>"
+      "<p><strong>Opposizione:</strong> puoi disattivare il conteggio in questo browser con un clic. Il browser lo ricorda con la voce «skipgc» nella memoria locale; nient’altro viene salvato. Anche un blocco dei contenuti o JavaScript disattivato impediscono il conteggio.</p>"
+      '<p class="gc-optout"><button type="button" class="btn btn--quiet" data-gc-toggle hidden data-label-off="Disattiva le statistiche" data-label-on="Riattiva le statistiche">Disattiva le statistiche</button> <span data-gc-state data-on="Il conteggio è attivo in questo browser." data-off="Il conteggio è disattivato in questo browser." role="status"></span></p>'
     + "<h2>5. Modulo di contatto</h2>"
-    + f"<p>Se ci scrivi tramite il modulo di contatto, i dati inseriti (nome, e-mail, argomento, messaggio) "
+    + f"<p>Se ci scrivi tramite il modulo di contatto, i dati inseriti (e-mail, argomento, messaggio e, se indicato, nome) "
       f"vengono trasmessi tramite il servizio {FP['name']} (USA), che ce li inoltra via e-mail. "
       f"Il fornitore può trattare i dati negli {FP['country']}; il trasferimento avviene sulla base "
       f"dell’EU-U.S. Data Privacy Framework o di clausole contrattuali standard (art. 46 GDPR). "
-      f"Informativa del fornitore: <a href='{FP['privacy_url']}' rel='noopener'>{FP['privacy_url']}</a>.</p>"
+      f"Informativa del fornitore: <a href='{FP['privacy_url']}' rel='noopener'>informativa privacy di Formspree</a>.</p>"
       "<p>Base giuridica: art. 6, par. 1, lett. f) GDPR (legittimo interesse a rispondere alle richieste); se la richiesta riguarda la conclusione di un contratto, anche art. 6, par. 1, lett. b) GDPR. I dati vengono cancellati quando la richiesta è "
       "evasa, salvo obblighi di conservazione previsti dalla legge.</p>"
       "<p><strong>Notizie sull’olio nuovo:</strong> se nel modulo scegli l’argomento «Notizie sull’olio nuovo» e spunti la "
-      "relativa casella, conserviamo il tuo nome, il tuo indirizzo e-mail e il momento del consenso per informarti via e-mail "
+      "relativa casella, conserviamo il tuo indirizzo e-mail, il tuo nome (se indicato) e il momento del consenso per informarti via e-mail "
       "sull’olio nuovo di Belvedere. La base giuridica è il tuo consenso (art. 6, par. 1, lett. a) GDPR). Il consenso è "
       f"facoltativo e puoi revocarlo in qualsiasi momento: basta una breve e-mail a {L['email']}. La revoca non pregiudica "
       "la liceità del trattamento effettuato in precedenza. Conserviamo questi dati fino alla revoca e non li cediamo a terzi "
@@ -392,7 +393,7 @@ PRIVACY_PAGE = section(
       "solo per rispondere alla richiesta (art. 6, par. 1, lett. b) e f) GDPR) e li cancelliamo quando non sono "
       "più necessari.</p>"
     + "<h2>7. Cookie e memorizzazione locale</h2><p>Questo sito – anche per le statistiche con GoatCounter – non imposta cookie e non salva informazioni sul "
-      "tuo dispositivo. Per questo non è necessario un banner per i cookie.</p>"
+      "tuo dispositivo. Unica eccezione: se disattivi le statistiche (punto 4), su tua richiesta il browser salva la voce «skipgc». Non è necessario un banner per i cookie.</p>"
     + "<h2>8. I tuoi diritti</h2><p>Hai diritto di accesso (art. 15), rettifica (art. 16), cancellazione "
       "(art. 17), limitazione (art. 18), portabilità (art. 20) e opposizione (art. 21 GDPR). Se il trattamento si "
       "basa sul consenso, puoi revocarlo in qualsiasi momento con effetto per il futuro.</p>"
@@ -401,8 +402,8 @@ PRIVACY_PAGE = section(
     + f"<h2>9. Reclamo</h2><p>Hai il diritto di proporre reclamo a un’autorità di controllo, in particolare: "
       f"{L['authority_privacy']}.</p>"
     + "<h2>10. Sicurezza</h2><p>Il sito utilizza una connessione cifrata (HTTPS/TLS).</p>"
-    + "<h2>11. Obbligo di fornire i dati</h2><p>Non sei tenuto a fornirci dati personali. Senza un indirizzo "
-      "e-mail, però, non possiamo rispondere alla tua richiesta.</p>"
+    + "<h2>11. Obbligo di fornire i dati</h2><p>Non sei tenuto a fornirci dati personali. Nel modulo di contatto sono obbligatori solo l’indirizzo e-mail e il messaggio; con l’argomento «Notizie sull’olio nuovo» solo l’e-mail. Il nome è facoltativo. Senza un indirizzo "
+      "e-mail non possiamo risponderti.</p>"
     + f"<p class='fineprint'>Aggiornamento: {LEGAL_DATE['it']}</p>"
     + "</div>", label=None)
 
